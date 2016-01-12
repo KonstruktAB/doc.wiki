@@ -24,7 +24,7 @@ Table dbo.App and dbo.BudgetApp. In App all the available apps are listed and in
 
 ### User data
 Table dbo.User. Here are the system users. Master Data 
-Table dbo.UserBudgetLine and dbo.UserReferenceLine. Important fields: UserId & LineAccess. A users data is stored in these two tables. Which access a user has is determined by the LineAccess field. 0=Hidden, 1=Read and 2=Write.
+Table dbo.UserBudgetLine and dbo.UserReferenceLine. Important fields: UserId & LineAccess. A users data is stored in these two tables. Which access a user has is determined by the LineAccess field. 0=Hidden, 1=Read and 2=Write. Table dbo.BudgetUserStatus stores info about when and if a user has loaded UserBudgetLine and UserReferenceLine. In BudgetAppUserStatus the status of each app is saved for a user.
 
 ### Access
 Access is stored using dbo.Access, dbo.AccessGroup, dbo.InitialAccess and dbo.CurrentProcess. In Accessgroup it is defined which budget and app an access is given to and in access it is defined which dimensions access is set to. Which user initially has access to the group of dimension values is defined in InitialAccess. Also a line is Current Process is initially written. But when the user is done budgeting the access is handed to its superior, who receives the Current Process item.
