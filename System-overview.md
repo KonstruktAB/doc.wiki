@@ -10,7 +10,7 @@ How data is stored, processed and managed in the system.
 ## Budget
 Table dbo.Budget. Here is where the budget is stored.
 
-Budget Data
+### Budget Data
 Table dbo.BudgetLine and dbo.ReferenceData. Budget master data is stored using this table and its references in ReferenceLine.
 
 ### Dimensions
