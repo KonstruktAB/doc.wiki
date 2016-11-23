@@ -16,7 +16,7 @@ _Exempel 1_
 ## 2. DataSet
 Den data som ska presenteras i applikationen anges i _DataSet_, varje vy i applikationen kopplas till ett eget DataSet (och eventuellt ett referensdataset). I DataSet bestäms hur data ska grupperas och vilka värdetyper som ska finnas med, exempel 2 visar hur det kan se ut. Följande går att specificera i DataSet:
 
-* Generellt – Varje DataSet behöver tilldelas ett _Id_ och ett _Name_. _Type_ sätts till antingen ”Budget” eller ”Reference”, beroende på om det ska vara ett aktuellt DataSet eller en referens.
+* Generellt – Varje DataSet behöver tilldelas ett _Id_ och ett _Name_. _Type_ sätts till antingen ”Budget” eller ”Reference”, beroende på om det ska vara ett aktuellt dataset eller en referens.
 * Grouping – Gruppering av data kan göras utifrån _Dimension_, _ValueType_ och _DimTagGroups_. _Name_ ska anges för samtliga som används. 
 	- För gruppering på en Dimension ska _Value_ motsvara dimensionens id. Default är att endast DimValueName visas i applikationen, för att även visa DimValueNo sätt _IncludeDimValueNo_ till ”True”. 
 	- För gruppering på ValueType, sätt _Value_ till ”ValueTypeID”.
@@ -36,7 +36,6 @@ _Exempel 2_
 			<Grouping Name="Period" Value="Period" />
 			<Grouping Name="ValueTypeId" Value="ValueTypeID"/>
           </Initial>
-          <Optional/>
         </Groupings>
         <Filters>
           <Filter>
