@@ -84,3 +84,32 @@ _Exempel 2_
     </Datasets>
 ```
 
+## 3. Filter
+När de tänkta dataseten har specificerats så ska de Dimensioner/DimTagGroups som användaren ska kunna filtrera på i applikationen anges. Här förväntas Id för Dimension eller DimTagGroup, se exempel 3. 
+
+_Exempel 3_
+
+```xml
+<Filter>
+		<DimTagGroups>6</DimTagGroups>
+		<Dimensions>Person</Dimensions>
+		<Dimensions>Period</Dimensions>
+</Filter>
+```
+
+## 4. Reference
+För referensdata ska _Id_ och _Name_ anges, där Id ska stämma överens med ReferenceId i databasen. En av referenserna kan vara förvald att visas i appen genom att sätta _Selected_ till ”true”, annars visas automatiskt den referens som anges först i filen. Se exempel 4.
+
+_Exempel 4_
+
+```xml
+<References>
+      <Reference Id="1" Name="R12" Selected="true"/>
+      <Reference Id="2" Name="Fg år"/>
+</References>
+```
+
+
+
+
+
