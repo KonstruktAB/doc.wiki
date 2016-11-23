@@ -46,10 +46,8 @@ _Exempel 2_
           </Filter>
         </Filters>
         <ValueTypes>
-          <ValueType Aggregation="Sum" Name="Intäkter" 
-          Value="AvtalCloudPublicIntakter"/>
-          <ValueType Aggregation="Sum" Name="Kostnader" 
-          Value="AvtalCloudPublicKostnader"/>
+          <ValueType Aggregation="Sum" Name="Intäkter" Value="AvtalCloudPublicIntakter"/>
+          <ValueType Aggregation="Sum" Name="Kostnader" Value="AvtalCloudPublicKostnader"/>
         </ValueTypes>
 		<InitialValues Enabled="True">
 			<Dimensions DimensionId="ValueTypeID">
