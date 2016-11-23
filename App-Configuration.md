@@ -22,7 +22,7 @@ Den data som ska presenteras i applikationen anges i _DataSet_, varje vy i appli
 	- För gruppering på ValueType, sätt _Value_ till ”ValueTypeID”.
 	- För gruppering på DimTagGroup (ej med i exempel 2) ska _Value_ sättas till ”DimTagNo”, _DimensionId_ till id på berörd dimension och _DimTagGroupId_ till id på DimTagGroup.
 * **Filter** – I ett DataSet går det att filtrera ut data som ej ska vara tillgängligt, detta går att göra antingen utifrån specifika DimTags eller DimensionValues. För DimTags sätt _DimensionId_ till Id för berörd dimension, _DimTagGroupId_ till id för tillhörande DimTagGroup, sedan specificera önskade DimTags med _Name_ och _Value_. **(skriv om DimensionValues)**
-* **ValueTypes** – Varje DataSet innehåller åtminstone en ValueType, där var och en ska tilldelas ett _Name_. För varje ValueType ska det även anges hur aggregering ska ske, som en summa eller som ett snitt, där _Aggregation_ då sätts till antingen ”Sum” eller ”Avg”. Utöver det ska _Value_ sättas till Id för aktuell ValueType. Vidare finns det några ytterligare attribut som går att specificera för en ValueType:
+* **ValueTypes** – Varje DataSet innehåller åtminstone en ValueType, där var och en ska tilldelas ett _Name_. För varje ValueType ska det även anges hur aggregering ska ske, som en summa eller som ett snitt, där _Aggregation_ då sätts till antingen ”Sum” eller ”Avg”. Utöver det ska _Value_ sättas till Id för aktuell ValueType. Vidare finns det några ytterligare attribut som går att specificera för en ValueType (Optional):
 	- _SpreadValue_ - definierar hur fördelningen ska ske. Möjliga värden: Proportional = "0", Even = "1", SetValue = "3".
 	- _AggregateExpression_ - **Beskrivning**. Möjliga värden: "AETG"
           
