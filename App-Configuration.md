@@ -109,6 +109,35 @@ _Exempel 4_
 </References>
 ```
 
+## 5. Components
+En applikation är uppbyggd av komponenter som beskriver hur innehållet i en applikation ska se ut och struktureras. Varje vy i applikationen motsvarar en komponent, men även delen där dimensionsvärden kan läggas till i applikationen består av komponenter. Därav gör den här dokumentationen skillnad på Component – Vy och Component – DimValue.
+
+### 5.1 Component – Vy (glöm inte name, type, settings)
+Komponenten behöver först och främst ett _Id_, sedan behöver Title (presenteras i rullistan i applikationen om det finns mer än en vy) och Description (presenteras vid ”hoovring” över info-ikon i grid) anges. Det finns en hel del konfigurationsinställningar att specificera för komponenten (se bl.a. exempel 5), summering av dessa görs nedan:
+* 	_Pivote_ – true/false, möjliggör transformering av data från rad till kolumn 
+*	_EnableSumField_ – true/false, om totalkolumn ska visas eller ej 
+*	_GroupView_ – true/false, möjliggör att gruppera rader och sedan extrahera för att se detaljer på radnivå. Exempelvis gruppera Konton i Kontogrupper.
+*	_CategoryHeader_ – true/false, bestämmer om det ska finnas en header utöver kolumnrubrikerna.
+*	_RowAggregation_ – möjliga värden? 
+*	_EnableComments_ – true/false, avgör om det ska gå att lägga till cellkommentar
+*	_FooterDivider _– ett tal ska anges som footern ska delas med 
+*	_FooterTitle_ – uttrycker vad footern ska ha för titel, ex ”Total”
+*	_ShowColumnFooter_ – true/false, avgör om footer ska visas
+*	_EditColumnFooter_ – true/false, avgör om footern ska vara editerbar
+*	_ShowPivotedReferences_ – true/false, avgör om pivoterade referenser ska visas
+*	_FillZeroValuesOverPivotables_ – sätt till true (denna nyckel ska bort, bör alltid vara true)
+*	_EnableTogglePivotReferences_ – true/false, avgör om det ska gå att pivotera referenser 
+*	_TogglePivotedReferencesButtonTitle_ – ange vilken text som ska visas vid hoover över ”pivotera referens”-knappen, exempelvis ”Visa referens per månad”.
+*	_ViewPrecision_ – hur många decimaler ska visas
+*	_EditPrecision_ – hur många decimaler ska kunna editeras
+*	_SumFieldSpread_ - beskrivning
+*	_NewValuesTagByDimensionId_ - beskrivning
+*	_NewValuesTagByDimTagGroup_ - beskrivning
+*	_NewValuesTagByDestinationDimensionId_ - beskrivning
+*	_SecondGroupingSortOrder_ – möjliggör kolumnsortering i app, ”asc” eller ”desc”
+*	_DataIncludesReferences_ - beskrivning
+*	_EditAggregateHeaders_ – beskrivning
+
 
 
 
