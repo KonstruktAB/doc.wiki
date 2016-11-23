@@ -120,7 +120,7 @@ Komponenten behöver först och främst ett _Id_, sedan behöver Title (presente
 *	_CategoryHeader_ – true/false, bestämmer om det ska finnas en header utöver kolumnrubrikerna.
 *	_RowAggregation_ – möjliga värden? 
 *	_EnableComments_ – true/false, avgör om det ska gå att lägga till cellkommentar
-*	_FooterDivider _– ett tal ska anges som footern ska delas med 
+*	_FooterDivider_ – ett tal ska anges som footern ska delas med 
 *	_FooterTitle_ – uttrycker vad footern ska ha för titel, ex ”Total”
 *	_ShowColumnFooter_ – true/false, avgör om footer ska visas
 *	_EditColumnFooter_ – true/false, avgör om footern ska vara editerbar
