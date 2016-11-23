@@ -18,7 +18,7 @@ Den data som ska presenteras i applikationen anges i _DataSet_, varje vy i appli
 
 * **Generellt** – Varje DataSet behöver tilldelas ett _Id_ och ett _Name_. _Type_ sätts till antingen ”Budget” eller ”Reference”, beroende på om det ska vara ett aktuellt dataset eller en referens.
 * **Grouping** – Gruppering av data kan göras utifrån _Dimension_, _ValueType_ och _DimTagGroups_. _Name_ ska anges för samtliga som används. 
-	- För gruppering på en Dimension ska _Value_ motsvara dimensionens id. Default är att endast DimValueName visas i applikationen, för att även visa DimValueNo sätt _IncludeDimValueNo_ till ”True”. Visa DimValueNo kan vara användbart för exempelvis konton, då DimValueNo i det fallet antagligen är kontots nummer.
+	- För gruppering på en Dimension ska _Value_ motsvara dimensionens id. Default är att endast DimValueName visas i applikationen, för att även visa DimValueNo sätt _IncludeDimValueNo_ till ”True”. Visa DimValueNo kan vara användbart för exempelvis konton, då DimValueNo i det fallet är kontonumret.
 	- För gruppering på ValueType, sätt _Value_ till ”ValueTypeID”.
 	- För gruppering på DimTagGroup (ej med i exempel 2) ska _Value_ sättas till ”DimTagNo”, _DimensionId_ till id på berörd dimension och _DimTagGroupId_ till id på DimTagGroup.
 * **Filter** – I ett DataSet går det att filtrera ut data som ej ska vara tillgängligt, detta går att göra antingen utifrån specifika DimTags eller DimensionValues. För DimTags sätt _DimensionId_ till Id för berörd dimension, _DimTagGroupId_ till id för tillhörande DimTagGroup, sedan specificera önskade DimTags med _Name_ och _Value_. **(skriv om DimensionValues)**
