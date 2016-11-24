@@ -98,7 +98,7 @@ _Exempel 3_
 ```
 
 ## 4. Reference
-För referensdata ska _Id_ och _Name_ anges, där Id ska stämma överens med ReferenceId i databasen. En av referenserna kan vara förvald att visas i appen genom att sätta _Selected_ till ”true”, annars visas automatiskt den referens som anges först i filen. Se exempel 4.
+För referensdata ska _Id_ och _Name_ anges, där Id ska stämma överens med ReferenceId i databasen och Name presenteras i appen. En av referenserna kan vara förvald att visas i appen genom att sätta _Selected_ till ”true”, annars visas automatiskt den referens som anges först i filen. Se exempel 4.
 
 _Exempel 4_
 
@@ -114,22 +114,22 @@ En applikation är uppbyggd av komponenter som beskriver hur innehållet i en ap
 
 ### 5.1 Component – Vy (glöm inte name, type, settings)
 Komponenten behöver först och främst ett _Id_, sedan behöver Title (presenteras i rullistan i applikationen om det finns mer än en vy) och Description (presenteras vid ”hoovring” över info-ikon i grid) anges. Det finns en hel del konfigurationsinställningar att specificera för komponenten (se bl.a. exempel 5), summering av dessa görs nedan:
-* 	_Pivote_ – true/false, möjliggör transformering av data från rad till kolumn 
-*	_EnableSumField_ – true/false, om totalkolumn ska visas eller ej 
-*	_GroupView_ – true/false, möjliggör att gruppera rader och sedan extrahera för att se detaljer på radnivå. Exempelvis gruppera Konton i Kontogrupper.
-*	_CategoryHeader_ – true/false, bestämmer om det ska finnas en header utöver kolumnrubrikerna.
-*	_RowAggregation_ – möjliga värden? 
-*	_EnableComments_ – true/false, avgör om det ska gå att lägga till cellkommentar
-*	_FooterDivider_ – ett tal ska anges som footern ska delas med 
-*	_FooterTitle_ – uttrycker vad footern ska ha för titel, ex ”Total”
-*	_ShowColumnFooter_ – true/false, avgör om footer ska visas
-*	_EditColumnFooter_ – true/false, avgör om footern ska vara editerbar
-*	_ShowPivotedReferences_ – true/false, avgör om pivoterade referenser ska visas
-*	_FillZeroValuesOverPivotables_ – sätt till true (denna nyckel ska bort, bör alltid vara true)
-*	_EnableTogglePivotReferences_ – true/false, avgör om det ska gå att pivotera referenser 
-*	_TogglePivotedReferencesButtonTitle_ – ange vilken text som ska visas vid hoover över ”pivotera referens”-knappen, exempelvis ”Visa referens per månad”.
-*	_ViewPrecision_ – hur många decimaler ska visas
-*	_EditPrecision_ – hur många decimaler ska kunna editeras
+* 	_Pivote_ – möjliggör transformering av data från rad till kolumn. Möjliga värden: "True"/"False"
+*	_EnableSumField_ – om totalkolumn ska visas eller ej. Möjliga värden: "True"/"False"
+*	_GroupView_ – möjliggör att gruppera rader och sedan extrahera för att se detaljer på radnivå. Exempelvis gruppera Konton i Kontogrupper. Möjliga värden: "True"/"False"
+*	_CategoryHeader_ – bestämmer om det ska finnas en header utöver kolumnrubrikerna. Möjliga värden: "True"/"False"
+*	_RowAggregation_ – avgör hur eventuell totalkolumn ska agera. Möjliga värden: Sum = "0", Min = "1", Max = "2", Average = "3"
+*	_EnableComments_ – avgör om det ska gå att lägga till cellkommentar. Möjliga värden: "True"/"False"
+*	_FooterDivider_ – ett tal ska anges som footern ska delas med. Möjliga värden: A number, e.g. "100"
+*	_FooterTitle_ – uttrycker vad footern ska ha för titel. Möjliga värden: Anything, e.g. ”Total”
+*	_ShowColumnFooter_ – avgör om footer ska visas. Möjliga värden: "True"/"False"
+*	_EditColumnFooter_ – avgör om footern ska vara editerbar. Möjliga värden: "True"/"False"
+*	_ShowPivotedReferences_ – avgör om pivoterade referenser ska visas. Möjliga värden: "True"/"False"
+*	_FillZeroValuesOverPivotables_ – sätt till "true" (denna nyckel ska bort, bör alltid vara true)
+*	_EnableTogglePivotReferences_ – avgör om det ska gå att pivotera referenser. Möjliga värden: "True"/"False"
+*	_TogglePivotedReferencesButtonTitle_ – ange vilken text som ska visas vid hoover över ”pivotera referens”-knappen. Möjliga värden: Anything, e.g. ”Visa referens per månad”.
+*	_ViewPrecision_ – hur många decimaler ska visas. Möjliga värden: Heltal, större eller lika med 0.
+*	_EditPrecision_ – hur många decimaler ska kunna editeras. Möjliga värden: Heltal, större eller lika med 0.
 *	_SumFieldSpread_ - beskrivning
 *	_NewValuesTagByDimensionId_ - beskrivning
 *	_NewValuesTagByDimTagGroup_ - beskrivning
