@@ -130,13 +130,13 @@ Komponenten behöver först och främst ett _Id_, sedan behöver Title (presente
 *	_TogglePivotedReferencesButtonTitle_ – ange vilken text som ska visas vid hoover över ”pivotera referens”-knappen. Möjliga värden: Anything, e.g. ”Visa referens per månad”.
 *	_ViewPrecision_ – hur många decimaler ska visas. Möjliga värden: Heltal, större eller lika med 0.
 *	_EditPrecision_ – hur många decimaler ska kunna editeras. Möjliga värden: Heltal, större eller lika med 0.
-*	_SumFieldSpread_ - beskrivning
-*	_NewValuesTagByDimensionId_ - beskrivning
-*	_NewValuesTagByDimTagGroup_ - beskrivning
-*	_NewValuesTagByDestinationDimensionId_ - beskrivning
-*	_SecondGroupingSortOrder_ – möjliggör kolumnsortering i app, ”asc” eller ”desc”
-*	_DataIncludesReferences_ - beskrivning
-*	_EditAggregateHeaders_ – beskrivning
+*	_SumFieldSpread_ - önskad spridning på radtotal, skriver över eventuell SpreadValue på Valuetype. Möjliga värden: Proportional = "0", Even = "1", SetValue = "3".
+*	_NewValuesTagByDimensionId_ - **beskrivning**
+*	_NewValuesTagByDimTagGroup_ - **beskrivning**
+*	_NewValuesTagByDestinationDimensionId_ - **beskrivning**
+*	_SecondGroupingSortOrder_ – möjliggör kolumnsortering i app. Möjliga värden: Ascending: ”asc”, Descending: ”desc”
+*	_DataIncludesReferences_ - sätt till "True" om referenser används. 
+*	_EditAggregateHeaders_ – **beskrivning**
 
 
 
