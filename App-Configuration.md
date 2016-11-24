@@ -110,7 +110,7 @@ _Exempel 4_
 ```
 
 ## 5. Components
-En applikation är uppbyggd av komponenter som beskriver hur innehållet i en applikation ska se ut och struktureras. Varje vy i applikationen motsvarar en komponent, men även delen där dimensionsvärden kan läggas till i applikationen består av komponenter. Därav gör den här dokumentationen skillnad på Component – Vy och Component – DimValue.
+En applikation är uppbyggd av komponenter som beskriver hur innehållet i en applikation ska se ut och struktureras. Varje vy i applikationen motsvarar en komponent, men även delen där dimensionsvärden kan läggas till i applikationen består av komponenter. Därav gör den här dokumentationen skillnad på Component – Vy (5.1) och Component – DimValue (5.2).
 
 ### 5.1 Component – Vy (utreda vilka som måste finnas med och vilka som är optional)
 Komponenten behöver först och främst ett _Id_, sedan behöver _Title_ (presenteras i rullistan i applikationen om det finns mer än en vy) och _Description_ (presenteras vid ”hoovring” över info-ikon i grid) anges. För en Component - Vy ska _Type_ sättas till "Konstrukt_Std_PivotTable" (se exempel 5), sedan är _Name_ optional då det inte presenteras i app. Det finns en hel del konfigurationsinställningar att specificera för komponenten (se bl.a. exempel 5), summering av dessa görs nedan:
