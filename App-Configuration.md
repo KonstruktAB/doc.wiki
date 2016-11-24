@@ -113,7 +113,7 @@ _Exempel 4_
 En applikation är uppbyggd av komponenter som beskriver hur innehållet i en applikation ska se ut och struktureras. Varje vy i applikationen motsvarar en komponent, men även delen där dimensionsvärden kan läggas till i applikationen består av komponenter. Därav gör den här dokumentationen skillnad på Component – Vy och Component – DimValue.
 
 ### 5.1 Component – Vy (glöm inte name, type, settings)
-Komponenten behöver först och främst ett _Id_, sedan behöver Title (presenteras i rullistan i applikationen om det finns mer än en vy) och Description (presenteras vid ”hoovring” över info-ikon i grid) anges. Det finns en hel del konfigurationsinställningar att specificera för komponenten (se bl.a. exempel 5), summering av dessa görs nedan:
+Komponenten behöver först och främst ett _Id_, sedan behöver _Title_ (presenteras i rullistan i applikationen om det finns mer än en vy) och _Description_ (presenteras vid ”hoovring” över info-ikon i grid) anges. Det finns en hel del konfigurationsinställningar att specificera för komponenten (se bl.a. exempel 5), summering av dessa görs nedan:
 * 	_Pivote_ – möjliggör transformering av data från rad till kolumn. Möjliga värden: "True"/"False"
 *	_EnableSumField_ – om totalkolumn ska visas eller ej. Möjliga värden: "True"/"False"
 *	_GroupView_ – möjliggör att gruppera rader och sedan extrahera för att se detaljer på radnivå. Exempelvis gruppera Konton i Kontogrupper. Möjliga värden: "True"/"False"
@@ -138,7 +138,21 @@ Komponenten behöver först och främst ett _Id_, sedan behöver Title (presente
 *	_DataIncludesReferences_ - sätt till "True" om referenser används. 
 *	_EditAggregateHeaders_ – **beskrivning**
 
-
+```xml
+<Component Id="0" Name="Konstrukt Standard PivotTable Component" Description="Timmar" Type="Konstrukt_Std_PivotTable" Title="Timmar" >
+      <Settings UserComponentSetting1="DefaultValue" UserComponentSetting2="DefaultValue"/>
+      <Config
+        Pivote="True"
+        EnableSumField="False"
+        GroupView="True"
+        CategoryHeader="False"
+        RowAggregation="0"
+		EnableComments="False"
+		ShowPivotedReferences="True"
+		ShowColumnFooter="True"
+		EditColumnFooter="False"
+		SecondGroupingSortOrder="asc">
+```
 
 
 
