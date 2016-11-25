@@ -30,7 +30,7 @@ The data which will be presented in the app is specified in _DataSet_, where eve
           
 * **InitialValues** – In a DataSet it is possible to specify how the numbers in the grid should be complemented by zeros. This could be applied in order to avoid cells without data, e.g. if there is just data for three out of twelve months in the database. Another purpose of this function would be to make it possible for all users to budget on certain dimensionvalues, like accounts, without having data from start (without InitialValues would accounts without data not be visible). To activate InitialValues, set _Enabled_ to "True". Furthermore, depending on situation should _DimensionId_ be specified as the Id for that dimension and _Values_ as DimValueNo for desired dimensionvalues (see example 2). Concerning ValueTypes, set _DimensionId_ to "ValueTypeId" and _Values_ to the id of the ValueType.
 
-_Exempel 2_
+_Example 2_
 ```xml
 <Datasets>
       <DataSet Id="0" Name="Avtal CloudKostnader Intäkter" Type="Budget">
@@ -87,9 +87,9 @@ _Exempel 2_
 ```
 
 ## 3. Filter
-När de tänkta dataseten har specificerats så ska de Dimensioner/DimTagGroups som användaren ska kunna filtrera på i applikationen anges. Här förväntas Id för Dimension eller DimTagGroup, se exempel 3. 
+It is possible for a user to filter data by Dimensions and DimTagGroups. To specify the Dimensions and DimTagGroups that should be included in the filter, Id for each one of them are required (see example 3).
 
-_Exempel 3_
+_Example 3_
 
 ```xml
 <Filter>
@@ -100,9 +100,9 @@ _Exempel 3_
 ```
 
 ## 4. Reference
-För referensdata ska _Id_ och _Name_ anges, där Id ska stämma överens med ReferenceId i databasen och Name presenteras i appen. En av referenserna kan vara förvald att visas i appen genom att sätta _Selected_ till ”true”, annars visas automatiskt den referens som anges först i filen. Se exempel 4.
+Considering reference data, _Id_ corresponds to ReferenceId in the database and _Name_ is presented in the app. Multiple reference datasets can be stated, where it is possible to pre-select one of them to be displayed when opening the app. To pre-select a reference dataset set _Selected_ to "True", if no one is pre-selected then the first one stated will be chosen. See example 4.
 
-_Exempel 4_
+_Example 4_
 
 ```xml
 <References>
