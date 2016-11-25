@@ -1,9 +1,10 @@
 # App-config
-I det här dokumentet presenteras hur en applikation kan konfigureras och vilka valmöjligheter som finns.
-## 1. Namn och beskrivning på Applikation
-_ID_ ska stämma överens med AppID i databasen och namnet på XML-filen. _Name_ presenteras uppe till vänster inuti app samt under info-fliken, även _Description_ visas under info-fliken. Se exempel 1 på hur de inledande raderna kan se ut.
+In this document a guide to configure Apps in Konstrukt, using XML, is presented.
 
-_Exempel 1_
+## 1. Name and Description of App
+_ID_ should correspond to _AppID_ in the database as well as to the name of the XML-file. _Name_ is presented up to the left inside the application and in the "info"-tab to the right, also _Description_ is presented in the "info"-tab. Example 1 presents what the initial rows could look like.
+
+_Example 1_
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
@@ -14,12 +15,13 @@ _Exempel 1_
 
 
 ## 2. DataSet
-Den data som ska presenteras i applikationen anges i _DataSet_, varje vy i applikationen kopplas till ett eget DataSet (och eventuellt ett referensdataset). I DataSet bestäms hur data ska grupperas och vilka värdetyper som ska finnas med, exempel 2 visar hur det kan se ut. Följande går att specificera i DataSet:
+The data which will be presented in the App is specified in _DataSet_, where every view (grid) in the app corresponds to a specific DataSet (and possibly to a reference dataset). How data should be grouped and which ValueTypes to include are defined in the DataSet (See example 2). Moreover, the following things are specified in a DataSet:   
 
-* **Generellt** – Varje DataSet behöver tilldelas ett _Id_ och ett _Name_. _Type_ sätts till antingen ”Budget” eller ”Reference”, beroende på om det ska vara ett aktuellt dataset eller en referens.
-* **Grouping** – Gruppering av data kan göras utifrån _Dimension_, _ValueType_ och _DimTagGroups_. _Name_ ska anges för samtliga som används. 
-	- För gruppering på en Dimension ska _Value_ motsvara dimensionens id. Default är att endast DimValueName visas i applikationen, för att även visa DimValueNo sätt _IncludeDimValueNo_ till ”True”. Visa DimValueNo kan vara användbart för exempelvis konton, då DimValueNo i det fallet är kontonumret.
-	- För gruppering på ValueType, sätt _Value_ till ”ValueTypeID”.
+* **General** – Every DataSet has to be assigned an _Id_ and a _Name_. _Type_ is expected to be either "Budget" or "Reference", depending on if it is a regular dataset or for reference data.
+* **Grouping** – Group data is done by the use of _Dimensions_, _ValueTypes_ and _DimTagGroups_. _Name_ has to be defined. 
+	- To group data using a dimension, _Value_ should correspond to the id of the dimension. Default is display just DimValueName, to also show  DimValueNo set _IncludeDimValueNo_ to "True". Display DimValueNo could be useful when managing a dimension like Account, where DimValueNo potentially contains the account number. 
+	- To group data using a ValueType, set _Value_ to "ValueTypeId". 
+För gruppering på ValueType, sätt _Value_ till ”ValueTypeID”.
 	- För gruppering på DimTagGroup (ej med i exempel 2) ska _Value_ sättas till ”DimTagNo”, _DimensionId_ till id på berörd dimension och _DimTagGroupId_ till id på DimTagGroup.
 * **Filter** – I ett DataSet går det att filtrera ut data som ej ska vara tillgängligt, detta går att göra antingen utifrån specifika DimTags eller DimensionValues. För DimTags sätt _DimensionId_ till Id för berörd dimension, _DimTagGroupId_ till id för tillhörande DimTagGroup, sedan specificera önskade DimTags med _Name_ och _Value_. **(skriv om DimensionValues)**
 * **ValueTypes** – Varje DataSet innehåller åtminstone en ValueType, där var och en ska tilldelas ett _Name_. För varje ValueType ska det även anges hur aggregering ska ske, som en summa eller som ett snitt, där _Aggregation_ då sätts till antingen ”Sum” eller ”Avg”. Utöver det ska _Value_ sättas till Id för aktuell ValueType. Vidare finns det några ytterligare attribut som går att specificera för en ValueType (Optional):
