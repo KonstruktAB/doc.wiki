@@ -1,5 +1,5 @@
 # App-config
-In this document a guide to configure Apps in Konstrukt, using XML, is presented.
+In this document, a guide to configure Apps in Konstrukt is presented.
 
 ## 1. Name and Description of App
 _ID_ should correspond to _AppID_ in the database as well as to the name of the XML-file. _Name_ is presented up to the left inside the application and in the "info"-tab to the right, also _Description_ is presented in the "info"-tab. Example 1 presents what the initial rows could look like.
@@ -15,15 +15,15 @@ _Example 1_
 
 
 ## 2. DataSet
-The data which will be presented in the App is specified in _DataSet_, where every view (grid) in the app corresponds to a specific DataSet (and possibly to a reference dataset). How data should be grouped and which ValueTypes to include are defined in the DataSet (See example 2). Moreover, the following things are specified in a DataSet:   
+The data which will be presented in the app is specified in _DataSet_, where every view (grid) in the app corresponds to a specific DataSet (and possibly to a reference dataset). How data should be grouped and which ValueTypes to include are defined in the DataSet (See example 2). Moreover, the following things are specified in a DataSet:   
 
 * **General** – Every DataSet has to be assigned an _Id_ and a _Name_. _Type_ is expected to be either "Budget" or "Reference", depending on if it is a regular dataset or for reference data.
 * **Grouping** – Group data is done by the use of _Dimensions_, _ValueTypes_ and _DimTagGroups_. _Name_ has to be defined. 
-	- To group data using a dimension, _Value_ should correspond to the id of the dimension. Default is display just DimValueName, to also show  DimValueNo set _IncludeDimValueNo_ to "True". Display DimValueNo could be useful when managing a dimension like Account, where DimValueNo potentially contains the account number. 
-	- To group data using a ValueType, set _Value_ to "ValueTypeId". 
-För gruppering på ValueType, sätt _Value_ till ”ValueTypeID”.
-	- För gruppering på DimTagGroup (ej med i exempel 2) ska _Value_ sättas till ”DimTagNo”, _DimensionId_ till id på berörd dimension och _DimTagGroupId_ till id på DimTagGroup.
-* **Filter** – I ett DataSet går det att filtrera ut data som ej ska vara tillgängligt, detta går att göra antingen utifrån specifika DimTags eller DimensionValues. För DimTags sätt _DimensionId_ till Id för berörd dimension, _DimTagGroupId_ till id för tillhörande DimTagGroup, sedan specificera önskade DimTags med _Name_ och _Value_. **(skriv om DimensionValues)**
+	- To group data by a Dimension, set _Value_ to the id of the dimension. Default is display just DimValueName, to also show  DimValueNo set _IncludeDimValueNo_ to "True". Display DimValueNo could be useful when managing a dimension like Account, where DimValueNo potentially contains the account number. 
+	- To group data by a ValueType, set _Value_ to "ValueTypeId". 
+	- To group data by a DimTagGroup (not in example 2), set _Value_ to "DimTagNo", _DimensionId_ to id of related dimension and _DimTagGroupId_ to id of that specific DimTagGroup.
+* **Filter** – In a DataSet it is possible to exclude certain data by applying a filter, this is done by using specific DimTags or DimensionValues (Notice: This is not the filter managed by the user in the application, this is a static filter where excluded data is not available to the user). Using DimTags; set _DimensionId_ to Id of related Dimension, _DimTagGroupId to Id for belonging DimTagGroup, and then specify desired DimTags by _Name_ and _Value_. **(skriv om DimensionValues)**
+
 * **ValueTypes** – Varje DataSet innehåller åtminstone en ValueType, där var och en ska tilldelas ett _Name_. För varje ValueType ska det även anges hur aggregering ska ske, som en summa eller som ett snitt, där _Aggregation_ då sätts till antingen ”Sum” eller ”Avg”. Utöver det ska _Value_ sättas till Id för aktuell ValueType. Vidare finns det några ytterligare attribut som går att specificera för en ValueType (Optional):
 	- _SpreadValue_ - definierar hur fördelningen ska ske. Möjliga värden: Proportional = "0", Even = "1", SetValue = "3".
 	- _AggregateExpression_ - **Beskrivning**. Möjliga värden: "AETG"
