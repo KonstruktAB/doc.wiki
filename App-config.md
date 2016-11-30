@@ -142,6 +142,8 @@ Use case could be to group accounts. Values: "True", "False"
 *	_DataIncludesReferences_ - set to "True" if references are in use. 
 *	_EditAggregateHeaders_ – **Description**
 
+_Example 5_
+
 ```xml
 <Component Id="0" Name="Timmar" Description="Fördelning av timmar" Type="Konstrukt_Std_PivotTable" Title="Timmar" >
       <Config
@@ -157,5 +159,17 @@ Use case could be to group accounts. Values: "True", "False"
 		SecondGroupingSortOrder="asc">
 ```
 
+### 5.1.1 Ange DataSet
+From earlier specified DataSets, choose **one** to use in the component, and possibly **one** to use for reference data. See example  
 
+_Example 6_
+
+```xml
+<Datasets>
+         <DataSet Id="0"/>
+</Datasets>
+<ReferenceDatasets>
+          <ReferenceDataset Id="1"/>
+</ReferenceDatasets>
+```
 
