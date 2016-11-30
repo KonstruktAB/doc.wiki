@@ -1,4 +1,3 @@
-# App-config
 In this document, a guide to configure Apps in Konstrukt is presented.
 
 ## 1. Name and Description of App
