@@ -159,8 +159,8 @@ _Example 5_
 		SecondGroupingSortOrder="asc">
 ```
 
-### 5.1.1 Ange DataSet
-From earlier specified DataSets, choose **one** to use in the component and **one** (optional, but max one) to use for reference data. See example  
+### 5.1.1 Specify DataSet
+From earlier specified DataSets, choose **one** to use in the component and **one** (optional, but max one) to use for reference data. See example 6. 
 
 _Example 6_
 
@@ -172,4 +172,11 @@ _Example 6_
           <ReferenceDataset Id="1"/>
 </ReferenceDatasets>
 ```
+
+### 5.1.2 Pivotable:s and Groupable:s (lägga till vad Title gör, PivotItemDisplayName, hidden)
+To determine how data should be structured and presented in the grid, it is required to specify how data is pivoted (columns) and grouped (rows). An example for accounting could imply: to pivot a dimension "Period" and group by a dimension "Account".
+* **Pivotable** – Dimensions and ValueType:s can be pivoted, _Value_ should either be set to the DimensionId (if a dimension is pivoted) or to "ValueTypeId" (if ValueTypes are pivoted). If you would like to pivot ValueTypes (and they are more than one) and the dimension "Period", you could use _subFields_ (see example 7). In this case would these valuetypes be presented under every month (two levels of header).
+* **Groupable** –  Dimensions and ValueType:s can be grouped, _Value_ should either be set to the DimensionId (if data is grouped by a dimension) or to "ValueTypeId" (if data is grouped by ValueTypes).
+
+
 
