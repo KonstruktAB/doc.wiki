@@ -58,7 +58,7 @@ _Example 2_
 				<Values>AvtalCloudPublicIntakter</Values>
 				<Values>AvtalCloudPublicKostnader</Values>
 			</Dimensions>
-<Dimensions DimensionId="Kst"/>
+            <Dimensions DimensionId="Kst"/>
 			<Dimensions DimensionId="Period">
 				<Values>1</Values>
 				<Values>2</Values>
