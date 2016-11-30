@@ -128,12 +128,12 @@ Use case could be to group accounts. Values: "True", "False"
 *	_FooterTitle_ – what title the footer should have. Values: Anything, e.g. "Total"
 *	_ShowColumnFooter_ – if a footer should exist. Values: "True", "False"
 *	_EditColumnFooter_ – if footer should be editable. Values: "True", "False"
-*	_ShowPivotedReferences_ – avgör om pivoterade referenser ska visas. Möjliga värden: "True"/"False"
-*	_FillZeroValuesOverPivotables_ – sätt till "true" (denna nyckel ska bort, bör alltid vara true)
-*	_EnableTogglePivotReferences_ – avgör om det ska gå att pivotera referenser. Möjliga värden: "True"/"False"
-*	_TogglePivotedReferencesButtonTitle_ – ange vilken text som ska visas vid hoover över ”pivotera referens”-knappen. Möjliga värden: Anything, e.g. ”Visa referens per månad”.
-*	_ViewPrecision_ – hur många decimaler ska visas. Möjliga värden: Heltal, större eller lika med 0.
-*	_EditPrecision_ – hur många decimaler ska kunna editeras. Möjliga värden: Heltal, större eller lika med 0.
+*	_ShowPivotedReferences_ – if pivoted references should be displayed. Values: "True", "False"
+*	_FillZeroValuesOverPivotables_ – set "True" (should be removed)
+*	_EnableTogglePivotReferences_ – if it should be possible to pivot references. Values: "True", "False"
+*	_TogglePivotedReferencesButtonTitle_ – what text should be displayed when hoover over "Pivot reference" button. Values: Anything, e.g. "Show references per month"
+*	_ViewPrecision_ – number of decimals presented. Values: Integers, >_ 0.
+*	_EditPrecision_ – number of decimals editable. Values: Integers, >_ 0.
 *	_SumFieldSpread_ - önskad spridning på radtotal, skriver över eventuell SpreadValue på Valuetype. Möjliga värden: Proportional = "0", Even = "1", SetValue = "3".
 *	_NewValuesTagByDimensionId_ - **beskrivning**
 *	_NewValuesTagByDimTagGroup_ - **beskrivning**
