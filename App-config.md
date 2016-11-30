@@ -134,13 +134,13 @@ Use case could be to group accounts. Values: "True", "False"
 *	_TogglePivotedReferencesButtonTitle_ – what text should be displayed when hoover over "Pivot reference" button. Values: Anything, e.g. "Show references per month"
 *	_ViewPrecision_ – number of decimals presented. Values: Integers, >_ 0.
 *	_EditPrecision_ – number of decimals editable. Values: Integers, >_ 0.
-*	_SumFieldSpread_ - önskad spridning på radtotal, skriver över eventuell SpreadValue på Valuetype. Möjliga värden: Proportional = "0", Even = "1", SetValue = "3".
-*	_NewValuesTagByDimensionId_ - **beskrivning**
-*	_NewValuesTagByDimTagGroup_ - **beskrivning**
-*	_NewValuesTagByDestinationDimensionId_ - **beskrivning**
-*	_SecondGroupingSortOrder_ – möjliggör kolumnsortering i app. Möjliga värden: Ascending: ”asc”, Descending: ”desc”
-*	_DataIncludesReferences_ - sätt till "True" om referenser används. 
-*	_EditAggregateHeaders_ – **beskrivning**
+*	_SumFieldSpread_ - spread on row total, overwrites SpreadValue on ValueType. Values: Proportional = "0", Even = "1", SetValue = "3".
+*	_NewValuesTagByDimensionId_ - **Description**
+*	_NewValuesTagByDimTagGroup_ - **Description**
+*	_NewValuesTagByDestinationDimensionId_ - **Description**
+*	_SecondGroupingSortOrder_ – enables column sorting. Values: Ascending = ”asc”, Descending = ”desc”
+*	_DataIncludesReferences_ - set to "True" if references are in use. 
+*	_EditAggregateHeaders_ – **Description**
 
 ```xml
 <Component Id="0" Name="Timmar" Description="Fördelning av timmar" Type="Konstrukt_Std_PivotTable" Title="Timmar" >
