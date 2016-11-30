@@ -121,13 +121,13 @@ First of all, an _Id_ of the component have to be specified. A _Title_ (presente
 *	_EnableSumField_ – if column with "Total" should be presented or not. Values: "True","False"
 *	_GroupView_ – enable grouping of rows in grid, then possible to extract to see details on row level.
 Use case could be to group accounts. Values: "True", "False"
-*	_CategoryHeader_ – determines if an additional header above column headers should be displayed. Values: "True", "False"
-*	_RowAggregation_ – determines how the total column (if any) should be aggregated. Values: Sum = "0", Min = "1", Max = "2", Average = "3"
-*	_EnableComments_ – avgör om det ska gå att lägga till cellkommentar. Möjliga värden: "True"/"False"
-*	_FooterDivider_ – ett tal ska anges som footern ska delas med. Möjliga värden: A number, e.g. "100"
-*	_FooterTitle_ – uttrycker vad footern ska ha för titel. Möjliga värden: Anything, e.g. ”Total”
-*	_ShowColumnFooter_ – avgör om footer ska visas. Möjliga värden: "True"/"False"
-*	_EditColumnFooter_ – avgör om footern ska vara editerbar. Möjliga värden: "True"/"False"
+*	_CategoryHeader_ – if an additional header above column headers should be displayed. Values: "True", "False"
+*	_RowAggregation_ – how the total column (if any) should be aggregated. Values: Sum = "0", Min = "1", Max = "2", Average = "3"
+*	_EnableComments_ – enable cell comments. Values: "True", "False"
+*	_FooterDivider_ – a number the footer should be divided by. Values: A number, e.g. "100".
+*	_FooterTitle_ – what title the footer should have. Values: Anything, e.g. "Total"
+*	_ShowColumnFooter_ – if a footer should exist. Values: "True", "False"
+*	_EditColumnFooter_ – if footer should be editable. Values: "True", "False"
 *	_ShowPivotedReferences_ – avgör om pivoterade referenser ska visas. Möjliga värden: "True"/"False"
 *	_FillZeroValuesOverPivotables_ – sätt till "true" (denna nyckel ska bort, bör alltid vara true)
 *	_EnableTogglePivotReferences_ – avgör om det ska gå att pivotera referenser. Möjliga värden: "True"/"False"
