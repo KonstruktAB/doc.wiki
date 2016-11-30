@@ -112,15 +112,17 @@ _Example 4_
 ```
 
 ## 5. Components
-En applikation är uppbyggd av komponenter som beskriver hur innehållet i en applikation ska se ut och struktureras. Varje vy i applikationen motsvarar en komponent, men även delen där dimensionsvärden kan läggas till i applikationen består av komponenter. Därav gör den här dokumentationen skillnad på Component – Vy (5.1) och Component – DimValue (5.2).
+An app consists of components specifying how the app content should be structured and look like. Every grid in the app corresponds to a specific component, but also the section where the user manually can add/remove/move dimvalues is specified by separate components. Hence, this document distinguish between Component - Grid (5.1) and Component - DimValue (5.2).
 
-### 5.1 Component – Vy (utreda vilka som måste finnas med och vilka som är optional)
-Komponenten behöver först och främst ett _Id_, sedan behöver _Title_ (presenteras i rullistan i applikationen om det finns mer än en vy) och _Description_ (presenteras vid ”hoovring” över info-ikon i grid) anges. För en Component - Vy ska _Type_ sättas till "Konstrukt_Std_PivotTable" (se exempel 5), sedan är _Name_ optional då det inte presenteras i app. Det finns en hel del konfigurationsinställningar att specificera för komponenten (se bl.a. exempel 5), summering av dessa görs nedan:
-* 	_Pivote_ – möjliggör transformering av data från rad till kolumn. Möjliga värden: "True"/"False"
-*	_EnableSumField_ – om totalkolumn ska visas eller ej. Möjliga värden: "True"/"False"
-*	_GroupView_ – möjliggör att gruppera rader och sedan extrahera för att se detaljer på radnivå. Exempelvis gruppera Konton i Kontogrupper. Möjliga värden: "True"/"False"
-*	_CategoryHeader_ – bestämmer om det ska finnas en header utöver kolumnrubrikerna. Möjliga värden: "True"/"False"
-*	_RowAggregation_ – avgör hur eventuell totalkolumn ska agera. Möjliga värden: Sum = "0", Min = "1", Max = "2", Average = "3"
+### 5.1 Component - Grid
+First of all, an _Id_ of the component have to be specified. A _Title_ (presented in the list of views, if app got more than one view/grid) and a _Description_ (presented when hoover over "i"-icon in grid) are required. Regarding Component - Grid, set _Type_ to "Konstrukt_Std_PivotTable" (see example 5). In addition, there is a lot of settings and alternatives possible to specify:
+
+* 	_Pivote_ – enable transformation of data from row to column. Values: "True","False"
+*	_EnableSumField_ – if column with "Total" should be presented or not. Values: "True","False"
+*	_GroupView_ – enable grouping of rows in grid, then possible to extract to see details on row level.
+Use case could be to group accounts. Values: "True", "False"
+*	_CategoryHeader_ – determines if an additional header above column headers should be displayed. Values: "True", "False"
+*	_RowAggregation_ – determines how the total column (if any) should be aggregated. Values: Sum = "0", Min = "1", Max = "2", Average = "3"
 *	_EnableComments_ – avgör om det ska gå att lägga till cellkommentar. Möjliga värden: "True"/"False"
 *	_FooterDivider_ – ett tal ska anges som footern ska delas med. Möjliga värden: A number, e.g. "100"
 *	_FooterTitle_ – uttrycker vad footern ska ha för titel. Möjliga värden: Anything, e.g. ”Total”
