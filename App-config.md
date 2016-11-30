@@ -160,7 +160,7 @@ _Example 5_
 ```
 
 ### 5.1.1 Ange DataSet
-From earlier specified DataSets, choose **one** to use in the component, and possibly **one** to use for reference data. See example  
+From earlier specified DataSets, choose **one** to use in the component and **one** (optional, but max one) to use for reference data. See example  
 
 _Example 6_
 
