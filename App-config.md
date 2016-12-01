@@ -180,3 +180,5 @@ To determine how data should be structured and presented in the grid, it is requ
 
 
 
+5.2 Component - DimValue (skriv om att det går att ange dimvalueno också)
+
