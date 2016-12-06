@@ -179,14 +179,14 @@ To determine how data should be structured and presented in the grid, it is requ
 * **Groupable** –  Dimensions and ValueType:s can be grouped, _Value_ should either be set to the DimensionId (if data is grouped by a dimension) or to "ValueTypeId" (if data is grouped by ValueTypes).
 
 ### 5.1.3 Expressions
-Based upon specified ValueTypes, it is possible to create _Expressions_. A user case could be budgeting for personell and you would like to present salaries incl. yearly raise, which would be based upon the ValueTypes Salary and Pay Increase Ratio (See example 9). Specifying Expression requires a _Title_ which will represent the column name, and how _Aggregation_ should be done is required as well. In addition, it is possible to specify a category name (optional) which will be presented above the column name. 
+Based upon specified ValueTypes, it is possible to create _Expressions_. A user case could be budgeting for personell and you would like to present salaries incl. yearly raise, which would be based upon the ValueTypes Salary and Pay Increase Ratio (See example 9). Specifying Expression requires a _Title_ which will represent the column name, and how _Aggregation_ should be done is required as well. In addition, it is possible to specify a category name (optional) which will be presented above the column name. The actual expression is specified as _Value_, where ValueTypes are combined with operations (+, -, *, / etc.) and numbers (See example 9).
 
 _Example 9_ 
 
 ```xml
 <Expressions>
           <Expression Name="E1" Value="[Salary]*(1+[PayIncreaseRatio])" Title="Salary incl. yearly raise" Aggregation="Sum" CategoryName="Lön"></Expression>
-        </Expressions>
+</Expressions>
 ```
 ### 5.1.4 AggregationExpressions
 
