@@ -176,7 +176,7 @@ _Example 6_
 ### 5.1.2 Pivotable:s and Groupable:s (lägga till vad Title gör, PivotItemDisplayName, hidden)
 To determine how data should be structured and presented in the grid, it is required to specify how data is pivoted (columns) and grouped (rows). An example for accounting could imply: to pivot a dimension "Period" and group by a dimension "Account".
 * **Pivotable** – Dimensions and ValueType:s can be pivoted, _Value_ should either be set to the DimensionId (if a dimension is pivoted) or to "ValueTypeId" (if ValueTypes are pivoted). If you would like to pivot ValueTypes (and they are more than one) and the dimension "Period", you could use _subFields_ (see example 7). In this case would these valuetypes be presented under every month (two levels of header).
-* **Groupable** –  Dimensions and ValueType:s can be grouped, _Value_ should either be set to the DimensionId (if data is grouped by a dimension) or to "ValueTypeId" (if data is grouped by ValueTypes). Sometimes it could be necessary to group data by a certain dimension without presenting this dimension in the grid (when?), then set _Hidden_ to "True" (not necessary when ColumnSortOrder is specified).  
+* **Groupable** –  Dimensions and ValueType:s can be grouped, _Value_ should either be set to the DimensionId (if data is grouped by a dimension) or to "ValueTypeId" (if data is grouped by ValueTypes). If ColumnSortOrder is not in use, then _Name_ will determine column name of the groupable dimension (default is name of the ValueType). Sometimes it could also be necessary to group data by a certain dimension without presenting this dimension in the grid (when?), then set _Hidden_ to "True" (not necessary when ColumnSortOrder is specified).  
 
 _Example 7_
 
@@ -187,7 +187,7 @@ _Example 7_
  </Pivotables>
  <Groupables>
           <Groupable Value="Employee" />
-          <Groupable Value="BusinessUnit"  />
+          <Groupable Name="Business Unit" Value="BusinessUnit"  />
  </Groupables>
 ```
 
