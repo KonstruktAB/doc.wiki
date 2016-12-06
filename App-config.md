@@ -194,7 +194,7 @@ _Example 7_
 _Example 8_
 ```xml
 
-
+```
 
 ### 5.1.3 Expressions
 Based upon specified ValueTypes, it is possible to create _Expressions_. A user case could be budgeting for personell and you would like to present salaries incl. yearly raise, which would be based upon the ValueTypes Salary and Pay Increase Ratio (See example 9). Specifying Expression requires a _Title_ which will represent the column name, and how _Aggregation_ should be done is required as well. In addition, it is possible to specify a category name (optional) which will be presented above the column name. The actual expression is specified as _Value_, where ValueTypes are combined with operations (+, -, *, / etc.) and numbers (See example 9). Furthermore, the expressions need a _Name_ which will be referred to later on when specifying columns. 
