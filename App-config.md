@@ -178,6 +178,14 @@ To determine how data should be structured and presented in the grid, it is requ
 * **Pivotable** – Dimensions and ValueType:s can be pivoted, _Value_ should either be set to the DimensionId (if a dimension is pivoted) or to "ValueTypeId" (if ValueTypes are pivoted). If you would like to pivot ValueTypes (and they are more than one) and the dimension "Period", you could use _subFields_ (see example 7). In this case would these valuetypes be presented under every month (two levels of header).
 * **Groupable** –  Dimensions and ValueType:s can be grouped, _Value_ should either be set to the DimensionId (if data is grouped by a dimension) or to "ValueTypeId" (if data is grouped by ValueTypes).
 
+### 5.1.3 Expressions
+
+### 5.1.4 AggregationExpressions
+
+### 5.1.5 ColumnSortOrder
+
+### 5.1.6 Rules
+
 
 
 5.2 Component - DimValue (skriv om att det går att ange dimvalueno också)
