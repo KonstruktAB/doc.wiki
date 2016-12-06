@@ -186,7 +186,7 @@ _Example 9_
 ```xml
 <Expressions>
           <Expression Name="E1" Value="[Salary]*(1+[PayIncreaseRatio])" 
-Title="Salary incl. yearly raise" Aggregation="Sum" CategoryName="Lön">
+           Title="Salary incl. yearly raise" Aggregation="Sum" CategoryName="Lön">
           </Expression>
 </Expressions>
 ```
