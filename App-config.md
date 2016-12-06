@@ -176,7 +176,25 @@ _Example 6_
 ### 5.1.2 Pivotable:s and Groupable:s (lägga till vad Title gör, PivotItemDisplayName, hidden)
 To determine how data should be structured and presented in the grid, it is required to specify how data is pivoted (columns) and grouped (rows). An example for accounting could imply: to pivot a dimension "Period" and group by a dimension "Account".
 * **Pivotable** – Dimensions and ValueType:s can be pivoted, _Value_ should either be set to the DimensionId (if a dimension is pivoted) or to "ValueTypeId" (if ValueTypes are pivoted). If you would like to pivot ValueTypes (and they are more than one) and the dimension "Period", you could use _subFields_ (see example 7). In this case would these valuetypes be presented under every month (two levels of header).
-* **Groupable** –  Dimensions and ValueType:s can be grouped, _Value_ should either be set to the DimensionId (if data is grouped by a dimension) or to "ValueTypeId" (if data is grouped by ValueTypes).
+* **Groupable** –  Dimensions and ValueType:s can be grouped, _Value_ should either be set to the DimensionId (if data is grouped by a dimension) or to "ValueTypeId" (if data is grouped by ValueTypes). Sometimes it could be necessary to group data by a certain dimension without presenting this dimension in the grid (when?), then set _Hidden_ to "True" (not necessary when ColumnSortOrder is specified).  
+
+_Example 7_
+
+```xml
+ <Pivotables>
+          <Pivoteable Value="Period" subFields="EmploymentRate,Salary" />
+          <Pivoteable Value="ValueTypeID" subFields="EmploymentRate,Salary" />
+ </Pivotables>
+ <Groupables>
+          <Groupable Value="Employee" />
+          <Groupable Value="BusinessUnit"  />
+ </Groupables>
+```
+
+_Example 8_
+```xml
+
+
 
 ### 5.1.3 Expressions
 Based upon specified ValueTypes, it is possible to create _Expressions_. A user case could be budgeting for personell and you would like to present salaries incl. yearly raise, which would be based upon the ValueTypes Salary and Pay Increase Ratio (See example 9). Specifying Expression requires a _Title_ which will represent the column name, and how _Aggregation_ should be done is required as well. In addition, it is possible to specify a category name (optional) which will be presented above the column name. The actual expression is specified as _Value_, where ValueTypes are combined with operations (+, -, *, / etc.) and numbers (See example 9). Furthermore, the expressions need a _Name_ which will be referred to later on when specifying columns. 
