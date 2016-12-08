@@ -3,8 +3,6 @@ This document aims to clarify how to navigate in Konstrukt and is supposed to wo
 
 The overview page is the first page a user reaches after login and it looks different from user to user, mainly depending on which applications the user has access to. In the figure below is an example of an overview page presented with different components indicated. The header with the Navigation menu, Notifications, Settings and Log out is always displayed no matter which page the user is visiting.
 
-
-
 ![Overview Page](https://cloud.githubusercontent.com/assets/12063200/21003713/2bc366d2-bd2d-11e6-9fa1-2f65650e9546.png)
  
 ## 1. Navigation menu
@@ -20,7 +18,7 @@ A new notification appears basically when an action has been performed which the
 ## 3. Settings
 In the menu called Settings it is possible to reach a window for language settings. Users with administration access will also find a button to reach the administration view in this menu. As visualized in the figure below there is also a button for Help in this menu, but this function is not implemented in this version of Konstrukt.
 
-![Settings](https://cloud.githubusercontent.com/assets/12063200/21004214/8256b736-bd2f-11e6-9b30-2c1175934378.png)
+![Settings](https://cloud.githubusercontent.com/assets/12063200/21005273/6b579aa0-bd34-11e6-9205-5adcc7d292d7.png)
 
 ## 4. Log out
 In the top right corner of the overview page is the name of the user displayed. A click on the name will extract a window, see figure below, with the possibility to logout. Users with certain permissions, like administrators, will be able to emulate other user through this menu as well.
