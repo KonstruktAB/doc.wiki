@@ -215,6 +215,16 @@ In some cases it can be necessary to specify the columns and in which order they
 
 _Example 11_
 
+``` xml
+<ColumnSortOrders>
+          <ColumnSortOrder Name="Employee" Value="Employee" />
+          <ColumnSortOrder Name="Business" Value="Business" />
+          <ColumnSortOrder Name="Salary" Value="Salary" />
+          <ColumnSortOrder Name="Salary incl. yearly rise" Value="E1" />
+          <ColumnSortOrder Name="Vacation Days" Value="VacationDays" />
+          <ColumnSortOrder Name="Pay Increase Ratio" Value="PayIncreaseRatio" Visible="False" />
+        </ColumnSortOrders>
+```
 ### 5.1.6 Rules
 
 _Example 12_
