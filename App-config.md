@@ -213,9 +213,31 @@ _Example 9_
 ### 5.1.5 ColumnSortOrder
 In some cases it can be necessary to specify the columns and in which order they should be presented, this is done by using ColumnSortOrder. Dimensions, ValueTypes and Expressions can be specified in ColumnSortOrder. If using Expressions in ColumnSortOrder you also have to specify columns for the ValueTypes which the expression is based upon, but it is possible to hide columns by using Visible="False". To specify a total column (Summaryfield), Subfields is required in Pivotables ("total column" is default if not using ColumnSortOrder). 
 
-
+_Example 11_
 
 ### 5.1.6 Rules
+
+_Example 12_
+
+``` xml
+<Rules>
+	<Rule Name="SummaryCheck" Value="[SUMMARYFIELD.FTE]+[SUMMARYFIELD.Foraldraledighet] &lt;= 100" />
+	<Rule Name="SummaryCheck" Value="[1.FTE]+[1.Foraldraledighet] &lt;= 100" />
+	<Rule Name="SummaryCheck" Value="[2.FTE]+[2.Foraldraledighet] &lt;= 100" />
+	<Rule Name="SummaryCheck" Value="[3.FTE]+[3.Foraldraledighet] &lt;= 100" />
+	<Rule Name="SummaryCheck" Value="[4.FTE]+[4.Foraldraledighet] &lt;= 100" />
+	<Rule Name="SummaryCheck" Value="[5.FTE]+[5.Foraldraledighet] &lt;= 100" />
+	<Rule Name="SummaryCheck" Value="[6.FTE]+[6.Foraldraledighet] &lt;= 100" />
+	<Rule Name="SummaryCheck" Value="[7.FTE]+[7.Foraldraledighet] &lt;= 100" />
+	<Rule Name="SummaryCheck" Value="[8.FTE]+[8.Foraldraledighet] &lt;= 100" />
+	<Rule Name="SummaryCheck" Value="[9.FTE]+[9.Foraldraledighet] &lt;= 100" />
+	<Rule Name="SummaryCheck" Value="[10.FTE]+[10.Foraldraledighet] &lt;= 100" />
+	<Rule Name="SummaryCheck" Value="[11.FTE]+[11.Foraldraledighet] &lt;= 100" />
+	<Rule Name="SummaryCheck" Value="[12.FTE]+[12.Foraldraledighet] &lt;= 100" />
+</Rules>
+
+
+```
 
 
 
