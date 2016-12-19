@@ -211,6 +211,9 @@ _Example 9_
 ### 5.1.4 AggregationExpressions
 
 ### 5.1.5 ColumnSortOrder
+In some cases it can be necessary to specify the columns and in which order they should be presented, this is done by using ColumnSortOrder. Dimensions, ValueTypes and Expressions can be specified in ColumnSortOrder. If using Expressions in ColumnSortOrder you also have to specify columns for the ValueTypes which the expression is based upon, but it is possible to hide columns by using Visible="False". To specify a total column (Summaryfield), Subfields is required in Pivotables ("total column" is default if not using ColumnSortOrder). 
+
+
 
 ### 5.1.6 Rules
 
