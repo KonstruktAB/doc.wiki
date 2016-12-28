@@ -20,10 +20,33 @@ En användare får en ny avisering vid händelser som angår användaren, exempe
 ## 3. Inställningar
 I menyn för inställningar är det möjligt att ställa in språk, vidare har användare med administrationsrättigheter en knapp som leder dem till administrationsvyn. I figuren nedan finns det också en knapp för "Hjälp", men den funktionen är inte implementerad i den här versionen av Konstrukt.
 
-** BILD 4**
+**BILD 4**
 
 ## 4. Logga ut
-I det övre högra hörnet på översiktssidan finns namnet på den inloggade användaren presenterat. Ett klick på namnet gör att en ruta dyker upp med möjligheten att logga ut, se figur nedan. Användare som är administratörer har i denna ruta även möjlighet att välja att emulera som en annan användare. 
+I det övre högra hörnet på översiktssidan finns namnet på den inloggade användaren presenterat. Ett klick på namnet gör att en ruta dyker upp med möjligheten att logga ut, se figur nedan. Användare som är administratörer kan i denna ruta även välja att emulera som en annan användare. 
+
+**BILD 5**
+
+## 5. Lista över planer
+En användare kan ha tillgång till flertalet planer innehållande olika applikationer. Listan över planer gör det möjligt för användaren att navigera mellan de olika planerna, se figuren nedan.
+
+**BILD 6**
+
+## 6. App
+Samtliga användare har åtminstone en app som visas på deras översiktssida. Appar är, beroende på deras status, märkta med en av följande etiketter: Ej påbörjad, Pågående, Inskickad, Godkänd eller Underkänd. Alla appar förutom de med etikett Godkänd är grupperade under sektionen "Mina pågående appar" på översiktssidan, medan de applikationer med etikett Godkänd är placerade under "Mina klara appar". Etiketterna har följande innebörd:
+
+* Ej påbörjad - Ingen data har matats in eller ändrats i appen av användaren. 
+* Pågående - Data har matats in av användaren och arbetet i appen är pågående.
+* Inskickad - Appen har skickats in av användaren till sin godkännare och väntar nu på respons från denne. I det här läget är data är endast läsbart för användaren medan godkännaren har möjlighet att editera. 
+* Godkänd - Appen har skickats in av användaren och blivit godkänd av godkännaren. I det här läget är data är endast läsbart för användaren medan godkännaren har möjlighet att editera. 
+* Underkänd - Appen har skickats in av användaren och blivit underkänd av godkännaren. I det här läget är data återigen editerbart för användaren medan godkännaren endast har läsrättigheter. Efter att användaren har editerat data kommer appen byta etikett från Underkänd till Pågående. 
+
+Klickar användaren på en app kommer den appen öppnas. Ett exempel på hur en app kan se ut med tillhörande data och funktioner presenteras i figuren nedan.
+
+**BILD 7**
+
+### 6.1 Ångra
+Knappen Ångra gör så att användaren kan ångra sina nyligen gjorda ändringar i datacellerna, men endast fram till sidan senast uppdaterades eller senaste publicering/återställning av data gjordes (Publicering och Återställa kommer förklaras i sektion 6.2-6.3). Ångra-knappen är inte tillgänglig när användaren öppnar en app men blir det så fort en ändring i en datacell har gjorts.
 
 
-In the top right corner of the overview page is the name of the user displayed. A click on the name will extract a window, see figure below, with the possibility to logout. Users with certain permissions, like administrators, will be able to emulate other user through this menu as well.
+
