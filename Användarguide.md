@@ -58,7 +58,27 @@ Publicering av data tar generellt några sekunder att färdigställa efter att a
 ### 6.3 Återställa
 Ett klick på knappen Återställa gör att datan återställs till den senast publicerade. Knappen är otillgänglig om inga ändringar har gjorts sedan senaste publiceringen, den är också otillgänglig under publiceringsprocessen. 
 
+### 6.4 Ladda om
+Syftet med Ladda om är att en godkännare som tittar på underliggandes data alltid ska kunna se den data som senast är publicerad. Knappen Ladda om blir tillgänglig för godkännare när en underliggande användare publicerar data, det indikerar att datan som presenteras är inte den senast uppdaterade. Klickar godkännaren på Ladda om -knappen kommer den presenterade datan uppdateras enligt ändringar publicerade av den underliggande användaren. Den här Ladda om -funktionen görs automatiskt om en publicering görs när godkännaren inte är i appen, med andra ord är underliggande användares data alltid uppdaterad (enligt senaste publicering) när en godkännare öppnar en app.
 
+### 6.5 Dimension
+Uttrycket dimension kan referera till nästan vad som helst beroende på vad appen innehåller, exempel kan vara Anställd, Butik, Skola etc. Den här menyn tillåter en användare att exempelvis lägga till en ny anställd i en app för personalbudgetering, en ny butik i en app för försäljning etc. Förutom att lägga till finns det också möjlighet att flytta eller ta bort, see figur nedan. Flytta skulle kunna innebära att flytta en anställd mellan två verksamheter. 
 
+**BILD 8**
+
+### 6.6 Referens
+När en användare arbetar med data i en app kan det vara önskvärt att ha referensdata presenterat intill, som föregående års data eller liknande. I meny Referens finns det möjlighet att välja vilket referensdata som ska presenteras, som "Budget 2016" eller "Utfall 2016".
+
+### 6.7 Visa referens per månad
+Visa referens per månad är inte användbar i alla appar, det krävs att datan som presenteras är fördelad över månader. Syftet med den här knappen är att välja om referens för varje månad ska visas eller ej.
+
+### 6.8 Filter
+Ett klick på Filter-knappen resulterar i att en eller flera listor relaterade till datan i appen visas. Listorna presenterar dimensioner och värden som det är möjligt att filtrera datan på. Ett exempel på en dimension att filtrera data på kan vara verksamhet verksamhet, där en användare i en app för personalbudgetering exempelvis vill se anställda i en specifik verksamhet. 
+
+Som det går att se i figuren nedan finns det vita såväl som grå rader i listorna. Med antagandet att inget filter har applicerats och att inga underliggandes data visas så representerar de vita raderna data som tillhör användaren, medan de gråa raderna representerar data som tillhör underliggande användare. I figuren nedan skulle det innebära att användaren är ansvarig för verksamhet "1311 - Central administration" och "13112 - Serviceprojektet", medan övriga listade verksamheter tillhör underliggande användare. Mer generellt så representerar de vita raderna data som visas i appen just nu, medan de gråa raderna representerar data som är tillgänglig att se men som inte visas just nu. 
+
+Det är möjligt att välja vita såväl som gråa rader vid filtrering. Valet av filter bekräftas genom att klicka på den gröna bocken som dyker upp nedanför listan eller genom att klicka på det skuggade området vid sidan av listorna. 
+
+**BILD 9**
 
 
