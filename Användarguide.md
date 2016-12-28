@@ -48,5 +48,17 @@ Klickar användaren på en app kommer den appen öppnas. Ett exempel på hur en 
 ### 6.1 Ångra
 Knappen Ångra gör så att användaren kan ångra sina nyligen gjorda ändringar i datacellerna, men endast fram till sidan senast uppdaterades eller senaste publicering/återställning av data gjordes (Publicering och Återställa kommer förklaras i sektion 6.2-6.3). Ångra-knappen är inte tillgänglig när användaren öppnar en app men blir det så fort en ändring i en datacell har gjorts.
 
+### 6.2 Publicera
+Publicera data är något som en användare gör när han eller hon vill dela med sig av uppdaterad data med sin godkännare. En godkännare har alltid möjlighet att se, inte editera, data som tillhör en underliggande användare (detta förklaras i sektion 6.13), men datan som godkännaren har möjlighet att se är inte kontinuerligt uppdaterad med de senaste ändringarna gjorda av den underliggande användaren. En ändring gjord av en användare är endast synlig för den användaren fram till det att han eller hon bestämmer sig för att publicera sin data, ändringen i datan blir då synlig för godkännaren. 
+
+Situationen kan också vara omvänd om appen är inskickad. Eftersom godkännaren har möjlighet att göra ändringar i underliggande användares data när appen är inskickad, så kan godkännaren publicera dessa ändringar för att göra dem synliga för den underliggande användaren. 
+
+Publicering av data tar generellt några sekunder att färdigställa efter att användaren har klickat på knappen, under den här tiden är knapparna för publicering och återställning otillgängliga. Genom att föra muspekaren över publiceringsknappen kan användaren se om publiceringsprocessen är klar eller inte.
+
+### 6.3 Återställa
+Ett klick på knappen Återställa gör att datan återställs till den senast publicerade. Knappen är otillgänglig om inga ändringar har gjorts sedan senaste publiceringen, den är också otillgänglig under publiceringsprocessen. 
+
+
+
 
 
