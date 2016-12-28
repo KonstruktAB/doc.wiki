@@ -98,4 +98,17 @@ I fliken för Underliggande användare finns tre huvudfunktioner: chatta med und
 
 Vid sidan av namnen på de underliggande användarna finns boxar där det går att välja vems data som ska visas i rutnätet (gridet). Underliggande användares data går endast att se, inte editera, givet att den underliggande användaren inte har skickat in appen. Det går också att välja att inte se sin egen data genom att bocka ur Visa mina siffror.
 
+### 6.14 Komponentlista
+En app kan ha flera komponenter (vyer) med separata rutnät (grid), exempelvis kan en app för personalbudgetering a komponenter som lön, semesterdagar, pensionskostnader etc. I komponentlistan är det möjligt att navigera mellan olika komponenter i appen.
+
+
+### 6.15 Rutnät (grid)
+Rutnätet är området där data presenteras och där användaren förväntas mata in data. En blå linje i toppen på en kolumn indikerar att användaren förväntas mata in data i den kolumnen, de cellerna är vita. Grå celler å andra sidan går inte att mata in data i, de kan innehålla referensvärden eller värden som räknats fram utifrån värden i andra celler. Utöver färgen på cellerna är även värdena i cellerna färgsatta i en av följande tre färger: blå, svart eller orange. Blåa värden indikerar att värdet endast är ett förslagsvärde som inte har editerats av användaren, medan svarta värden har blivit editerade av användaren. Orangea värden indikerar att värdet är ett resultat av en beräkning och är därför ej editerbar. 
+
+Vissa celler kan innehålla en aggregering av andra celler i rutnätet, men i kontrast till beräknade celler kan aggregerade celler vara editerbara. Ett exempel på en kolumn med aggregerade värden kan vara en kolumn som presenterar värden för ett helt år, vilket är en aggregering av kolumnerna för varje månad. Om användaren ändrar i en aggregerad cell kommer underliggande celler påverkas, hur de påverkas beror på inställningar men ett sätt kan vara att de följer existerande distribution av värden. 
+
+Beroende på inställningar kan det också vara möjligt att lämna en kommentar på specifika celler, men dessa celler kan inte vara aggregerade eller beräknade. Celler som det är möjligt att kommentera på är gråa i det övre högre hörnet, och när en sådan cell markeras visas en blå kommentarsikon bredvid cellen. Genom att klicka på kommentarsikonen kan användaren läsa, ändra eller skapa en kommentar. Cellkommentarer inkluderas när användaren publicerar data, så godkännaren kan då se dessa kommentarer. 
+
+
+
 
