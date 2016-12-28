@@ -81,4 +81,12 @@ Det är möjligt att välja vita såväl som gråa rader vid filtrering. Valet a
 
 **BILD 9**
 
+### 6.9 Rensa filter
+Knappen Rensa filter tar bort valda filter men behåller underliggande användares data (om någon), vilket innebär att underliggande användares data kan fortfarande visas. 
+ 
+### 6.10 Informationsflik
+Status, Godkännare, Senast ändrad, Senast publicerad och Komponenter är presenterade i informationsfliken, se figur nedan. Möjlig status för app är Ej påbörjad, Pågående, Inskickad, Godkänd och Underkänd (mer information om olika status finns i introduktionen av sektion 6). Godkännare syftar på den användare som godkänner appen, Senast ändrad och Senast publicerad refererar till tidpunkter som appen senast var ändrad respektive publicerad. Komponenter är i det här avseendet olika vyer i en app, till exempel i en app för personalbudgetering kan det finnas en komponent (vy) där användaren ska mata in månadslöner och en annan vy där semesterersättningar ska budgeteras. 
+
+### 6.11 Kommentarsflik
+Användare har möjlighet att skriva en kommentar inuti en app som samtliga användare med tillgång till den appen kan se, det kan göras i kommentarsfliken som visas i figuren nedan. En kommentar kan gälla en generell fråga som berör samtliga användare i appen, exempelvis vad en specifik kostnadspost är tänkt att innehålla. När en ny kommentar har skrivits får samtliga användare med tillgång till appen en avisering, förutom den användare som skrev kommentaren. Det möjligt att svara direkt under en kommentar genom att "kommentera på kommentaren", vidare går det också radera sin egen kommentar så länge ingen annan har svarat på kommentaren. 
 
