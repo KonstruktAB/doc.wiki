@@ -96,6 +96,6 @@ I fliken för Min process kan användaren kommunicera med sin godkännare, det f
 ### 6.13 Underliggande
 I fliken för Underliggande användare finns tre huvudfunktioner: chatta med underliggande användare, godkänna/underkänna inskickade appar och bestämma vems data som ska visas. För att komma åt chattfunktionen klickar användaren på namnet på den underliggande användaren som ämnas att skriva till. Godkänna en app görs genom att klicka på bocken och underkänna en app görs genom att klicka på krysset, båda är placerade ovanför chatten som går att se i figuren nedan.
 
-Vid sidan av namnen på de underliggande användarna finns boxar där det går att välja vems data som ska visas i rutnätet (gridet). Underliggande användares data är går endast att se, inte editera, givet att den underliggande användaren inte har skickat in appen. Det går också att välja att inte se sin egen data genom att bocka ur Visa mina siffror.
+Vid sidan av namnen på de underliggande användarna finns boxar där det går att välja vems data som ska visas i rutnätet (gridet). Underliggande användares data går endast att se, inte editera, givet att den underliggande användaren inte har skickat in appen. Det går också att välja att inte se sin egen data genom att bocka ur Visa mina siffror.
 
 
