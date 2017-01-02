@@ -129,7 +129,7 @@ Use case could be to group accounts. Values: "True", "False"
 *	_ShowColumnFooter_ – if a footer should exist. Values: "True", "False"
 *	_EditColumnFooter_ – if footer should be editable. Values: "True", "False"
 *	_ShowPivotedReferences_ – if pivoted references should be displayed. Values: "True", "False"
-*	_FillZeroValuesOverPivotables_ – set "True" (should be removed)
+*	_FillZeroValuesOverPivotables_ – set "True". Note that this **must** be included.  (will be removed)
 *	_EnableTogglePivotReferences_ – if it should be possible to pivot references. Values: "True", "False"
 *	_TogglePivotedReferencesButtonTitle_ – what text should be displayed when hoover over "Pivot reference" button. Values: Anything, e.g. "Show references per month"
 *	_ViewPrecision_ – number of decimals presented. Values: Integers, >_ 0.
