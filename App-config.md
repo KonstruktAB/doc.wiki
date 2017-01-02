@@ -156,9 +156,7 @@ _Example 5_
 		ShowPivotedReferences="True"
 		ShowColumnFooter="True"
 		EditColumnFooter="False"
-		SecondGroupingSortOrder="asc"
-FillZeroValuesOverPivotables="True"
->
+		SecondGroupingSortOrder="asc" FillZeroValuesOverPivotables="True">
 ```
 
 ### 5.1.1 Specify DataSet
