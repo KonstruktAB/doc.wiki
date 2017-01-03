@@ -301,6 +301,8 @@ _Example 13_
 
 If the dimvalue added belongs to a dimension which determines access, then it is possible to select a user who should have the access and to which app. When specifying app the value should correspond to AppId in database. See example 14 to get more details of how to set access for an added dimvalue.
 
+_Example 14_
+
 ``` xml
 
 <Extensions Id="AddUserAccess" Name="Add User and App Access" Description="" Title="Add User Access" Type="Dropdown">
