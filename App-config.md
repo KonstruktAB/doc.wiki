@@ -261,7 +261,6 @@ Dimensions could be specified in three ways, either by (1) having the user type 
 * '0' = Only one dimvalue 
 * '1' = Multiple dimvalues
 
-Example 13 represents a dimvalue component in an app where it is possible to add a new employee (NewDimensionValue) and choose a business area which he or she will belong to (Dimensions), the example also presents how dimvalues for "Period" is specified directly in app-config (FixedDimensions) which is a common case. 
+Example 13 represents an  "add dim value"-component in an app where it is possible to add a new employee (NewDimensionValue) and choose a business area which he or she will belong to (Dimensions), the example also presents how dimvalues for "Period" is specified directly in app-config (FixedDimensions) which is a common case. 
 
-
-
+The other major part of the "add dim value"-component is specifying the Valuetypes, where _Id_ should correspond to a ValueTypeId. For every specific Valuetype required dimensions have to be specified, important is that these dimensions match with the dimensions specified earlier on in this component. In addition to this, the default decimalvalue has to be specified as well. 
