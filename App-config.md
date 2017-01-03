@@ -298,5 +298,5 @@ _Example 13_
           <DecimalValue>1</DecimalValue>
         </ValueTypes>
       </Config>
-    </Component>
+</Component>
 ```
