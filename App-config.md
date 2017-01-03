@@ -261,6 +261,42 @@ Dimensions could be specified in three ways, either by (1) having the user type 
 * '0' = Only one dimvalue 
 * '1' = Multiple dimvalues
 
-Example 13 represents an  "add dim value"-component in an app where it is possible to add a new employee (NewDimensionValue) and choose a business area which he or she will belong to (Dimensions), the example also presents how dimvalues for "Period" is specified directly in app-config (FixedDimensions) which is a common case. 
+Example 13 represents an  "add dim value"-component in an app where it is possible to add a new employee (NewDimensionValue) and choose a cost centre which he or she will belong to (Dimensions), the example also presents how dimvalues for "Period" is specified directly in app-config (FixedDimensions) which is a common case. 
 
 The other major part of the "add dim value"-component is specifying the Valuetypes, where _Id_ should correspond to a ValueTypeId. For every specific Valuetype required dimensions have to be specified, important is that these dimensions match with the dimensions specified earlier on in this component. In addition to this, the default decimalvalue has to be specified as well. 
+
+_Example 13_ 
+
+``` xml
+<Component Id="AddDimValue" Type="Konstrukt_Std_Add_Dim_Value" Description="Add a new employee" Title="Employee">
+      <Config DimensionId="Employee">
+        <NewDimensionValue DimensionId="Employee" Title="Name" Name="Employee" Description="Specify name of employee" SpecifyDimValueNo="1"></NewDimensionValue>
+        <Dimensions DimensionId="CostCentre" Name="Cost Centre" MultiSelect="0"></Dimensions>
+        <FixedDimensions DimensionId="Period" Name="Period">
+          <Values>1</Values>
+          <Values>2</Values>
+          <Values>3</Values>
+          <Values>4</Values>
+          <Values>5</Values>
+          <Values>6</Values>
+          <Values>7</Values>
+          <Values>8</Values>
+          <Values>9</Values>
+          <Values>10</Values>
+          <Values>11</Values>
+          <Values>12</Values>
+        </FixedDimensions>
+        <ValueTypes Id="Salary">
+          <Dimensions>Employee</Dimensions>
+          <Dimensions>CostCentre</Dimensions>
+          <DecimalValue>0</DecimalValue>
+        </ValueTypes>
+        <ValueTypes Id="FTE">
+          <Dimensions>Employee</Dimensions>
+          <Dimensions>Period</Dimensions>
+          <Dimensions>CostCentre</Dimensions>
+          <DecimalValue>1</DecimalValue>
+        </ValueTypes>
+      </Config>
+    </Component>
+```
