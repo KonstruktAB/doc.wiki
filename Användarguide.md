@@ -1,7 +1,7 @@
 # Konstrukt 
 Det här dokumentet beskriver hur en användare navigerar i Konstrukt och är tänkt att fungera som en användarguide för nya användare. Strukturen av det här dokumentet kommer baseras på ett användarperspektiv där användaren utgår från översiktssidan med tillhörande menyer och funktioner, för att sedan navigera inuti en app.
 
-Översiktssidan är den första sidan som en användare möter efter att ha loggat in och kan se olika ut från användare till användare, huvudsakligen beroende på vilka appar användaren har tillgång till. I figuren nedan presenteras ett exempel på en översiktssida med olika komponenter markerade och namngivna. Headern med Navigationsmeny, Aviseringar, Inställningar och "Logga ut" visas alltid, oavsett vilken sida som användaren besöker. 
+Översiktssidan är den första sidan som en användare möter efter att ha loggat in och den kan se olika ut från användare till användare, huvudsakligen beroende på vilka appar användaren har tillgång till. I figuren nedan presenteras ett exempel på en översiktssida med olika komponenter markerade och namngivna. Headern med Navigationsmeny, Aviseringar, Inställningar och "Logga ut" visas alltid, oavsett vilken sida som användaren besöker. 
 
 
 **BILD 1**
@@ -13,7 +13,7 @@ Genom att klicka på ikonen för navigationsmenyn visas en "minivy" av översikt
 **BILD 2**
 
 ## 2. Aviseringar 
-En användare får en ny avisering vid händelser som angår användaren, exempel på sådana händelser skulle kunna vara ett nytt chattmeddelande, en ny kommentar inuti en app, en underliggande användare har skickat in en app etc. Ikonen för aviseringar, ringklockan, är ifylld när det finns en ny avisering och vid sidan av ringklockan visas ett nummer som presenterar antalet nya aviseringar. När användaren klickar på ringklockan visas aviseringshistoriken, där de nya aviseringarna är markerade med blåa punkter. När användaren klickar på en avisering skickas skickas användaren till sidan med den aktuella händelsen. 
+En användare får en ny avisering vid händelser som angår användaren, exempel på sådana händelser skulle kunna vara ett nytt chattmeddelande, en ny kommentar inuti en app, en underliggande användare har skickat in en app etc. Ikonen för aviseringar, ringklockan, är ifylld när det finns en ny avisering och vid sidan av ringklockan visas en siffra som presenterar antalet nya aviseringar. När användaren klickar på ringklockan visas aviseringshistoriken, där de nya aviseringarna är markerade med blåa punkter. När användaren klickar på en avisering dirigeras användaren till sidan med den aktuella händelsen. 
 
 **BILD 3**
 
