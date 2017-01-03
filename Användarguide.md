@@ -109,6 +109,23 @@ Vissa celler kan innehålla en aggregering av andra celler i rutnätet, men i ko
 
 Beroende på inställningar kan det också vara möjligt att lämna en kommentar på specifika celler, men dessa celler kan inte vara aggregerade eller beräknade. Celler som det är möjligt att kommentera på är gråa i det övre högre hörnet, och när en sådan cell markeras visas en blå kommentarsikon bredvid cellen. Genom att klicka på kommentarsikonen kan användaren läsa, ändra eller skapa en kommentar. Cellkommentarer inkluderas när användaren publicerar data, så godkännaren kan då se dessa kommentarer. 
 
+Rutnätet har support för följande kortkommandon:
+
+![Short Commands](https://cloud.githubusercontent.com/assets/12063200/21005047/95a1aef0-bd33-11e6-9c54-f6826b9a4807.png)
+
+## 7. Inspektera
+Funktionen Inspektera tillåter användaren att följa upp och inspektera data i tillhörande QlikView-app.
+
+## 8. Uppdatera
+Funktionen Uppdatera uppdaterar översiktssidan med aktuell information.
+ 
+## 9. Sortera
+Funktionen Sortera möjliggör sortering i alfabetisk ordning, antingen från A-Z eller Z-A.
+
+## 10. Sök
+Sökfältet på översiktssidan gör det möjligt för användaren att söka efter specifika appar genom att skriva en del av appens namn, endast appar som uppfyller sökkriteriet kommer då visas på översiktssidan.
+
+
 
 
 
