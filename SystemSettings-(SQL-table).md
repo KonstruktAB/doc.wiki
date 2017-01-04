@@ -1,6 +1,7 @@
 The following settings are available to configure the system behavior
 
 | Key  | Description |
+| ------------- | ------------- |
 | DateTimeFormat | format for date time as used in the system. Default is yyyy-MM-dd HH:mm:ss.fff |
 | DateTimeFormatFrontEnd | format for data time as used in the apps. Default is yyyy-MM-dd HH:mm:ss.fff |
 | TenantId | TenantId in guid format. Default is "local" |
