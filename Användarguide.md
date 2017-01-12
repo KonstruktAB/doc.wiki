@@ -98,7 +98,7 @@ I fliken för Underliggande användare finns tre huvudfunktioner: chatta med und
 
 Vid sidan av namnen på de underliggande användarna finns boxar där det går att välja vems data som ska visas i rutnätet (gridet). Underliggande användares data går endast att se, inte editera, givet att den underliggande användaren inte har skickat in appen. Det går också att välja att inte se sin egen data genom att bocka ur Visa mina siffror.
 
-### 6.14 Komponentlista
+### 6.14 Lista över komponenter
 En app kan ha flera komponenter (vyer) med separata rutnät (grid), exempelvis kan en app för personalbudgetering a komponenter som lön, semesterdagar, pensionskostnader etc. I komponentlistan är det möjligt att navigera mellan olika komponenter i appen.
 
 
