@@ -209,7 +209,7 @@ _Example 9_
 </Expressions>
 ```
 
-Note that in some apps it is necessary to include checks for null, 0 or undefined values. Here is an example which uses the formula if B is 0. The formula works like this. ```c# <condition> ? <true part> : <false part>```
+Note that in some apps it is necessary to include checks for null, 0 or undefined values. Here is an example which uses the formula if B is 0. The formula works like this: ```<condition> ? <true part> : <false part>```
 
 ```xml
 <Expressions>
