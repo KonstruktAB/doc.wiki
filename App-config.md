@@ -208,6 +208,16 @@ _Example 9_
           </Expression>
 </Expressions>
 ```
+
+Note that in some apps it is necessary to include checks for null, 0 or undefined values. Here is an example which uses the value if it is not equal to 0 and 0 if not
+
+```xml
+<Expressions>
+          <Expression Name="E1" Value="[B] == 0 ? 0 : [A]/[B]" 
+           Title="Product of A over B" Aggregation="Sum" CategoryName="Category">
+          </Expression>
+</Expressions>
+```
 ### 5.1.4 AggregationExpressions
 
 ### 5.1.5 ColumnSortOrder
