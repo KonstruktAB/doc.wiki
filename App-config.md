@@ -327,13 +327,6 @@ _Example 14_
 ###5.2.3 Remove DimValue
 
 ``` xml
-<Component Id="RemovePerson" Type="Konstrukt_Std_Remove_Dim_Value" Description="Ta bort en anställd." Title="Ta bort en anställd.">
-      <Config DimensionId="Person">
-        <Dimensions DimensionId="Person" Name="Person" Description="Välj en person" MultiSelect="0" IgnoreCheckAccess="1"></Dimensions>
-      </Config>
-    </Component>
-
-
 
 <Component Id="RemoveDimValue" Type="Konstrukt_Std_Remove_Dim_Value" Description="Här har du möjlighet att ta bort en anställd." Title="Anställd">
       <Config DimensionId="Anstalld">
