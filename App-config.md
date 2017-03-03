@@ -1,12 +1,11 @@
 In this document, a guide to configure Apps in Konstrukt is presented.
 
 ## 1. Name and Description of App
-_ID_ should correspond to _AppID_ in the database as well as to the name of the XML-file. _Name_ is presented up to the left inside the application and in the "info"-tab to the right, also _Description_ is presented in the "info"-tab. Example 1 presents what the initial rows could look like.
+_ID_ should correspond to _AppID_ in the database as well as to the name of the XML-file. _Name_ is presented up to the left inside the application and in the "info"-tab to the right, also _Description_ is presented in the "info"-tab. Example 1 presents what the initial rows could look like. If the app should support decline of individual accessgroups, then include AllowPartialUserFlow="true".
 
 _Example 1_
 
 ```xml
-<?xml version="1.0" encoding="utf-8" ?>
 <App ID="Konstrukt_Std_App_Kontobudget" Name="Kontobudget" Description="Budgetering av intäkter och kostnader">
 <Config>
 ```
