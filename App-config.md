@@ -320,7 +320,43 @@ _Example 14_
 </Extensions>
 
 ```
+Configuration
 
+In order to handle adding and completing a dimension value the component config contains the following main tags.
+
+DefaultSettings
+Not currently used
+Config
+Not currently used
+NewDimensionValue (1): Adds a free text input field which enables adding a dimension value not already in the registry.
+DimensionId {string}: The unique identifier of the Dimension to add
+Name {string}: The name of the of the dimension, will be use for labels etc.
+Description {string}: End user description that will be shown on hovering.
+Dimensions (*): Adds one or more select element with dimension value options base on current user access.
+DimensionId {string}: The unique identifier of the Dimension of the Dimension values to select.
+Name {string}: The name of the dimension, will be used for labels etc.
+Description {string}: End user description that will be shown on hovering.
+MultiSelect {boolean}: Whether to use multi select to enable selecting multiple dimension values or single select.
+IsTarget {boolean}: Used for move dim value only. Whether this dimension is supposed to be the targeted dimension, which indicates the dimension value to actually move. Examples include moving and employee an employee from point A to B.
+RefreshOnSubmit {boolean}: It will trigger data reloads for other dimensions with the same DimensionId, this functionality works cross components. Also when used in move dimension value IsTarget is which dimension value to actually move, ie such as an employee.
+IgnoreCheckAccess {boolean}: Whether this dimension should base its list on accessable dimension values or not. When ommitted access will be checked.
+LimitDimValuesOnExistingValueTypes (*) {string}: Limits the dimension values that will be fetched to this select to those that have budget data for the provided ValuetypeId.
+ExcludeDimValuesOnExistingValueTypes (*) {string}: Excludes the dimension values that have budget data for provided ValueTypeId.
+FixedDimensionValues
+These values are not selected from user input but rather coded into the configuration file so that every time we add a dimension value these are added.
+ValueTypes
+When adding a new dimension value, it is added to one or more valuetypes. For each value type defined we reference the dimensions to bu used as defined in Dimensions and fixed dimensions.
+Dimtags
+It is possible to tag a dimension value.
+Extensions (*): Defines an optional part of the config. Examples include adding consultant valuetypes to an employee.
+Id {string}: The unique identifier of this extension.
+Name {string}: Used as a label in e.g the Checkbox extension.
+Description {string}: End user description that will be shown on hovering.
+Type {string}: The type of the extension, currently "Radio" and "Checkbox".
+Dimensions (): Requires Checkbox extension, see Dimensions under Config for more info.
+Options (*):
+Action {string}: Name of the action that will be selected.
+Description {string}: End user description that will be shown on hovering.
 ###5.2.2 Move DimValue
 
 ###5.2.3 Remove DimValue
