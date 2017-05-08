@@ -358,7 +358,16 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
 
 
 ### 5.2.2 Move DimValue
-
+``` xml
+<Component Id="MoveDimValue" Type="Konstrukt_Std_Move_Dim_Value" Description="Här kan du byta tjänst på en anställd" Title="Tjänst">
+      <Config DimensionId="Anstalld" DefaultAction="Move">
+        <Dimensions Name="Anstalld" DimensionId="Anstalld" Title="Namn" Description="Namn på personen som ska byta tjänst" MultiSelect="0" RefreshOnSubmit="1">
+          <LimitDimValuesOnExistingValueTypes>Manadslon</LimitDimValuesOnExistingValueTypes>
+        </Dimensions>
+        <Dimensions Name="Tjänst" DimensionId="Tjanst" Title="Namn" Description="Tjänst" MultiSelect="0" IsTarget="1" IgnoreCheckAccess="1"></Dimensions>
+      </Config>
+    </Component>
+``` 
 ### 5.2.3 Remove DimValue
 
 ``` xml
