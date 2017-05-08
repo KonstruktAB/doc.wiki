@@ -4,23 +4,23 @@ Det här dokumentet beskriver hur en användare navigerar i Konstrukt och är t�
 Översiktssidan är den första sidan som en användare möter efter att ha loggat in och den kan se olika ut från användare till användare, huvudsakligen beroende på vilka appar användaren har tillgång till. I figuren nedan presenteras ett exempel på en översiktssida med olika komponenter markerade och namngivna. Headern med Navigationsmeny, Aviseringar, Inställningar och "Logga ut" visas alltid, oavsett vilken sida som användaren besöker. 
 
 
-**BILD 1**
+![Översiktssida](https://cloud.githubusercontent.com/assets/12063200/21003713/2bc366d2-bd2d-11e6-9fa1-2f65650e9546.png)
 
 ## 1. Navigationsmeny
 Genom att klicka på ikonen för navigationsmenyn visas en "minivy" av översiktssidan, se figur nedan. Då den här menyn alltid är tillgänglig ger den användaren möjlighet att navigera mellan planer och appar utan att behöva återvända till översiktssidan. 
 
 
-**BILD 2**
+![Navigationsmeny](https://cloud.githubusercontent.com/assets/12063200/21004295/d75523b2-bd2f-11e6-98d4-6e39ed1e1cab.png)
 
 ## 2. Aviseringar 
 En användare får en ny avisering vid händelser som angår användaren, exempel på sådana händelser skulle kunna vara ett nytt chattmeddelande, en ny kommentar inuti en app, en underliggande användare har skickat in en app etc. Ikonen för aviseringar, ringklockan, är ifylld när det finns en ny avisering och vid sidan av ringklockan visas en siffra som presenterar antalet nya aviseringar. När användaren klickar på ringklockan visas aviseringshistoriken, där de nya aviseringarna är markerade med blåa punkter. När användaren klickar på en avisering dirigeras användaren till sidan med den aktuella händelsen. 
 
-**BILD 3**
+![Aviseringar](https://cloud.githubusercontent.com/assets/12063200/21004337/0dd1c1de-bd30-11e6-8154-aa31aa4d0726.png)
 
 ## 3. Inställningar
 I menyn för inställningar är det möjligt att ställa in språk, vidare har användare med administrationsrättigheter en knapp som leder dem till administrationsvyn. I figuren nedan finns det också en knapp för "Hjälp", men den funktionen är inte implementerad i den här versionen av Konstrukt.
 
-**BILD 4**
+![Inställningar](https://cloud.githubusercontent.com/assets/12063200/21005273/6b579aa0-bd34-11e6-9205-5adcc7d292d7.png)
 
 ## 4. Logga ut
 I det övre högra hörnet på översiktssidan finns namnet på den inloggade användaren presenterat. Ett klick på namnet gör att en ruta dyker upp med möjligheten att logga ut, se figur nedan. Användare som är administratörer kan i denna ruta även välja att emulera som en annan användare. 
