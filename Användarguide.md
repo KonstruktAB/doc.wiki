@@ -25,12 +25,12 @@ I menyn för inställningar är det möjligt att ställa in språk, vidare har a
 ## 4. Logga ut
 I det övre högra hörnet på översiktssidan finns namnet på den inloggade användaren presenterat. Ett klick på namnet gör att en ruta dyker upp med möjligheten att logga ut, se figur nedan. Användare som är administratörer kan i denna ruta även välja att emulera som en annan användare. 
 
-**BILD 5**
+![Logga ut](https://cloud.githubusercontent.com/assets/12063200/21004468/c8537fac-bd30-11e6-873a-1869ee4fa9eb.png)
 
 ## 5. Lista över planer
 En användare kan ha tillgång till flertalet planer innehållande olika applikationer. Listan över planer gör det möjligt för användaren att navigera mellan de olika planerna, se figuren nedan.
 
-**BILD 6**
+![Lista över planer](https://cloud.githubusercontent.com/assets/12063200/21004471/cc9e0d3e-bd30-11e6-91ed-0accccc2aeba.png)
 
 ## 6. App
 Samtliga användare har åtminstone en app som visas på deras översiktssida. Appar är, beroende på deras status, märkta med en av följande etiketter: Ej påbörjad, Pågående, Inskickad, Godkänd eller Underkänd. Alla appar förutom de med etikett Godkänd är grupperade under sektionen "Mina pågående appar" på översiktssidan, medan de applikationer med etikett Godkänd är placerade under "Mina klara appar". Etiketterna har följande innebörd:
@@ -43,7 +43,7 @@ Samtliga användare har åtminstone en app som visas på deras översiktssida. A
 
 Klickar användaren på en app kommer den appen öppnas. Ett exempel på hur en app kan se ut med tillhörande data och funktioner presenteras i figuren nedan.
 
-**BILD 7**
+![App](https://cloud.githubusercontent.com/assets/12063200/21004481/d9b52340-bd30-11e6-9615-98885c5f45c9.png)
 
 ### 6.1 Ångra
 Knappen Ångra gör så att användaren kan ångra sina nyligen gjorda ändringar i datacellerna, men endast fram till sidan senast uppdaterades eller senaste publicering/återställning av data gjordes (Publicering och Återställa kommer förklaras i sektion 6.2-6.3). Ångra-knappen är inte tillgänglig när användaren öppnar en app men blir det så fort en ändring i en datacell har gjorts.
@@ -64,7 +64,7 @@ Syftet med Ladda om är att en godkännare som tittar på underliggandes data al
 ### 6.5 Dimension
 Uttrycket dimension kan referera till nästan vad som helst beroende på vad appen innehåller, exempel kan vara Anställd, Butik, Skola etc. Den här menyn tillåter en användare att exempelvis lägga till en ny anställd i en app för personalbudgetering, en ny butik i en app för försäljning etc. Förutom att lägga till finns det också möjlighet att flytta eller ta bort, see figur nedan. Flytta skulle kunna innebära att flytta en anställd mellan två verksamheter. 
 
-**BILD 8**
+![Dimension](https://cloud.githubusercontent.com/assets/12063200/21004660/cf2c88fe-bd31-11e6-9494-af211f779e39.png)
 
 ### 6.6 Referens
 När en användare arbetar med data i en app kan det vara önskvärt att ha referensdata presenterat intill, som föregående års data eller liknande. I meny Referens finns det möjlighet att välja vilket referensdata som ska presenteras, som "Budget 2016" eller "Utfall 2016".
@@ -79,7 +79,7 @@ Som det går att se i figuren nedan finns det vita såväl som grå rader i list
 
 Det är möjligt att välja vita såväl som gråa rader vid filtrering. Valet av filter bekräftas genom att klicka på den gröna bocken som dyker upp nedanför listan eller genom att klicka på det skuggade området vid sidan av listorna. 
 
-**BILD 9**
+![Filter](https://cloud.githubusercontent.com/assets/12063200/21004809/88532fb8-bd32-11e6-99b1-262d1546445e.png)
 
 ### 6.9 Rensa filter
 Knappen Rensa filter tar bort valda filter men behåller underliggande användares data (om någon), vilket innebär att underliggande användares data kan fortfarande visas. 
