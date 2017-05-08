@@ -87,20 +87,27 @@ Knappen Rensa filter tar bort valda filter men behåller underliggande användar
 ### 6.10 Information
 Status, Godkännare, Senast ändrad, Senast publicerad och Komponenter är presenterade i informationsfliken, se figur nedan. Möjlig status för app är Ej påbörjad, Pågående, Inskickad, Godkänd och Underkänd (mer information om olika status finns i introduktionen av sektion 6). Godkännare syftar på den användare som godkänner appen, Senast ändrad och Senast publicerad refererar till tidpunkter som appen senast var ändrad respektive publicerad. Komponenter är i det här avseendet olika vyer i en app, till exempel i en app för personalbudgetering kan det finnas en komponent (vy) där användaren ska mata in månadslöner och en annan vy där semesterersättningar ska budgeteras. 
 
+![Information](https://cloud.githubusercontent.com/assets/12063200/21004876/de069d64-bd32-11e6-9fd1-380beaa21ec7.png)
+
 ### 6.11 Kommentarer
 Användare har möjlighet att skriva en kommentar inuti en app som samtliga användare med tillgång till den appen kan se, det kan göras i kommentarsfliken som visas i figuren nedan. En kommentar kan gälla en generell fråga som berör samtliga användare i appen, exempelvis vad en specifik kostnadspost är tänkt att innehålla. När en ny kommentar har skrivits får samtliga användare med tillgång till appen en avisering, förutom den användare som skrev kommentaren. Det är möjligt att svara direkt under en kommentar genom att "kommentera på kommentaren", vidare går det också radera sin egen kommentar så länge ingen annan har svarat på kommentaren. 
 
+![Kommentarer](https://cloud.githubusercontent.com/assets/12063200/21004881/e423c0c8-bd32-11e6-9b65-7f1c09b154ed.png)
+
 ### 6.12 Min process
 I fliken för Min process kan användaren kommunicera med sin godkännare, det finns chatt och möjlighet att skicka in app för godkännande. En användare skickar in sin app när han eller hon är klar och vill ha den godkänd av överliggande användare (godkännare). När appen skickas in sker även en publicering för att se till att det är den senaste datan som skickas in. Användaren skickar in appen genom att klicka på bocken ovanför chatten i fliken för Min process, efter det dyker en ruta upp där användaren får bekräfta att appen ska skickas in samt möjlighet att skicka med ett meddelande till godkännaren. Direkt efter att inskicket har gjorts guidas användaren till översiktssidan och appen kommer vara otillgänglig tills inskicket har processats, vilket kan ta upp till en minut. För att skicka in en app krävs det att underliggande användares data är inskickat och godkänt. Se fliken för Min process i figuren nedan.
+
+![Min process](https://cloud.githubusercontent.com/assets/12063200/21004887/e90ce740-bd32-11e6-80ae-5b17e2c8912e.png)
 
 ### 6.13 Underliggande
 I fliken för Underliggande användare finns tre huvudfunktioner: chatta med underliggande användare, godkänna/underkänna inskickade appar och bestämma vems data som ska visas. För att komma åt chattfunktionen klickar användaren på namnet på den underliggande användaren som ämnas att skriva till. Godkänna en app görs genom att klicka på bocken och underkänna en app görs genom att klicka på krysset, båda är placerade ovanför chatten som går att se i figuren nedan.
 
 Vid sidan av namnen på de underliggande användarna finns boxar där det går att välja vems data som ska visas i rutnätet (gridet). Underliggande användares data går endast att se, inte editera, givet att den underliggande användaren inte har skickat in appen. Det går också att välja att inte se sin egen data genom att bocka ur Visa mina siffror.
 
+![Underliggande](https://cloud.githubusercontent.com/assets/12063200/21004891/ee72e0ae-bd32-11e6-967d-a8a12b3c6056.png)
+
 ### 6.14 Lista över komponenter
 En app kan ha flera komponenter (vyer) med separata rutnät (grid), exempelvis kan en app för personalbudgetering a komponenter som lön, semesterdagar, pensionskostnader etc. I komponentlistan är det möjligt att navigera mellan olika komponenter i appen.
-
 
 ### 6.15 Rutnät (grid)
 Rutnätet är området där data presenteras och där användaren förväntas mata in data. En blå linje i toppen på en kolumn indikerar att användaren förväntas mata in data i den kolumnen, de cellerna är vita. Grå celler å andra sidan går inte att mata in data i, de kan innehålla referensvärden eller värden som räknats fram utifrån värden i andra celler. Utöver färgen på cellerna är även värdena i cellerna färgsatta i en av följande tre färger: blå, svart eller orange. Blåa värden indikerar att värdet endast är ett förslagsvärde som inte har editerats av användaren, medan svarta värden har blivit editerade av användaren. Orangea värden indikerar att värdet är ett resultat av en beräkning och är därför ej editerbar. 
