@@ -12,8 +12,8 @@ Genom att klicka på ikonen för navigationsmenyn visas en "minivy" av översikt
 
 ![Navigationsmeny](https://cloud.githubusercontent.com/assets/12063200/21004295/d75523b2-bd2f-11e6-98d4-6e39ed1e1cab.png)
 
-## 2. Aviseringar 
-En användare får en ny avisering vid händelser som angår användaren, exempel på sådana händelser skulle kunna vara ett nytt chattmeddelande, en ny kommentar inuti en app, en underliggande användare har skickat in en app etc. Ikonen för aviseringar, ringklockan, är ifylld när det finns en ny avisering och vid sidan av ringklockan visas en siffra som presenterar antalet nya aviseringar. När användaren klickar på ringklockan visas aviseringshistoriken, där de nya aviseringarna är markerade med blåa punkter. När användaren klickar på en avisering dirigeras användaren till sidan med den aktuella händelsen. 
+## 2. Notifiering 
+En användare får en ny notifiering vid händelser som angår användaren, exempel på sådana händelser skulle kunna vara ett nytt chattmeddelande, en ny kommentar inuti en app, en underliggande användare har skickat in en app etc. Ikonen för notifieringar, ringklockan, är ifylld när det finns en ny notifiering och vid sidan av ringklockan visas en siffra som presenterar antalet nya notifieringar. När användaren klickar på ringklockan visas notifieringshistoriken, där de nya notifieringarna är markerade med blåa punkter. När användaren klickar på en notifiering dirigeras användaren till sidan med den aktuella händelsen. 
 
 ![Aviseringar](https://cloud.githubusercontent.com/assets/12063200/21004337/0dd1c1de-bd30-11e6-8154-aa31aa4d0726.png)
 
