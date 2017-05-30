@@ -37,6 +37,7 @@ Dimension values filter
 </Filters>
 ```
 Dim tags filter
+```xml
 <Filters>
           <Filter>
             <DimTags DimensionId="Kund" DimTagGroupId="6">
@@ -45,7 +46,7 @@ Dim tags filter
             <Dimensions/>
           </Filter>
         </Filters>
-
+```
 * **ValueTypes** – Every DataSet contains at least one ValueType, here is _Name_ required and _Value_ is specified as the Id of the ValueType. How the ValueType is aggregated has to be specified as well, as a sum or an average, where _Aggregation_ either should take on the value of "Sum" or of "Avg".  In addition to this, there are some other attributes which could be specified as well (optional):
 	- _SpreadValue_ - defines the distribution approach. Possible values: Proportional = "0", Even = "1", SetValue = "3".
 	- _AggregateExpression_ - **Description**. Possible values: "AETG"
