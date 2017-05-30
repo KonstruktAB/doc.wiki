@@ -23,12 +23,17 @@ The data which will be presented in the app is specified in _DataSet_, where eve
 * **Filter** – In a DataSet it is possible to exclude certain data by applying a filter, this is done by using specific DimTags or DimensionValues (Notice: This is not the filter managed by the user in the application, this is a static filter where excluded data is not available to the user). Using DimTags; set _DimensionId_ to Id of related Dimension, _DimTagGroupId_ to Id for belonging DimTagGroup, and then specify desired DimTags by _Name_ and _Value_. 
 
 ```xml
-<Dimensions>
-              <Dimension Name="Konto" Value="Konto">
-                <DimensionValue Value="35300" />
-                <DimensionValue Value="54200" />
-              </Dimension>
-            </Dimensions>
+<Filters>
+ <Filter>
+  <DimTags />
+  <Dimensions>
+   <Dimension Name="Konto" Value="Konto">
+    <DimensionValue Value="35300" />
+    <DimensionValue Value="54200" />
+   </Dimension>
+  </Dimensions>
+ </Filter>
+</Filters>
 ```
 
 * **ValueTypes** – Every DataSet contains at least one ValueType, here is _Name_ required and _Value_ is specified as the Id of the ValueType. How the ValueType is aggregated has to be specified as well, as a sum or an average, where _Aggregation_ either should take on the value of "Sum" or of "Avg".  In addition to this, there are some other attributes which could be specified as well (optional):
