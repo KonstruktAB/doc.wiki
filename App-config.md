@@ -332,8 +332,32 @@ _Example 13_
       </Config>
 </Component>
 ```
-
 If the dimvalue added belongs to a dimension which determines access, then it is possible to select a user who should have the access and to which app. When specifying app, the value should correspond to AppId in database. See example 14 to get more details of how to set access for an added dimvalue.
+
+_Example 13-2_ 
+
+``` xml
+ <Component Id="AddDimValue" Type="Konstrukt_Std_Add_Dim_Value" Description="Lägg till bidrag på skola från lista" Title="Befintliga bidrag">
+      <Config DimensionId="Bidrag">
+        <Dimensions DimensionId="Ansvar" Name="Ansvar" MultiSelect="0"></Dimensions>
+        <Dimensions DimensionId="Bidrag" Name="Bidrag" MultiSelect="0" RefreshOnSubmit="1">
+          <DependentDimensions>Ansvar</DependentDimensions>
+          <DependentDimensions>Central</DependentDimensions>
+          <ExcludeDimValuesOnExistingValueTypes>OvrigBidrag</ExcludeDimValuesOnExistingValueTypes>
+        </Dimensions>
+        <FixedDimensions DimensionId="Central" Name="Central">
+          <Values>1</Values>
+        </FixedDimensions>
+        <ValueTypes Id="OvrigBidrag">
+          <Dimensions>Ansvar</Dimensions>
+          <Dimensions>Bidrag</Dimensions>
+          <Dimensions>Central</Dimensions>
+          <DecimalValue>0</DecimalValue>
+        </ValueTypes>
+      </Config>
+    </Component>
+``` 
+Example illustrating a component configured not to show values that are already added to "OvrigBidrag" and the list of possible Bidrag's changes when switching Ansvar or Central.
 
 _Example 14_
 
