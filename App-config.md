@@ -165,6 +165,8 @@ Use case could be to group accounts. Values: "True", "False"
 *	_SecondGroupingSortOrder_ – enables column sorting. Values: Ascending = ”asc”, Descending = ”desc”
 *	_DataIncludesReferences_ - set to "True" if references are in use. 
 *	_EditAggregateHeaders_ – **Description**
+*       _SortFirstGroupingByDimValueName_ - Sorts first column by DimValueName.
+*       _SortSecondGroupingByDimValueName_ - Sorts second column by DimValueName.
 
 _Example 5_
 
