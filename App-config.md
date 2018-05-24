@@ -320,6 +320,9 @@ _Example 13_
           <Values>11</Values>
           <Values>12</Values>
         </FixedDimensions>
+ <DimTags DimensionId="Kategori" DimTagGroupName="CostCentre">
+          <GetFromDimension>CostCentre</GetFromDimension>
+        </DimTags>
         <ValueTypes Id="Salary">
           <Dimensions>Employee</Dimensions>
           <Dimensions>CostCentre</Dimensions>
