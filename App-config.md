@@ -389,7 +389,7 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
 	- Name {string}: The name of the dimension, will be used for labels etc.
 	- Description {string}: End user description that will be shown on hovering.
 	- MultiSelect {boolean}: Whether to use multi select to enable selecting multiple dimension values or single select.
-	- IsTarget {boolean}: Used for move dim value only. Whether this dimension is supposed to be the targeted dimension, which indicates the dimension value to actually move. Examples include moving and employee an employee from point A to B.
+	- IsTarget {boolean}: Used for move dim value only. Whether this dimension is supposed to be the targeted dimension, which indicates the dimension value to actually move. Examples include moving and employee an employee from point A to B. Note that this is mandatory for movedimvalue...
 	- RefreshOnSubmit {boolean}: It will trigger data reloads for other dimensions with the same DimensionId, this functionality works cross components. Also when used in move dimension value IsTarget is which dimension value to actually move, ie such as an employee.
 	- IgnoreCheckAccess {boolean}: Whether this dimension should base its list on accessable dimension values or not. When ommitted access will be checked.
 	- LimitDimValuesOnExistingValueTypes (*) {string}: Limits the dimension values that will be fetched to this select to those that have budget data for the provided ValuetypeId.
