@@ -78,10 +78,7 @@ _Example 2_
           <ValueType Aggregation="Sum" Name="Kostnader" Value="AvtalCloudPublicKostnader"/>
         </ValueTypes>
 		<InitialValues Enabled="True">
-			<Dimensions DimensionId="ValueTypeID">
-				<Values>AvtalCloudPublicIntakter</Values>
-				<Values>AvtalCloudPublicKostnader</Values>
-			</Dimensions>
+
             <Dimensions DimensionId="Kst"/>
 			<Dimensions DimensionId="Period">
 				<Values>1</Values>
