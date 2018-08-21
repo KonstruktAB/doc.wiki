@@ -110,6 +110,16 @@ _Example 2_
     </Datasets>
 ```
 
+To add initialvalues in a reference data set see Example 3. Id refers to the Id of the reference dataset. The initialvalues will be exactly the same as the reference dataset.
+_Example 3_
+```xml
+<InitialValues Enabled="True"> 
+   <References> 
+     <Ids>42</Ids> 
+   </References> 
+</InitialValues>
+```
+
 ## 3. Filter
 It is possible for a user to filter data by Dimensions and DimTagGroups. To specify the Dimensions and DimTagGroups that should be included in the filter, Id for each one of them are required (see example 3). It is also possible to present DimValueName before DimValueNo in filter by ShowNameFirst="true", default is DimValueNo before DimValueName.
 
