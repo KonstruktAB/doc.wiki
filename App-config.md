@@ -102,6 +102,10 @@ _Example 2_
 				<Values>16</Values>
 				<Values>17</Values>
 			</Dimensions>
+                  <Dimensions DimensionId="Period" DimTagGroupId="316">
+                                <Values>1</Values>
+                                <Values>3</Values>
+                  </Dimensions>
 		</InitialValues>
       </DataSet>
     </Datasets>
