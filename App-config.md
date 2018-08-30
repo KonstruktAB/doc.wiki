@@ -326,7 +326,11 @@ _Example 13_
 <Component Id="AddDimValue" Type="Konstrukt_Std_Add_Dim_Value" Description="Add a new employee" Title="Employee">
       <Config DimensionId="Employee">
         <NewDimensionValue DimensionId="Employee" Title="Name" Name="Employee" Description="Specify name of employee" SpecifyDimValueNo="1"></NewDimensionValue>
-        <Dimensions DimensionId="CostCentre" Name="Cost Centre" MultiSelect="0" HideDimValueNo="1"></Dimensions>
+        <Dimensions DimensionId="CostCentre" Name="Cost Centre" MultiSelect="0" HideDimValueNo="1">
+           <LimitedDimTagGroups DimTagGroupName="Active_Costcenters">
+             <DimTags>Active</DimTags>
+          </LimitedDimTagGroups>
+        </Dimensions>
         <FixedDimensions DimensionId="Period" Name="Period">
           <Values>1</Values>
           <Values>2</Values>
@@ -359,6 +363,7 @@ _Example 13_
 </Component>
 ```
 If the dimvalue added belongs to a dimension which determines access, then it is possible to select a user who should have the access and to which app. When specifying app, the value should correspond to AppId in database. See example 14 to get more details of how to set access for an added dimvalue.
+LimitedDimTagGroups controls list based on items in tag group
 
 _Example 13-2_ 
 
