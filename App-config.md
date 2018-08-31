@@ -266,7 +266,21 @@ Note that in some apps it is necessary to include checks for null, 0 or undefine
 </Expressions>
 ```
 ### 5.1.4 AggregationExpressions
+In order to make aggregate headers aggregate is a specific manner an AggregationExpressions needs to be created. See example below of how to calculate a diff footer in percentage if and only if there are any values
 
+```xml
+<Expressions>
+          <Expression Name="ESumB" Value="[40]+[60]" Title="Budget" FormatCode="0" Aggregation="Sum" CategoryName="Total" ViewPrecision="0"></Expression>
+          <Expression Name="ESumU" Value="[40R]+[60R]" Title="Utfall" FormatCode="0" Aggregation="Sum" CategoryName="Total" ViewPrecision="0"></Expression>
+
+          <Expression Name="EJMFProcentTot" Value="[ESumB] == 0 ? 0 : [ESumU]/[ESumB] " Title="Utfall" FormatCode="2" Aggregation="Sum" CategoryName="Total" ViewPrecision="1" AggregationExpression="AEJMFProcentTot"></Expression>
+        </Expressions>
+        
+        <AggregationExpressions>
+          <AggregationExpression Name="AEJMFProcentTot" Value="[ESumU]/[ESumB]" FormatCode="2"></AggregationExpression>
+        </AggregationExpressions>
+        <Columns>
+```
 ### 5.1.5 ColumnSortOrder
 In some cases it can be necessary to specify the columns and in which order they should be presented, this is done by using ColumnSortOrder. Dimensions, ValueTypes and Expressions can be specified in ColumnSortOrder. If using Expressions in ColumnSortOrder you also have to specify columns for the ValueTypes which the expression is based upon, but it is possible to hide columns by using Visible="False". To specify a total column (Summaryfield), Subfields is required in Pivotables ("total column" is default if not using ColumnSortOrder). 
 
