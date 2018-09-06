@@ -316,9 +316,17 @@ _Example 12_
 	<Rule Name="SummaryCheck" Value="[11.FTE]+[11.Foraldraledighet] &lt;= 100" />
 	<Rule Name="SummaryCheck" Value="[12.FTE]+[12.Foraldraledighet] &lt;= 100" />
 </Rules>
+```
 
+### 5.1.7 Mandatory Filter Selection
+It is possible to require one or more dimension values in the app filter
 
 ```
+<RequiredFilterSelections>
+            <RequiredFilterSelection Name="Filter" Value="Period" Message="Gör ett månadsurval" MaxSelections="100" />
+        </RequiredFilterSelections>
+```
+
 
 
 
