@@ -131,6 +131,29 @@ _Example 4_
 </InitialValues>
 ```
 
+To lock specific dimvalues, e.g. lock certain months during forecast, see example 5. It is also possible to lock based on a dimtaggroup, see example 6.
+
+_Example 5_
+```xml
+<LockedValues Enabled="True" DimensionId="Period">
+            <Values>1</Values>
+            <Values>2</Values>
+            <Values>3</Values>
+            <Values>4</Values>
+            <Values>5</Values>
+            <Values>6</Values>
+            <Values>7</Values>
+            <Values>8</Values>
+        </LockedValues>
+```
+
+_Example 6_
+```xml
+<LockedValues Enabled="True" DimensionId="Period" DimTagGroupId="123">
+            <Values>1</Values>
+        </LockedValues>
+```
+
 ## 3. Filter
 It is possible for a user to filter data by Dimensions and DimTagGroups. To specify the Dimensions and DimTagGroups that should be included in the filter, Id for each one of them are required (see example 3). It is also possible to present DimValueName before DimValueNo in filter by ShowNameFirst="true", default is DimValueNo before DimValueName.
 
