@@ -505,3 +505,14 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
       </Config>
     </Component>
 ```
+
+### 5.3 New grid
+
+``` xml
+<Component Id="1" Type="Grid" Title="Ny grid" DatasetId="0" ReferenceDatasetId="1" EnableUserConfig="false">
+  <Groupings Value="Konto" />
+  <Intermediaries Value="Resultatenhet" />
+  <Pivots Value="Period" />
+  <Pivots Value="DataType" />
+</Component>
+```
