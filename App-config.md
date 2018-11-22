@@ -62,7 +62,7 @@ _Example 2_
             <Grouping Name="AO" Value="AO" IncludeDimValueNo="True"/>
             <Grouping Name="Kund" Value="Kund" IncludeDimValueNo="True"/>
 			<Grouping Name="Period" Value="Period" />
-			<Grouping Name="ValueTypeId" Value="ValueTypeID"/>
+			<Grouping Name="ValueTypeId" Value="ValueTypeId"/>
           </Initial>
         </Groupings>
         <Filters>
