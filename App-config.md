@@ -517,4 +517,28 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
       <Pivots Value="ValueTypeId" />
       <Footer Visible="True"></Footer>
     </Component>
+
+<DataSet Id="2" Name="name2" Type="Plan">
+        <Groupings>
+          <Initial>
+            <Grouping Name="Enhet" Value="DimTagNo" DimensionId="Enhet" DimTagGroupId="3" />
+            <Grouping Name="Finansiär" Value="Finansiar" IncludeDimValueNo="True" />
+            <Grouping Name="Enhet" Value="Enhet" IncludeDimValueNo="True" />
+            <Grouping Name="SyssEnhet" Value="SyssEnhet" IncludeDimValueNo="True" />
+            <Grouping Name="Aktivitet" Value="Aktivitet" IncludeDimValueNo="True" />
+          </Initial>
+        </Groupings>
+        <LockedValues Enabled="True" DimensionId="ValueTypeId">
+          <Values>FinansiarEnhet</Values>
+        </LockedValues>
+        <Filters>
+          <Filter>
+            <DimTags />
+            <Dimensions />
+          </Filter>
+        </Filters>
+        <ValueTypes>
+          <ValueType Aggregation="Sum" Name="Budgetram" Value="FinansiarEnhet" />
+        </ValueTypes>
+</DataSet>
 ```
