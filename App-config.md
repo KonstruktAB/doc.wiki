@@ -531,6 +531,11 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
         <LockedValues Enabled="True" DimensionId="ValueTypeId">
           <Values>FinansiarEnhet</Values>
         </LockedValues>
+        <Expressions>
+          <Dimensions DimensionId="Period">
+            <Expression Precision="0" Format="0" Aggregation="Sum" DimValueName="Helår" DimValueNo="Helar" Value="([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6] + [Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
+          </Dimensions>
+        </Expressions>
         <Filters>
           <Filter>
             <DimTags />
