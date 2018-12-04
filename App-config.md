@@ -41,7 +41,7 @@ Dim tags filter
 <Filters>
           <Filter>
             <DimTags DimensionId="Kund" DimTagGroupId="6">
-				<DimTag Name="Norden" Value="1">
+				<DimTag Name="Norden" Value="1"></DimTag>
 			</DimTags>
             <Dimensions/>
           </Filter>
