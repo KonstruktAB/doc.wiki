@@ -533,7 +533,13 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
         </LockedValues>
         <Expressions>
           <Dimensions DimensionId="Period">
-            <Expression Precision="0" Format="0" Aggregation="Sum" DimValueName="Helår" DimValueNo="Helar" Value="([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6] + [Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
+        <Expressions>
+          <Dimensions DimensionId="Period">
+            <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jan-Jun" DimValueNo="0JanJun" Value="([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6])/ ([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6] + [Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
+            <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jul-Dec" DimValueNo="0JulDec" Value="([Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])/ ([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6] + [Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
+            <Expression Precision="1" Format="2" Aggregation="Avg" DimValueName="Difference" DimValueNo="0" Value="[Period.0JanJun] - [Period.0JulDec]" />
+          </Dimensions>
+        </Expressions>
           </Dimensions>
         </Expressions>
         <Filters>
