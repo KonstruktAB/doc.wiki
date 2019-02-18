@@ -253,7 +253,7 @@ _Example 7_
 ```xml
  <Pivotables>
           <Pivoteable Value="Period" subFields="EmploymentRate,Salary" />
-          <Pivoteable Value="ValueTypeID" subFields="EmploymentRate,Salary" />
+          <Pivoteable Value="ValueTypeId" subFields="EmploymentRate,Salary" />
  </Pivotables>
  <Groupables>
           <Groupable Value="Employee" />
