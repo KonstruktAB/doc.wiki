@@ -539,8 +539,6 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
         </ValueTypes>
 </DataSet>
 
-
-
 ``` xml
     <Component Id="3" Type="Grid" Title="Sammanställning Fördelning" DatasetId="2" ReferenceDatasetId="1" EnableUserConfig="true" EnableRowTotals="false">
       <Groupings Value="Finansiar" />
