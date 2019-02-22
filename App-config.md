@@ -508,16 +508,6 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
 
 ### 5.3 New grid
 
-``` xml
-    <Component Id="3" Type="Grid" Title="Sammanställning Fördelning" DatasetId="2" EnableUserConfig="true" EnableRowTotals="false">
-      <Groupings Value="Finansiar" />
-      <Groupings Value="Enhet_3" />
-      <Groupings Value="Enhet" />
-      <Intermediaries Value="Aktivitet" />
-      <Pivots Value="ValueTypeId" />
-      <Footer Visible="True"></Footer>
-    </Component>
-
 <DataSet Id="2" Name="name2" Type="Plan">
         <Groupings>
           <Initial>
@@ -548,4 +538,18 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
           <ValueType Aggregation="Sum" Name="Budgetram" Value="FinansiarEnhet" />
         </ValueTypes>
 </DataSet>
+
+
+
+``` xml
+    <Component Id="3" Type="Grid" Title="Sammanställning Fördelning" DatasetId="2" ReferenceDatasetId="1" EnableUserConfig="true" EnableRowTotals="false">
+      <Groupings Value="Finansiar" />
+      <Groupings Value="Enhet_3" />
+      <Groupings Value="Enhet" />
+      <Intermediaries Value="Aktivitet" />
+      <Pivots Value="DataType" />
+      <Footer Visible="True"></Footer>
+    </Component>
+
+
 ```
