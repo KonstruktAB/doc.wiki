@@ -552,5 +552,6 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
       <Intermediaries Value="Aktivitet" />
       <Pivots Value="DataType" />
       <Footer Visible="True"></Footer>
+      <RequiredFilters Name="Filter" Value="Period" Message="Gör ett månadsurval" MaxSelections="1" />
     </Component>
 ```
