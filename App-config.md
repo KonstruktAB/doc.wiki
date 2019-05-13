@@ -528,15 +528,13 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
             <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jul-Dec" DimValueNo="0JulDec" Value="([Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])/ ([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6] + [Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
             <Expression Precision="1" Format="2" Aggregation="Avg" DimValueName="Difference" DimValueNo="0" Value="[Period.0JanJun] - [Period.0JulDec]" />
           </Dimensions>
-
           <Dimensions DimensionId="ValueTypeId">
             <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Summa basvärde" DimValueNo="SummaBasvarde" Value="[ValueTypeId.BasvardeMark]+[ValueTypeId.BasvardeByggnad]" />
-<Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="7012" DimValueNo="7012" Value="[Tjanst.5] == null ? [ValueTypeId.Summa] : 0 " />
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="7012" DimValueNo="7012" Value="[Tjanst.5] == null ? [ValueTypeId.Summa] : 0 " />
           </Dimensions>
           <Dimensions DimensionId="DataType">
             <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Diff fg år" DimValueNo="Diff1" Value="[DataType.Plan] - [DataType.Reference_3]" />
           </Dimensions>
-
         </Expressions>
         <Filters>
           <Filter>
@@ -547,7 +545,6 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
         <ValueTypes>
           <ValueType Aggregation="Sum" Name="Budgetram" Value="FinansiarEnhet" />
         </ValueTypes>
-
 </DataSet>
 
     <Component Id="3" Type="Grid" Title="Sammanställning Fördelning" DatasetId="2" ReferenceDatasetId="1" EnableUserConfig="true" EnableRowTotals="false">
