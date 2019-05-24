@@ -546,7 +546,10 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
           <ValueType Aggregation="Sum" Name="Budgetram" Value="FinansiarEnhet" />
         </ValueTypes>
 </DataSet>
-
+<References>
+      <!-- <Reference Id="3" Name="Ack. Utfall 2018 (tkr)" Selected="true" /> -->
+      <Reference Id="3" Name="Fg år (tkr)" />
+</References>
     <Component Id="3" Type="Grid" Title="Sammanställning Fördelning" DatasetId="2" ReferenceDatasetId="1" EnableUserConfig="true" EnableRowTotals="false">
       <Groupings Value="Finansiar" />
       <Groupings Value="Enhet_3" />
