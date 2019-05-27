@@ -288,6 +288,15 @@ Note that in some apps it is necessary to include checks for null, 0 or undefine
           </Expression>
 </Expressions>
 ```
+Nest expressions like so. Note that the expression is acceassable through [ValueTypeId.DimValueNo], ie [ValueTypeId.semestertimmar] in this case
+```xml
+<Expressions>
+          <Dimensions DimensionId="ValueTypeId">
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Semester (Timmar)" DimValueNo="semestertimmar" Value="[ValueTypeId.Semester]*8*30" />
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Planerbar Tid (Timmar)" DimValueNo="planerbartid" Value="[ValueTypeId.Normaltid]-[ValueTypeId.semestertimmar]-[ValueTypeId.ATK]-[ValueTypeId.Sjukfranvaro]*([ValueTypeId.Normaltid]-[ValueTypeId.semestertimmar]-[ValueTypeId.ATK])" />
+          </Dimensions>
+        </Expressions>
+```
 ### 5.1.4 AggregationExpressions
 In order to make aggregate headers aggregate is a specific manner an AggregationExpressions needs to be created. See example below of how to calculate a diff footer in percentage if and only if there are any values
 
