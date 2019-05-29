@@ -559,7 +559,7 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
       <!-- <Reference Id="3" Name="Ack. Utfall 2018 (tkr)" Selected="true" /> -->
       <Reference Id="3" Name="Fg år (tkr)" />
 </References>
-    <Component Id="3" Type="Grid" Title="Sammanställning Fördelning" DatasetId="2" ReferenceDatasetId="1" EnableUserConfig="true" EnableRowTotals="false">
+    <Component Id="3" Type="Grid" Title="Sammanställning Fördelning" DatasetId="2" EnableUserConfig="true" EnableRowTotals="false">
       <Groupings Value="Finansiar" />
       <Groupings Value="Enhet_3" />
       <Groupings Value="Enhet" />
