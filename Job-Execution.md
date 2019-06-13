@@ -1,5 +1,4 @@
-AnyType=0
-PlanCalculation = 2
-ApplyApp=3
-SubmitApp=4
-CheckCalcs=5
+PlanCalculation = 2 <br>
+ApplyApp = 3 <br>
+SubmitApp = 4 <br>
+CheckCalcs = 5 <br>
