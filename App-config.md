@@ -135,23 +135,24 @@ To lock specific dimvalues, e.g. lock certain months during forecast, see exampl
 
 _Example 5_
 ```xml
-<LockedValues Enabled="True" DimensionId="Period">
-            <Values>1</Values>
-            <Values>2</Values>
-            <Values>3</Values>
-            <Values>4</Values>
-            <Values>5</Values>
-            <Values>6</Values>
-            <Values>7</Values>
-            <Values>8</Values>
-        </LockedValues>
+<LockedValues Enabled="True">
+           <Dimensions DimensionId="Verksamhet">
+               <Values>35</Values>
+           </Dimensions>
+           <Dimensions DimensionId="Konto" DimTagGroupId="38">
+               <Values>32</Values>
+           </Dimensions>
+</LockedValues>
 ```
 
 _Example 6_
 ```xml
-<LockedValues Enabled="True" DimensionId="Period" DimTagGroupId="123">
-            <Values>1</Values>
-        </LockedValues>
+<LockedValues Enabled="True">
+           <Dimensions DimensionId="Verksamhet">
+               <Values>35</Values>
+               <Values>36</Values>
+           </Dimensions>
+</LockedValues>
 ```
 
 ## 3. Filter
@@ -528,8 +529,10 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
             <Grouping Name="Aktivitet" Value="Aktivitet" IncludeDimValueNo="True" />
           </Initial>
         </Groupings>
-        <LockedValues Enabled="True" DimensionId="ValueTypeId">
-          <Values>FinansiarEnhet</Values>
+        <LockedValues Enabled="True">
+           <Dimensions DimensionId="Verksamhet">
+               <Values>35</Values>
+           </Dimensions>
         </LockedValues>
         <Expressions>
           <Dimensions DimensionId="Period">
