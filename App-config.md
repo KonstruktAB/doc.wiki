@@ -131,16 +131,14 @@ _Example 4_
 </InitialValues>
 ```
 
-To lock specific dimvalues, e.g. lock certain months during forecast, see example 5. It is also possible to lock based on a dimtaggroup, see example 6.
+To lock specific dimvalues, e.g. lock certain months during forecast, see example 5. It is also possible to lock based on a dimtaggroup or ValueTypeId, see example 6.
 
 _Example 5_
 ```xml
 <LockedValues Enabled="True">
            <Dimensions DimensionId="Verksamhet">
                <Values>35</Values>
-           </Dimensions>
-           <Dimensions DimensionId="Konto" DimTagGroupId="38">
-               <Values>32</Values>
+               <Values>36</Values>
            </Dimensions>
 </LockedValues>
 ```
@@ -148,9 +146,11 @@ _Example 5_
 _Example 6_
 ```xml
 <LockedValues Enabled="True">
-           <Dimensions DimensionId="Verksamhet">
-               <Values>35</Values>
-               <Values>36</Values>
+           <Dimensions DimensionId="ValueTypeId"> 
+               <Values>TimprisBefKund</Values> 
+           </Dimensions>
+           <Dimensions DimensionId="Konto" DimTagGroupId="38">
+               <Values>32</Values>
            </Dimensions>
 </LockedValues>
 ```
