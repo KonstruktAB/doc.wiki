@@ -13,7 +13,7 @@ _Example 1a_
 
 
 ## 2. DataSet
-The data which will be presented in the app is specified in _DataSet_, where every view (grid) in the app corresponds to a specific DataSet. A dataset is structured according to the sections Groupings, Filters, ValueTypes, InitialValues, LockedValues, and Expressions.   
+The data which will be presented in the app is specified in _DataSet_, where every view (grid) in the app corresponds to a specific DataSet. A DataSet is structured according to the sections _Groupings, Filters, ValueTypes, InitialValues, LockedValues,_ and _Expressions_.   
 
 **General** – Every DataSet has to be assigned an _Id_ and a _Name_ (Example 2a).
 
