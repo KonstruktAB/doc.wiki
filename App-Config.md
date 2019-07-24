@@ -276,17 +276,22 @@ _Example 5d_
 </Extensions>
 
 ```
-A longer list of existing attributes is listed below (https://github.com/KonstruktAB/Konstrukt/issues/605):
+A longer list of existing attributes is listed below 
+
+:
 
 **DefaultSettings** 
 	- Not currently used
+
 **Config** 
 	- Not currently used
+
 **NewDimensionValue** (1): Adds a free text input field which enables adding a dimension value not already in the registry.
 	- DimensionId {string}: The unique identifier of the Dimension to add
 	- Name {string}: The name of the of the dimension, will be use for labels etc.
 	- Description {string}: End user description that will be shown on hovering.
-* **Dimensions** (*): Adds one or more select element with dimension value options base on current user access.
+
+**Dimensions** (*): Adds one or more select element with dimension value options base on current user access.
 	- DimensionId {string}: The unique identifier of the Dimension of the Dimension values to select.
 	- Name {string}: The name of the dimension, will be used for labels etc.
 	- Description {string}: End user description that will be shown on hovering.
@@ -296,13 +301,17 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
 	- IgnoreCheckAccess {boolean}: Whether this dimension should base its list on accessable dimension values or not. When ommitted access will be checked.
 	- LimitDimValuesOnExistingValueTypes (*) {string}: Limits the dimension values that will be fetched to this select to those that have budget data for the provided ValuetypeId.
 	- ExcludeDimValuesOnExistingValueTypes (*) {string}: Excludes the dimension values that have budget data for provided ValueTypeId.
-* **FixedDimensionValues** 
+
+**FixedDimensionValues** 
 	- These values are not selected from user input but rather coded into the configuration file so that every time we add a dimension value these are added.
-* **ValueTypes** 
+
+**ValueTypes** 
 	- When adding a new dimension value, it is added to one or more valuetypes. For each value type defined we reference the dimensions to bu used as defined in Dimensions and fixed dimensions.
-* **Dimtags** 
+
+**Dimtags** 
 	- It is possible to tag a dimension value.
-* **Extensions** (*): Defines an optional part of the config. Examples include adding consultant valuetypes to an employee.
+
+**Extensions** (*): Defines an optional part of the config. Examples include adding consultant valuetypes to an employee.
 	- Id {string}: The unique identifier of this extension.
 	- Name {string}: Used as a label in e.g the Checkbox extension.
 	- Description {string}: End user description that will be shown on hovering.
