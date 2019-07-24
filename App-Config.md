@@ -70,8 +70,7 @@ _Example 2b_
    <Dimensions DimensionId="Konto"></Dimensions>
 </InitialValues>
 ```
-
-	- To add initialvalues in based on reference data, see Example 2c. Id refers to the Id of the reference. The dataset will expand according to the reference data.
+To add initialvalues in based on reference data, see Example 2c. Id refers to the Id of the reference. The dataset will expand according to the reference data.
 
 _Example 2c_
 ```xml
@@ -81,8 +80,7 @@ _Example 2c_
    </References> 
 </InitialValues>
 ```
-
-	- If you have dimension Customer on rows and dimension Product pivoted, you may want to expand dataset on Product to make sure that it is possible to plan on all "your" products and customers listed. You can't specify dimvalues for Product because different users can have different products, and if you put initialvalues on Product without specifying dimvalues you will get all Products in the dimension. In order to just expand on the products that are in your dataset, you can use the attribute _TakeFromDataSet_ (example 2d).
+If you have dimension Customer on rows and dimension Product pivoted, you may want to expand dataset on Product to make sure that it is possible to plan on all "your" products and customers listed. You can't specify dimvalues for Product because different users can have different products, and if you put initialvalues on Product without specifying dimvalues you will get all Products in the dimension. In order to just expand on the products that are in your dataset, you can use the attribute _TakeFromDataSet_ (example 2d).
 _Example 2d_
 ```xml
  <InitialValues Enabled="True">
