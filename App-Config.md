@@ -115,7 +115,7 @@ _Example 2f_
            </Dimensions>
 </LockedValues>
 ```
-**Expressions** – In dataset it is possible to calculate values using either a dimension, valuetypes or datatypes to formulate expressions. E.g. if you would like to present values aggregated for Jan-Jun resp. Jul-Dec, it is possible by forumlating two expressions with the dimension Period. See example 2g for syntax.
+**Expressions** – In dataset it is possible to calculate values using either a dimension, valuetypes or datatypes (either plan data or reference data) to formulate expressions. E.g. if you would like to present values aggregated for Jan-Jun resp. Jul-Dec, it is possible by forumlating two expressions with the dimension Period. See example 2g for syntax.
 
 _Example 2g_
 ```xml
@@ -164,7 +164,9 @@ _Example 4a_
 An app consists of components specifying how the app content should be structured and look like. Every grid in the app corresponds to a specific component, but also the section where the user manually can add/remove/move dimvalues is specified by separate components. Hence, this document distinguish between Component - Grid (5.1) and Component - DimValue (5.2).
 
 ### 5.1 Component - Grid
-First of all, an _Id_ of the component have to be specified. A _Title_ (presented in the list of views, if app got more than one view/grid) and a _Description_ (presented when hoover over "i"-icon in grid) are required. Regarding Component - Grid, set _Type_ to "Konstrukt_Std_PivotTable" (see example 5). In addition, there is a lot of settings and alternatives possible to specify:
+_Id_, _Title_ (presented in the list of views, if app got more than one view/grid) and _Description_ (presented when hoover over "i"-icon in grid) are all required attributes. Regarding Component - Grid, set _Type_ to "Konstrukt_Std_PivotTable" (see example 5a). In addition, it is possible to allow for admin-users to do configurations in the app interface with _EnableUserConfig_, as well as it is feasible to show total columns with _EnableRowTotals_.
+
+Regarding presentation of data a Dimension/ValueTypes/DataTypes should either be grouped (aggregated rows) using _Groupings_, presented as straight rows using _Intermediaries_ or pivoted using _Pivots_. Besides that, a required filter can be specified as well as if a row total should be presented at the bottom of the page. See example 5a for example of Component - Grid.
 
 _Example 5a_
 
