@@ -89,7 +89,7 @@ _Example 2d_
           <Dimensions DimensionId="Product" TakeFromDataSet="true"></Dimensions>
  </InitialValues>
 ```
-* **LockedValues** – It is possible to lock specific dimvalues, e.g. lock certain months during forecast (example 2e). It is also possible to lock based on a dimtaggroup or ValueTypeId, see example 2f.
+**LockedValues** – It is possible to lock specific dimvalues, e.g. lock certain months during forecast (example 2e). 
 
 _Example 2e_
 ```xml
@@ -100,6 +100,7 @@ _Example 2e_
            </Dimensions>
 </LockedValues>
 ```
+It is also possible to lock based on a dimtaggroup or ValueTypeId, see example 2f.
 
 _Example 2f_
 ```xml
