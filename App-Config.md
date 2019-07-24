@@ -25,9 +25,6 @@ The data which will be presented in the app is specified in _DataSet_, where eve
 * **ValueTypes** – Every DataSet contains at least one ValueType, here is _Name_ required and _Value_ is specified as the Id of the ValueType. How the ValueType is aggregated has to be specified as well, as a sum or an average, where _Aggregation_ either should take on the value of "Sum" or of "Avg".  In addition to this, there are some other attributes which could be specified as well (optional):
 	- _SpreadValue_ - defines the distribution approach. Possible values: Proportional = "0", Even = "1", SetValue = "3".
 	- _AggregateExpression_ - **Description**. Possible values: "AETG"
-          
-* **InitialValues** – In a DataSet it is possible to specify how the numbers in the grid should be complemented by zeros. This could be applied in order to avoid cells without data, e.g. if there is just data for three out of twelve months in the database. Another purpose of this function would be to make it possible for all users to budget on certain dimensionvalues, like accounts, without having data from start (without InitialValues would accounts without data not be visible). To activate InitialValues, set _Enabled_ to "True". Furthermore, depending on situation should _DimensionId_ be specified as the Id for that dimension and _Values_ as DimValueNo for desired dimensionvalues (see example 2). If the Dimension controls the app access, dimensionvalues should not be specified (like "Kst" in example 2). 
-
 _Example 2_
 ```xml
   <DataSet Id="0" Name="Sales">
@@ -56,21 +53,14 @@ _Example 2_
             </Dimensions>
           </Filter>
         </Filters>
-        <InitialValues Enabled="True">
-          <Dimensions DimensionId="Product" TakeFromDataSet="true"></Dimensions>
-          <Dimensions DimensionId="Customer">
-            <Values>0000</Values>
-          </Dimensions>
-          <References>
-            <Ids>2</Ids>
-            <Ids>4</Ids>
-          </References>
-        </InitialValues>
         <ValueTypes>
           <ValueType Aggregation="Sum" Name="" Value="ExternalNetSales" />
         </ValueTypes>
       </DataSet>
 ```
+
+          
+* **InitialValues** – In a DataSet it is possible to specify how the numbers in the grid should be complemented by zeros. This could be applied in order to avoid cells without data, e.g. if there is just data for three out of twelve months in the database. Another purpose of this function would be to make it possible for all users to budget on certain dimensionvalues, like accounts, without having data from start (without InitialValues would accounts without data not be visible). To activate InitialValues, set _Enabled_ to "True". Furthermore, depending on situation should _DimensionId_ be specified as the Id for that dimension and _Values_ as DimValueNo for desired dimensionvalues (see example 2). If the Dimension controls the app access, dimensionvalues should not be specified (like "Kst" in example 2). 
 
 If the app already has data and you want to have initialvalues on existing combinations of data you only need to specify the dimension that should be expanded. For example if the dimensions are: Ansvar, Verksamhet and Konto and there is data on Ansvar 100 and Verksamhet 40,41,51,52 and you want to expand all Konto on these combinations only the dimension Konto is needed in initialvalues, see Example 3.
 
@@ -114,6 +104,12 @@ _Example 6_
                <Values>32</Values>
            </Dimensions>
 </LockedValues>
+```
+_Example 7_
+```xml
+ <InitialValues Enabled="True">
+          <Dimensions DimensionId="Product" TakeFromDataSet="true"></Dimensions>
+ </InitialValues>
 ```
 
 ## 3. Filter
