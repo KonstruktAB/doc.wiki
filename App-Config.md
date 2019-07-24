@@ -278,11 +278,11 @@ _Example 5d_
 ```
 A longer list of existing attributes is listed below (https://github.com/KonstruktAB/Konstrukt/issues/605):
 
-* **DefaultSettings** 
+**DefaultSettings** 
 	- Not currently used
-* **Config** 
+**Config** 
 	- Not currently used
-* **NewDimensionValue** (1): Adds a free text input field which enables adding a dimension value not already in the registry.
+**NewDimensionValue** (1): Adds a free text input field which enables adding a dimension value not already in the registry.
 	- DimensionId {string}: The unique identifier of the Dimension to add
 	- Name {string}: The name of the of the dimension, will be use for labels etc.
 	- Description {string}: End user description that will be shown on hovering.
