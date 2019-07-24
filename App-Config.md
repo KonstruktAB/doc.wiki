@@ -164,7 +164,7 @@ _Example 4a_
 An app consists of components specifying how the app content should be structured and look like. Every grid in the app corresponds to a specific component, but also the section where the user manually can add/remove/move dimvalues is specified by separate components. Hence, this document distinguish between Component - Grid (5.1) and Component - DimValue (5.2).
 
 ### 5.1 Component - Grid
-_Id_, _Title_ (presented in the list of views, if app got more than one view/grid) and _Description_ (presented when hoover over "i"-icon in grid) are all required attributes. Regarding Component - Grid, set _Type_ to "Konstrukt_Std_PivotTable" (see example 5a). In addition, it is possible to allow for admin-users to do configurations in the app interface with _EnableUserConfig_, as well as it is feasible to show total columns with _EnableRowTotals_.
+_Id_, _Type_ and _Title_ (presented in the list of views, if app got more than one view/grid) are all required attributes. Regarding Component - Grid, set _Type_ to "Grid". In addition, it is possible to allow for admin-users to do configurations in the app interface with _EnableUserConfig_, as well as it is feasible to show total columns with _EnableRowTotals_.
 
 Regarding presentation of data a Dimension/ValueTypes/DataTypes should either be grouped (aggregated rows) using _Groupings_, presented as straight rows using _Intermediaries_ or pivoted using _Pivots_. Besides that, a required filter can be specified as well as if a row total should be presented at the bottom of the page. See example 5a for example of Component - Grid.
 
