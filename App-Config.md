@@ -71,9 +71,9 @@ _Example 2b_
 </InitialValues>
 ```
 
-To add initialvalues in a reference data set see Example 4. Id refers to the Id of the reference dataset. The initialvalues will be exactly the same as the reference dataset.
+	- To add initialvalues in based on reference data, see Example 2c. Id refers to the Id of the reference. The dataset will expand according to the reference data.
 
-_Example 4_
+_Example 2c_
 ```xml
 <InitialValues Enabled="True"> 
    <References> 
@@ -82,9 +82,16 @@ _Example 4_
 </InitialValues>
 ```
 
-To lock specific dimvalues, e.g. lock certain months during forecast, see example 5. It is also possible to lock based on a dimtaggroup or ValueTypeId, see example 6.
+	- If you have dimension Customer on rows and dimension Product pivoted, you may want to expand dataset on Product to make sure that it is possible to plan on all "your" products and customers listed. You can't specify dimvalues for Product because different users can have different products, and if you put initialvalues on Product without specifying dimvalues you will get all Products in the dimension. In order to just expand on the products that are in your dataset, you can use the attribute _TakeFromDataSet_ (example 2d).
+_Example 2d_
+```xml
+ <InitialValues Enabled="True">
+          <Dimensions DimensionId="Product" TakeFromDataSet="true"></Dimensions>
+ </InitialValues>
+```
+* **LockedValues** – It is possible to lock specific dimvalues, e.g. lock certain months during forecast (example 2e). It is also possible to lock based on a dimtaggroup or ValueTypeId, see example 2f.
 
-_Example 5_
+_Example 2e_
 ```xml
 <LockedValues Enabled="True">
            <Dimensions DimensionId="Verksamhet">
@@ -94,7 +101,7 @@ _Example 5_
 </LockedValues>
 ```
 
-_Example 6_
+_Example 2f_
 ```xml
 <LockedValues Enabled="True">
            <Dimensions DimensionId="ValueTypeId"> 
@@ -105,13 +112,6 @@ _Example 6_
            </Dimensions>
 </LockedValues>
 ```
-_Example 7_
-```xml
- <InitialValues Enabled="True">
-          <Dimensions DimensionId="Product" TakeFromDataSet="true"></Dimensions>
- </InitialValues>
-```
-
 ## 3. Filter
 It is possible for a user to filter data by Dimensions and DimTagGroups. To specify the Dimensions and DimTagGroups that should be included in the filter, Id for each one of them are required (see example 3). It is also possible to present DimValueName before DimValueNo in filter by ShowNameFirst="true", default is DimValueNo before DimValueName.
 
