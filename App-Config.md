@@ -26,6 +26,8 @@ The data which will be presented in the app is specified in _DataSet_, where eve
 	- _SpreadValue_ - defines the distribution approach. Possible values: Proportional = "0", Even = "1", SetValue = "3".
 	- _AggregateExpression_ - **Description**. Possible values: "AETG"
 
+**Expressions** – 
+
 _Example 2a_
 ```xml
   <DataSet Id="0" Name="Sales">
