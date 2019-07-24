@@ -26,8 +26,6 @@ The data which will be presented in the app is specified in _DataSet_, where eve
 	- _SpreadValue_ - defines the distribution approach. Possible values: Proportional = "0", Even = "1", SetValue = "3".
 	- _AggregateExpression_ - **Description**. Possible values: "AETG"
 
-**Expressions** – 
-
 _Example 2a_
 ```xml
   <DataSet Id="0" Name="Sales">
@@ -59,20 +57,6 @@ _Example 2a_
         <ValueTypes>
           <ValueType Aggregation="Sum" Name="" Value="ExternalNetSales" />
         </ValueTypes>
-       <Expressions>
-          <Dimensions DimensionId="Period">
-            <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jan-Jun" DimValueNo="0JanJun" Value="([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6])/ ([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6] + [Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
-            <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jul-Dec" DimValueNo="0JulDec" Value="([Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])/ ([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6] + [Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
-            <Expression Precision="1" Format="2" Aggregation="Avg" DimValueName="Difference" DimValueNo="0" Value="[Period.0JanJun] - [Period.0JulDec]" />
-          </Dimensions>
-          <Dimensions DimensionId="ValueTypeId">
-            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Summa basvärde" DimValueNo="SummaBasvarde" Value="[ValueTypeId.BasvardeMark]+[ValueTypeId.BasvardeByggnad]" />
-            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="7012" DimValueNo="7012" Value="[Tjanst.5] == null ? [ValueTypeId.Summa] : 0 " />
-          </Dimensions>
-          <Dimensions DimensionId="DataType">
-            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Diff fg år" DimValueNo="Diff1" Value="[DataType.Plan] - [DataType.Reference_3]" />
-          </Dimensions>
-        </Expressions>
       </DataSet>
 ```
 
@@ -129,6 +113,27 @@ _Example 2f_
            </Dimensions>
 </LockedValues>
 ```
+**Expressions** – 
+
+_Example 2g_
+```xml
+<Expressions>
+          <Dimensions DimensionId="Period">
+            <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jan-Jun" DimValueNo="0JanJun" Value="([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6])/ ([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6] + [Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
+            <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jul-Dec" DimValueNo="0JulDec" Value="([Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])/ ([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6] + [Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
+            <Expression Precision="1" Format="2" Aggregation="Avg" DimValueName="Difference" DimValueNo="0" Value="[Period.0JanJun] - [Period.0JulDec]" />
+          </Dimensions>
+          <Dimensions DimensionId="ValueTypeId">
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Summa basvärde" DimValueNo="SummaBasvarde" Value="[ValueTypeId.BasvardeMark]+[ValueTypeId.BasvardeByggnad]" />
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="7012" DimValueNo="7012" Value="[Tjanst.5] == null ? [ValueTypeId.Summa] : 0 " />
+          </Dimensions>
+          <Dimensions DimensionId="DataType">
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Diff fg år" DimValueNo="Diff1" Value="[DataType.Plan] - [DataType.Reference_3]" />
+          </Dimensions>
+        </Expressions>
+```
+
+
 ## 3. Filter
 It is possible for a user to filter data by Dimensions and DimTagGroups. To specify the Dimensions and DimTagGroups that should be included in the filter, Id for each one of them are required (see example 3). It is also possible to present DimValueName before DimValueNo in filter by ShowNameFirst="true", default is DimValueNo before DimValueName.
 
