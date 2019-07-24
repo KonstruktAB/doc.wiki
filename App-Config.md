@@ -41,10 +41,19 @@ _Example 2_
             <Grouping Name="Company" Value="Company" IncludeDimValueNo="True" />
           </Initial>
         </Groupings>
-        <Filters>
+         <Filters>
           <Filter>
-            <DimTags />
-            <Dimensions />
+            <DimTags DimensionId="Product" DimTagGroupId="28">
+              <DimTag Name="Yes" Value="1"></DimTag>
+            </DimTags>
+            <Dimensions>
+              <Dimension Name="Company" Value="Company">
+               <DimensionValue Value="249" />
+               <DimensionValue Value="258" />
+               <DimensionValue Value="260" />
+               <DimensionValue Value="265" />
+              </Dimension>
+            </Dimensions>
           </Filter>
         </Filters>
         <InitialValues Enabled="True">
