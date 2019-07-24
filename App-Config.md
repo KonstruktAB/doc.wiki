@@ -166,181 +166,20 @@ An app consists of components specifying how the app content should be structure
 ### 5.1 Component - Grid
 First of all, an _Id_ of the component have to be specified. A _Title_ (presented in the list of views, if app got more than one view/grid) and a _Description_ (presented when hoover over "i"-icon in grid) are required. Regarding Component - Grid, set _Type_ to "Konstrukt_Std_PivotTable" (see example 5). In addition, there is a lot of settings and alternatives possible to specify:
 
-* 	_Pivote_ – enable transformation of data from row to column. Values: "True","False"
-*	_EnableSumField_ – if column with "Total" should be presented or not. Values: "True","False"
-*	_GroupView_ – enable grouping of rows in grid, then possible to extract to see details on row level.
-Use case could be to group accounts. Values: "True", "False"
-*	_CategoryHeader_ – if an additional header above column headers should be displayed. Values: "True", "False"
-*	_RowAggregation_ – how the total column (if any) should be aggregated. Values: Sum = "0", Min = "1", Max = "2", Average = "3"
-*	_EnableComments_ – enable cell comments. Values: "True", "False"
-*	_FooterDivider_ – a number the footer should be divided by. Values: A number, e.g. "100".
-*	_FooterTitle_ – what title the footer should have. Values: Anything, e.g. "Total"
-*	_ShowColumnFooter_ – if a footer should exist. Values: "True", "False"
-*	_EditColumnFooter_ – if footer should be editable. Values: "True", "False"
-*	_ShowPivotedReferences_ – if pivoted references should be displayed. Values: "True", "False"
-*	_FillZeroValuesOverPivotables_ – set "True". Note that this **must** be included.  (will be removed)
-*	_EnableTogglePivotReferences_ – if it should be possible to pivot references. Values: "True", "False"
-*	_TogglePivotedReferencesButtonTitle_ – what text should be displayed when hoover over "Pivot reference" button. Values: Anything, e.g. "Show references per month"
-*	_ViewPrecision_ – number of decimals presented. Values: Integers, >_ 0.
-*	_EditPrecision_ – number of decimals editable. Values: Integers, >_ 0.
-*	_SumFieldSpread_ - spread on row total, overwrites SpreadValue on ValueType. Values: Proportional = "0", Even = "1", SetValue = "3".
-*	_NewValuesTagByDimensionId_ - **Description**
-*	_NewValuesTagByDimTagGroup_ - **Description**
-*	_NewValuesTagByDestinationDimensionId_ - **Description**
-*	_SecondGroupingSortOrder_ – enables column sorting. Values: Ascending = ”asc”, Descending = ”desc”
-*	_DataIncludesReferences_ - set to "True" if references are in use. 
-*	_EditAggregateHeaders_ – **Description**
-*	_SortFirstGroupingByDimValueName_ - Sorts first column by DimValueName. true/false
-*	_SortSecondGroupingByDimValueName_ - Sorts second column by DimValueName. true/false
-
-_Example 5_
-
-```xml
-<Component Id="0" Name="Timmar" Description="Fördelning av timmar" Type="Konstrukt_Std_PivotTable" Title="Timmar" >
-      <Config
-        Pivote="True"
-        EnableSumField="False"
-        GroupView="True"
-        CategoryHeader="False"
-        RowAggregation="0"
-		EnableComments="False"
-		ShowPivotedReferences="True"
-		ShowColumnFooter="True"
-		EditColumnFooter="False"
-		SecondGroupingSortOrder="asc" FillZeroValuesOverPivotables="True">
-```
-
-### 5.1.1 Specify DataSet
-From earlier specified DataSets, choose **one** to use in the component and **one** (optional, but max one) to use for reference data. See example 6. 
-
-_Example 6_
-
-```xml
-<Datasets>
-         <DataSet Id="0"/>
-</Datasets>
-<ReferenceDatasets>
-          <ReferenceDataset Id="1"/>
-</ReferenceDatasets>
-```
-
-### 5.1.2 Pivotable:s and Groupable:s (lägga till vad Title gör, PivotItemDisplayName, hidden)
-To determine how data should be structured and presented in the grid, it is required to specify how data is pivoted (columns) and grouped (rows). An example for accounting could imply: to pivot a dimension "Period" and group by a dimension "Account".
-* **Pivotable** – Dimensions and ValueType:s can be pivoted, _Value_ should either be set to the DimensionId (if a dimension is pivoted) or to "ValueTypeId" (if ValueTypes are pivoted). If you would like to pivot ValueTypes (and they are more than one) and the dimension "Period", you could use _subFields_ (see example 7). In this case would these valuetypes be presented under every month (two levels of header). If you have more than one Pivotable and don’t want duplicated Summary columns you need to specify include=”False” (small letters on the property) on the last Pivotable.
-* **Groupable** –  Dimensions and ValueType:s can be grouped, _Value_ should either be set to the DimensionId (if data is grouped by a dimension) or to "ValueTypeId" (if data is grouped by ValueTypes). If ColumnSortOrder is not in use, then _Name_ will determine column name of the groupable dimension (default is name of the ValueType). Sometimes it could also be necessary to group data by a certain dimension without presenting this dimension in the grid (when?), then set _Hidden_ to "True" (not necessary when ColumnSortOrder is specified).  
-
-_Example 7_
-
-```xml
- <Pivotables>
-          <Pivoteable Value="Period" subFields="EmploymentRate,Salary" />
-          <Pivoteable Value="ValueTypeId" subFields="EmploymentRate,Salary" />
- </Pivotables>
- <Groupables>
-          <Groupable Value="Employee" />
-          <Groupable Name="Business Unit" Value="BusinessUnit"  />
- </Groupables>
-```
-
-_Example 8_
-```xml
-
-```
-
-### 5.1.3 Expressions
-Based upon specified ValueTypes, it is possible to create _Expressions_. A user case could be budgeting for personell and you would like to present salaries incl. yearly raise, which would be based upon the ValueTypes Salary and Pay Increase Ratio (See example 9). Specifying Expression requires a _Title_ which will represent the column name, and how _Aggregation_ should be done is required as well. In addition, it is possible to specify a category name (optional) which will be presented above the column name. The actual expression is specified as _Value_, where ValueTypes are combined with operations (+, -, *, / etc.) and numbers (See example 9). Furthermore, the expressions need a _Name_ which will be referred to later on when specifying columns. 
-
-_Example 9_ 
-
-```xml
-<Expressions>
-          <Expression Name="E1" Value="[Salary]*(1+[PayIncreaseRatio])" 
-           Title="Salary incl. yearly raise" Aggregation="Sum" CategoryName="Lön">
-          </Expression>
-</Expressions>
-```
-
-Note that in some apps it is necessary to include checks for null, 0 or undefined values. Here is an example which uses the formula if B is 0. The formula works like this: ```<condition> ? <true part> : <false part>```
-
-```xml
-<Expressions>
-          <Expression Name="E1" Value="[B] == 0 ? 0 : [A]/[B]" 
-           Title="Product of A over B" Aggregation="Sum" CategoryName="Category">
-          </Expression>
-</Expressions>
-```
-Nest expressions like so. Note that the expression is acceassable through [ValueTypeId.DimValueNo], ie [ValueTypeId.semestertimmar] in this case
-```xml
-<Expressions>
-          <Dimensions DimensionId="ValueTypeId">
-            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Semester (Timmar)" DimValueNo="semestertimmar" Value="[ValueTypeId.Semester]*8*30" />
-            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Planerbar Tid (Timmar)" DimValueNo="planerbartid" Value="[ValueTypeId.Normaltid]-[ValueTypeId.semestertimmar]-[ValueTypeId.ATK]-[ValueTypeId.Sjukfranvaro]*([ValueTypeId.Normaltid]-[ValueTypeId.semestertimmar]-[ValueTypeId.ATK])" />
-          </Dimensions>
-        </Expressions>
-```
-### 5.1.4 AggregationExpressions
-In order to make aggregate headers aggregate is a specific manner an AggregationExpressions needs to be created. See example below of how to calculate a diff footer in percentage if and only if there are any values
-
-```xml
-<Expressions>
-  <Expression Name="ESumB" Value="[40]+[60]" Title="Budget" FormatCode="0" Aggregation="Sum" CategoryName="Total" ViewPrecision="0"></Expression>
-  <Expression Name="ESumU" Value="[40R]+[60R]" Title="Utfall" FormatCode="0" Aggregation="Sum" CategoryName="Total" ViewPrecision="0"></Expression>
-
-  <Expression Name="EJMFProcentTot" Value="[ESumB] == 0 ? 0 : [ESumU]/[ESumB] " Title="Utfall" FormatCode="2" Aggregation="Sum" CategoryName="Total" ViewPrecision="1" AggregationExpression="AEJMFProcentTot"></Expression>
-</Expressions>
-        
-<AggregationExpressions>
-  <AggregationExpression Name="AEJMFProcentTot" Value="[ESumU]/[ESumB]" FormatCode="2"></AggregationExpression>
-</AggregationExpressions>
-
-```
-### 5.1.5 ColumnSortOrder
-In some cases it can be necessary to specify the columns and in which order they should be presented, this is done by using ColumnSortOrder. Dimensions, ValueTypes and Expressions can be specified in ColumnSortOrder. If using Expressions in ColumnSortOrder you also have to specify columns for the ValueTypes which the expression is based upon, but it is possible to hide columns by using Visible="False". To specify a total column (Summaryfield), Subfields is required in Pivotables ("total column" is default if not using ColumnSortOrder). 
-
-_Example 11_
+_Example 5a_
 
 ``` xml
-<ColumnSortOrders>
-          <ColumnSortOrder Name="Employee" Value="Employee" />
-          <ColumnSortOrder Name="Business" Value="Business" />
-          <ColumnSortOrder Name="Salary" Value="Salary" />
-          <ColumnSortOrder Name="Salary incl. yearly rise" Value="E1" />
-          <ColumnSortOrder Name="Vacation Days" Value="VacationDays" />
-          <ColumnSortOrder Name="Pay Increase Ratio" Value="PayIncreaseRatio" Visible="False" />
-        </ColumnSortOrders>
+ <Component Id="0" Type="Grid" Title="Resultat per kontogrupp" DatasetId="0" EnableUserConfig="true" EnableRowTotals="false">
+      <Groupings Value="Konto_16" />
+      <Groupings Value="Konto" />
+      <Groupings Value="Verksamhet" />
+      <Intermediaries Value="Nat" />
+      <Pivots Value="Period" />
+      <Pivots Value="DataType" />
+      <RequiredFilters Name="Filter" Value="Verksamhet" Message="Välj Verksamhet" MaxSelections="1" />
+      <Footer Visible="True" />
+    </Component>
 ```
-### 5.1.6 Rules
-
-_Example 12_
-
-``` xml
-<Rules>
-	<Rule Name="SummaryCheck" Value="[SUMMARYFIELD.FTE]+[SUMMARYFIELD.Foraldraledighet] &lt;= 100" />
-	<Rule Name="SummaryCheck" Value="[1.FTE]+[1.Foraldraledighet] &lt;= 100" />
-	<Rule Name="SummaryCheck" Value="[2.FTE]+[2.Foraldraledighet] &lt;= 100" />
-	<Rule Name="SummaryCheck" Value="[3.FTE]+[3.Foraldraledighet] &lt;= 100" />
-	<Rule Name="SummaryCheck" Value="[4.FTE]+[4.Foraldraledighet] &lt;= 100" />
-	<Rule Name="SummaryCheck" Value="[5.FTE]+[5.Foraldraledighet] &lt;= 100" />
-	<Rule Name="SummaryCheck" Value="[6.FTE]+[6.Foraldraledighet] &lt;= 100" />
-	<Rule Name="SummaryCheck" Value="[7.FTE]+[7.Foraldraledighet] &lt;= 100" />
-	<Rule Name="SummaryCheck" Value="[8.FTE]+[8.Foraldraledighet] &lt;= 100" />
-	<Rule Name="SummaryCheck" Value="[9.FTE]+[9.Foraldraledighet] &lt;= 100" />
-	<Rule Name="SummaryCheck" Value="[10.FTE]+[10.Foraldraledighet] &lt;= 100" />
-	<Rule Name="SummaryCheck" Value="[11.FTE]+[11.Foraldraledighet] &lt;= 100" />
-	<Rule Name="SummaryCheck" Value="[12.FTE]+[12.Foraldraledighet] &lt;= 100" />
-</Rules>
-```
-
-### 5.1.7 Mandatory Filter Selection
-It is possible to require one or more dimension values in the app filter
-
-```
-<RequiredFilterSelections>
-            <RequiredFilterSelection Name="Filter" Value="Period" Message="Gör ett månadsurval" MaxSelections="100" />
-        </RequiredFilterSelections>
-```
-
-
 
 
 ### 5.2 Component - DimValue
@@ -493,62 +332,5 @@ A longer list of existing attributes is listed below (https://github.com/Konstru
           <LimitDimValuesOnExistingValueTypes>Manadslon</LimitDimValuesOnExistingValueTypes>
         </Dimensions>
       </Config>
-    </Component>
-```
-
-### 5.3 New grid
-``` xml
-
-<DataSet Id="2" Name="name2">
-        <Groupings>
-          <Initial>
-            <Grouping Name="Enhet" Value="DimTagNo" DimensionId="Enhet" DimTagGroupId="3" />
-            <Grouping Name="Finansiär" Value="Finansiar" IncludeDimValueNo="True" />
-            <Grouping Name="Enhet" Value="Enhet" IncludeDimValueNo="True" />
-            <Grouping Name="SyssEnhet" Value="SyssEnhet" IncludeDimValueNo="True" />
-            <Grouping Name="Aktivitet" Value="Aktivitet" IncludeDimValueNo="True" />
-          </Initial>
-        </Groupings>
-        <LockedValues Enabled="True">
-           <Dimensions DimensionId="Verksamhet">
-               <Values>35</Values>
-           </Dimensions>
-        </LockedValues>
-        <Expressions>
-          <Dimensions DimensionId="Period">
-            <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jan-Jun" DimValueNo="0JanJun" Value="([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6])/ ([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6] + [Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
-            <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jul-Dec" DimValueNo="0JulDec" Value="([Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])/ ([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6] + [Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
-            <Expression Precision="1" Format="2" Aggregation="Avg" DimValueName="Difference" DimValueNo="0" Value="[Period.0JanJun] - [Period.0JulDec]" />
-          </Dimensions>
-          <Dimensions DimensionId="ValueTypeId">
-            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Summa basvärde" DimValueNo="SummaBasvarde" Value="[ValueTypeId.BasvardeMark]+[ValueTypeId.BasvardeByggnad]" />
-            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="7012" DimValueNo="7012" Value="[Tjanst.5] == null ? [ValueTypeId.Summa] : 0 " />
-          </Dimensions>
-          <Dimensions DimensionId="DataType">
-            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Diff fg år" DimValueNo="Diff1" Value="[DataType.Plan] - [DataType.Reference_3]" />
-          </Dimensions>
-        </Expressions>
-        <Filters>
-          <Filter>
-            <DimTags />
-            <Dimensions />
-          </Filter>
-        </Filters>
-        <ValueTypes>
-          <ValueType Aggregation="Sum" Name="Budgetram" Value="FinansiarEnhet" />
-        </ValueTypes>
-</DataSet>
-<References>
-      <!-- <Reference Id="3" Name="Ack. Utfall 2018 (tkr)" Selected="true" /> -->
-      <Reference Id="3" Name="Fg år (tkr)" />
-</References>
-    <Component Id="3" Type="Grid" Title="Sammanställning Fördelning" DatasetId="2" EnableUserConfig="true" EnableRowTotals="false">
-      <Groupings Value="Finansiar" />
-      <Groupings Value="Enhet_3" />
-      <Groupings Value="Enhet" />
-      <Intermediaries Value="Aktivitet" />
-      <Pivots Value="DataType" />
-      <RequiredFilters Name="Filter" Value="Period" Message="Gör ett månadsurval" MaxSelections="1" />
-      <Footer Visible="True"></Footer>
     </Component>
 ```
