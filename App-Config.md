@@ -22,31 +22,6 @@ The data which will be presented in the app is specified in _DataSet_, where eve
 	- To group data by a DimTagGroup (not in example 2), set _Value_ to "DimTagNo", _DimensionId_ to id of related dimension and _DimTagGroupId_ to id of that specific DimTagGroup.
 * **Filter** – In a DataSet it is possible to exclude certain data by applying a filter, this is done by using specific DimTags or DimensionValues (Notice: This is not the filter managed by the user in the application, this is a static filter where excluded data is not available to the user). Using DimTags; set _DimensionId_ to Id of related Dimension, _DimTagGroupId_ to Id for belonging DimTagGroup, and then specify desired DimTags by _Name_ and _Value_. 
 
-Dimension values filter
-```xml
-<Filters>
- <Filter>
-  <DimTags />
-  <Dimensions>
-   <Dimension Name="Konto" Value="Konto">
-    <DimensionValue Value="35300" />
-    <DimensionValue Value="54200" />
-   </Dimension>
-  </Dimensions>
- </Filter>
-</Filters>
-```
-Dim tags filter
-```xml
-<Filters>
-          <Filter>
-            <DimTags DimensionId="Kund" DimTagGroupId="6">
-				<DimTag Name="Norden" Value="1"></DimTag>
-			</DimTags>
-            <Dimensions/>
-          </Filter>
-        </Filters>
-```
 * **ValueTypes** – Every DataSet contains at least one ValueType, here is _Name_ required and _Value_ is specified as the Id of the ValueType. How the ValueType is aggregated has to be specified as well, as a sum or an average, where _Aggregation_ either should take on the value of "Sum" or of "Avg".  In addition to this, there are some other attributes which could be specified as well (optional):
 	- _SpreadValue_ - defines the distribution approach. Possible values: Proportional = "0", Even = "1", SetValue = "3".
 	- _AggregateExpression_ - **Description**. Possible values: "AETG"
@@ -55,60 +30,37 @@ Dim tags filter
 
 _Example 2_
 ```xml
-<Datasets>
-      <DataSet Id="0" Name="Avtal CloudKostnader Intäkter" Type="Budget">
+  <DataSet Id="0" Name="Sales">
         <Groupings>
           <Initial>
-            <Grouping Name="AO" Value="AO" IncludeDimValueNo="True"/>
-            <Grouping Name="Kund" Value="Kund" IncludeDimValueNo="True"/>
-			<Grouping Name="Period" Value="Period" />
-			<Grouping Name="ValueTypeId" Value="ValueTypeId"/>
+            <Grouping Name="DimTag" Value="DimTagNo" DimensionId="Product" DimTagGroupId="6" />
+            <Grouping Name="DimTag" Value="DimTagNo" DimensionId="Customer" DimTagGroupId="19" />
+            <Grouping Name="Sales Responsible" Value="SalesResponsible" IncludeDimValueNo="False" />
+            <Grouping Name="Customer" Value="Customer" IncludeDimValueNo="True" />
+            <Grouping Name="Product" Value="Product" IncludeDimValueNo="True" />
+            <Grouping Name="Company" Value="Company" IncludeDimValueNo="True" />
           </Initial>
         </Groupings>
         <Filters>
           <Filter>
-            <DimTags DimensionId="Kund" DimTagGroupId="6">
-				<DimTag Name="Norden" Value="1">
-			</DimTags>
-            <Dimensions/>
+            <DimTags />
+            <Dimensions />
           </Filter>
         </Filters>
+        <InitialValues Enabled="True">
+          <Dimensions DimensionId="Product" TakeFromDataSet="true"></Dimensions>
+          <Dimensions DimensionId="Customer">
+            <Values>0000</Values>
+          </Dimensions>
+          <References>
+            <Ids>2</Ids>
+            <Ids>4</Ids>
+          </References>
+        </InitialValues>
         <ValueTypes>
-          <ValueType Aggregation="Sum" Name="Intäkter" Value="AvtalCloudPublicIntakter"/>
-          <ValueType Aggregation="Sum" Name="Kostnader" Value="AvtalCloudPublicKostnader"/>
+          <ValueType Aggregation="Sum" Name="" Value="ExternalNetSales" />
         </ValueTypes>
-		<InitialValues Enabled="True">
-
-            <Dimensions DimensionId="Kst"/>
-			<Dimensions DimensionId="Period">
-				<Values>1</Values>
-				<Values>2</Values>
-				<Values>3</Values>
-				<Values>4</Values>
-				<Values>5</Values>
-				<Values>6</Values>
-				<Values>7</Values>
-				<Values>8</Values>
-				<Values>9</Values>
-				<Values>10</Values>
-				<Values>11</Values>
-				<Values>12</Values>
-			</Dimensions>
-			<Dimensions DimensionId="Kund">
-				<Values>10</Values>
-				<Values>11</Values>
-				<Values>12</Values>
-				<Values>15</Values>
-				<Values>16</Values>
-				<Values>17</Values>
-			</Dimensions>
-                  <Dimensions DimensionId="Period" DimTagGroupId="316">
-                                <Values>1</Values>
-                                <Values>3</Values>
-                  </Dimensions>
-		</InitialValues>
       </DataSet>
-    </Datasets>
 ```
 
 If the app already has data and you want to have initialvalues on existing combinations of data you only need to specify the dimension that should be expanded. For example if the dimensions are: Ansvar, Verksamhet and Konto and there is data on Ansvar 100 and Verksamhet 40,41,51,52 and you want to expand all Konto on these combinations only the dimension Konto is needed in initialvalues, see Example 3.
