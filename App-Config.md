@@ -13,7 +13,7 @@ _Example 1_
 
 
 ## 2. DataSet
-The data which will be presented in the app is specified in _DataSet_, where every view (grid) in the app corresponds to a specific DataSet (and possibly to a reference dataset). How data should be grouped and which ValueTypes to include are defined in the DataSet (See example 2). Moreover, the following things are specified in a DataSet:   
+The data which will be presented in the app is specified in _DataSet_, where every view (grid) in the app corresponds to a specific DataSet. How data should be grouped and which ValueTypes to include are defined in the DataSet (See example 2). Moreover, the following things are specified in a DataSet:   
 
 * **General** – Every DataSet has to be assigned an _Id_ and a _Name_. _Type_ is expected to be either "Budget" or "Reference", depending on if it is a regular dataset or for reference data.
 * **Grouping** – Group data is done by the use of _Dimensions_, _ValueTypes_ and _DimTagGroups_. _Name_ has to be defined. 
