@@ -15,14 +15,14 @@ _Example 1a_
 ## 2. DataSet
 The data which will be presented in the app is specified in _DataSet_, where every view (grid) in the app corresponds to a specific DataSet. How data should be grouped and which ValueTypes to include are defined in the DataSet (See example 2). Moreover, the following things are specified in a DataSet:   
 
-* **General** – Every DataSet has to be assigned an _Id_ and a _Name_ (Example 2a).
-* **Grouping** – Group data is done by the use of _Dimensions_, _ValueTypes_ and _DimTagGroups_. _Name_ has to be defined (Example 2a). 
+**General** – Every DataSet has to be assigned an _Id_ and a _Name_ (Example 2a).
+**Grouping** – Group data is done by the use of _Dimensions_, _ValueTypes_ and _DimTagGroups_. _Name_ has to be defined (Example 2a). 
 	- To group data by a Dimension, set _Value_ to the id of the dimension. Default is display just DimValueName, to also show  DimValueNo set _IncludeDimValueNo_ to "True". Display DimValueNo could be useful when managing a dimension like Account, where DimValueNo potentially contains the account number. 
 	- To group data by a ValueType, set _Value_ to "ValueTypeId". 
 	- To group data by a DimTagGroup, set _Value_ to "DimTagNo", _DimensionId_ to id of related dimension and _DimTagGroupId_ to id of that specific DimTagGroup.
-* **Filter** – In a DataSet it is possible to exclude certain data by applying a filter, this is done by using specific DimTags or DimensionValues (Notice: This is not the filter managed by the user in the application, this is a static filter where excluded data is not available to the user). Using DimTags; set _DimensionId_ to Id of related Dimension, _DimTagGroupId_ to Id for belonging DimTagGroup, and then specify desired DimTags by _Name_ and _Value_ (Example 2a). 
+**Filter** – In a DataSet it is possible to exclude certain data by applying a filter, this is done by using specific DimTags or DimensionValues (Notice: This is not the filter managed by the user in the application, this is a static filter where excluded data is not available to the user). Using DimTags; set _DimensionId_ to Id of related Dimension, _DimTagGroupId_ to Id for belonging DimTagGroup, and then specify desired DimTags by _Name_ and _Value_ (Example 2a). 
 
-* **ValueTypes** – Every DataSet contains at least one ValueType, here is _Name_ required and _Value_ is specified as the Id of the ValueType (Example 2a). How the ValueType is aggregated has to be specified as well, as a sum or an average, where _Aggregation_ either should take on the value of "Sum" or of "Avg".  In addition to this, there are some other attributes which could be specified as well (optional):
+**ValueTypes** – Every DataSet contains at least one ValueType, here is _Name_ required and _Value_ is specified as the Id of the ValueType (Example 2a). How the ValueType is aggregated has to be specified as well, as a sum or an average, where _Aggregation_ either should take on the value of "Sum" or of "Avg".  In addition to this, there are some other attributes which could be specified as well (optional):
 	- _SpreadValue_ - defines the distribution approach. Possible values: Proportional = "0", Even = "1", SetValue = "3".
 	- _AggregateExpression_ - **Description**. Possible values: "AETG"
 
@@ -61,8 +61,9 @@ _Example 2a_
 ```
 
           
-* **InitialValues** – In a DataSet it is possible to specify how the numbers in the grid should be complemented by zeros. This could be applied in order to avoid cells without data, e.g. if there is just data for three out of twelve months in the database. Another purpose of this function would be to make it possible for all users to budget on certain dimensionvalues, like accounts, without having data from start (without InitialValues would accounts without data not be visible). To activate InitialValues, set _Enabled_ to "True". Furthermore, depending on situation should _DimensionId_ be specified as the Id for that dimension and _Values_ as DimValueNo for desired dimensionvalues. If the Dimension controls the app access, dimensionvalues should not be specified. 
-	- If the app already has data and you want to have initialvalues on existing combinations of data you only need to specify the dimension that should be expanded. For example if the dimensions are: Ansvar, Verksamhet and Konto and there is data on Ansvar 100 and Verksamhet 40,41,51,52 and you want to expand all Konto on these combinations only the dimension Konto is needed in initialvalues, see Example 2b.
+**InitialValues** – In a DataSet it is possible to specify how the numbers in the grid should be complemented by zeros. This could be applied in order to avoid cells without data, e.g. if there is just data for three out of twelve months in the database. Another purpose of this function would be to make it possible for all users to budget on certain dimensionvalues, like accounts, without having data from start (without InitialValues would accounts without data not be visible). To activate InitialValues, set _Enabled_ to "True". Furthermore, depending on situation should _DimensionId_ be specified as the Id for that dimension and _Values_ as DimValueNo for desired dimensionvalues. If the Dimension controls the app access, dimensionvalues should not be specified. 
+
+If the app already has data and you want to have initialvalues on existing combinations of data you only need to specify the dimension that should be expanded. For example if the dimensions are: Ansvar, Verksamhet and Konto and there is data on Ansvar 100 and Verksamhet 40,41,51,52 and you want to expand all Konto on these combinations only the dimension Konto is needed in initialvalues, see Example 2b.
 
 _Example 2b_
 ```xml
