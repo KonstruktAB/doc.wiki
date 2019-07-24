@@ -15,7 +15,7 @@ _Example 1_
 ## 2. DataSet
 The data which will be presented in the app is specified in _DataSet_, where every view (grid) in the app corresponds to a specific DataSet. How data should be grouped and which ValueTypes to include are defined in the DataSet (See example 2). Moreover, the following things are specified in a DataSet:   
 
-* **General** – Every DataSet has to be assigned an _Id_ and a _Name_. _Type_ is expected to be either "Budget" or "Reference", depending on if it is a regular dataset or for reference data.
+* **General** – Every DataSet has to be assigned an _Id_ and a _Name_.
 * **Grouping** – Group data is done by the use of _Dimensions_, _ValueTypes_ and _DimTagGroups_. _Name_ has to be defined. 
 	- To group data by a Dimension, set _Value_ to the id of the dimension. Default is display just DimValueName, to also show  DimValueNo set _IncludeDimValueNo_ to "True". Display DimValueNo could be useful when managing a dimension like Account, where DimValueNo potentially contains the account number. 
 	- To group data by a ValueType, set _Value_ to "ValueTypeId". 
