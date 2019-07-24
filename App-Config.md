@@ -136,9 +136,9 @@ _Example 2g_
 
 
 ## 3. Filter
-It is possible for a user to filter data by Dimensions and DimTagGroups. To specify the Dimensions and DimTagGroups that should be included in the filter, Id for each one of them are required (see example 3). It is also possible to present DimValueName before DimValueNo in filter by ShowNameFirst="true", default is DimValueNo before DimValueName.
+It is possible for a user to filter data by Dimensions and DimTagGroups. To specify the Dimensions and DimTagGroups that should be included in the filter, Id for each one of them are required (see example 3a). It is also possible to present DimValueName before DimValueNo in filter by ShowNameFirst="true", default is DimValueNo before DimValueName.
 
-_Example 3_
+_Example 3a_
 
 ```xml
 <Filter>
