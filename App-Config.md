@@ -149,9 +149,9 @@ _Example 3a_
 ```
 
 ## 4. Reference
-Considering reference data, _Id_ corresponds to ReferenceId in the database and _Name_ is presented in the app. Multiple reference datasets can be stated, where it is possible to pre-select one of them to be displayed when opening the app. To pre-select a reference dataset set _Selected_ to "True", if no one is pre-selected then the first one stated will be chosen. See example 4.
+Considering reference data, _Id_ corresponds to ReferenceId in the database and _Name_ is presented in the app. Multiple references can be stated, where it is possible to pre-select one of them to be displayed when opening the app. To pre-select a reference, set _Selected_ to "True". If no one is pre-selected the first one stated will be chosen. See example 4a.
 
-_Example 4_
+_Example 4a_
 
 ```xml
 <References>
