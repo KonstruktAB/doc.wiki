@@ -25,11 +25,11 @@ The redirect URI should be:
 For AT testing:  
 `https://oauth.AT-konstrukt.net/api/signin/{tenant domain}  `  
 For PROD:  
-`https://oauth. konstrukt.net/api/signin/{tenant domain}  `
+`https://oauth.konstrukt.net/api/signin/{tenant domain}  `
 
 **Example:**  
 Tenant is https://FoodTrucks.kontrukt.net  
-`https://oauth. konstrukt.net/api/signin/foodtrucks  `
+`https://oauth.konstrukt.net/api/signin/foodtrucks  `
 
 Add registration
 
