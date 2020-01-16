@@ -4,6 +4,15 @@
 3.	Add user UPN for your users (our consultants can help you with this)
 4.	Once configured we can enable SSO and the users can log in with AzureAD/Office 365
 
+####  Checklist for your convenience:
+- [ ] Create App Registration
+- [ ] Add redirect URIand allow implicit flow
+- [ ] Create (and save) Client Secret
+- [ ] Add UPN claim
+- [ ] Send your Konstrukt contact person config information
+- [ ] Add UPN for users
+- [ ] Let us know when you are ready to enable SSO
+
 ### Create new App Registration
 Go to the Azure portal and select App registrations. If the options is missing you can use the search field.   
 App registrations can also be accessed from AzureAD blade in the Manage section of the menu.  
