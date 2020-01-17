@@ -23,7 +23,7 @@ Select New Registration, set a name, select access, and set redirect URI for Web
 
 The redirect URI should be:  
 For AT testing:  
-`https://oauth.AT-konstrukt.net/api/signin/{tenant domain}  `  
+`https://oauth.at-konstrukt.net/api/signin/{tenant domain}  `  
 For PROD:  
 `https://oauth.konstrukt.net/api/signin/{tenant domain}  `
 
