@@ -70,7 +70,10 @@ If the app already has data and you want to have initialvalues on existing combi
 _Example 2b_
 ```xml
 <InitialValues Enabled="True">
-   <Dimensions DimensionId="Konto"></Dimensions>
+   <Dimensions DimensionId="Konto">
+    <Values>3001</Values>
+    <Values>4001</Values>
+   </Dimensions>
 </InitialValues>
 ```
 To add initialvalues in based on reference data, see Example 2c. Id refers to the Id of the reference. The dataset will expand according to the reference data.
