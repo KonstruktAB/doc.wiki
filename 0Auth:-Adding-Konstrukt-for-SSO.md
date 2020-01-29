@@ -14,11 +14,13 @@ Application Type should be **Regular Web Application**
 Go to Rules – Create Rule
 Add the function below and Save:
 
+```
 function (user, context, callback) {
   const namespace = 'http://schemas.xmlsoap.org/ws/2005/05/identity/claims/';
   context.idToken[namespace + 'upn'] = user.email;
   callback(null, user, context);
 }
+```
 
 This creates a UPN claim with the user email as the value.
 
