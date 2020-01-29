@@ -25,3 +25,8 @@ function (user, context, callback) {
 This creates a UPN claim with the user email as the value.
 
 [Add user UPN as described here](https://github.com/KonstruktAB/doc/wiki/AzureAD-Office365:-Registering-an-application-for-OpenId-Connect-Single-Sign-On#add-user-upn-for-your-users-in-konstrukt)
+
+Contact your Konstrukt consultant so we can enable SSO and register the connection details. We need from you:  
+Domain  
+ClientId  
+ClientSecret  
