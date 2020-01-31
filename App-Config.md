@@ -35,7 +35,7 @@ _Example 2a_
           <Initial>
             <Grouping Name="DimTag" Value="DimTagNo" DimensionId="Product" DimTagGroupId="6" />
             <Grouping Name="DimTag" Value="DimTagNo" DimensionId="Customer" DimTagGroupId="19" />
-            <Grouping Name="Sales Responsible" Value="SalesResponsible" IncludeDimValueNo="False" SortByDimValueNo="true" />
+            <Grouping Name="Sales Responsible" Value="SalesResponsible" SortByDimValueNo="true" IncludeDimValueNo="False" />
             <Grouping Name="Customer" Value="Customer" IncludeDimValueNo="True" />
             <Grouping Name="Product" Value="Product" IncludeDimValueNo="True" />
             <Grouping Name="Company" Value="Company" IncludeDimValueNo="True" />
