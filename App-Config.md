@@ -18,7 +18,7 @@ The data which will be presented in the app is specified in _DataSet_, where eve
 **General** – Every DataSet has to be assigned an _Id_ and a _Name_ (Example 2a).
 
 **Groupings** – Group data is done by the use of _Dimensions_, _ValueTypes_ and _DimTagGroups_. _Name_ has to be defined (Example 2a). 
-	- To group data by a Dimension, set _Value_ to the id of the dimension. Default is display just DimValueName, to also show  DimValueNo set _IncludeDimValueNo_ to "True". Display DimValueNo could be useful when managing a dimension like Account, where DimValueNo potentially contains the account number. 
+	- To group data by a Dimension, set _Value_ to the id of the dimension. Default is display just DimValueName, to also show  DimValueNo set _IncludeDimValueNo_ to "True". Display DimValueNo could be useful when managing a dimension like Account, where DimValueNo potentially contains the account number. You can also use SortByDimValueNo to sort by forex employee number rather than name of employee. Other areas of use is month where sort should be by month number and we normally only show month name
 	- To group data by a ValueType, set _Value_ to "ValueTypeId". 
 	- To group data by a DimTagGroup, set _Value_ to "DimTagNo", _DimensionId_ to id of related dimension and _DimTagGroupId_ to id of that specific DimTagGroup.
 
@@ -35,7 +35,7 @@ _Example 2a_
           <Initial>
             <Grouping Name="DimTag" Value="DimTagNo" DimensionId="Product" DimTagGroupId="6" />
             <Grouping Name="DimTag" Value="DimTagNo" DimensionId="Customer" DimTagGroupId="19" />
-            <Grouping Name="Sales Responsible" Value="SalesResponsible" IncludeDimValueNo="False" />
+            <Grouping Name="Sales Responsible" Value="SalesResponsible" IncludeDimValueNo="False" SortByDimValueNo="true" />
             <Grouping Name="Customer" Value="Customer" IncludeDimValueNo="True" />
             <Grouping Name="Product" Value="Product" IncludeDimValueNo="True" />
             <Grouping Name="Company" Value="Company" IncludeDimValueNo="True" />
