@@ -19,6 +19,7 @@ The data which will be presented in the app is specified in _DataSet_, where eve
 
 **Groupings** – Group data is done by the use of _Dimensions_, _ValueTypes_ and _DimTagGroups_. _Name_ has to be defined (Example 2a). 
 	- To group data by a Dimension, set _Value_ to the id of the dimension. Default is display just DimValueName, to also show  DimValueNo set _IncludeDimValueNo_ to "True". Display DimValueNo could be useful when managing a dimension like Account, where DimValueNo potentially contains the account number. You can also use SortByDimValueNo to sort by forex employee number rather than name of employee. Other areas of use is month where sort should be by month number and we normally only show month name
+
 	- To group data by a ValueType, set _Value_ to "ValueTypeId". 
 	- To group data by a DimTagGroup, set _Value_ to "DimTagNo", _DimensionId_ to id of related dimension and _DimTagGroupId_ to id of that specific DimTagGroup.
 
