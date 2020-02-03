@@ -346,10 +346,9 @@ A longer list of existing attributes is listed below
 <Component Id="RemoveDimValue" Type="Konstrukt_Std_Remove_Dim_Value" Description="Här har du möjlighet att ta bort en anställd." Title="Anställd">
       <Config DimensionId="Anstalld">
         <Dimensions DimensionId="Anstalld" Name="Namn" Description="Ange namn på personen du vill ta bort" MultiSelect="0" RefreshOnSubmit="1">
-<ValueTypes Id="Kontobelopp_AEAB"/>
           <LimitDimValuesOnExistingValueTypes>Manadslon</LimitDimValuesOnExistingValueTypes>
         </Dimensions>
-
+<ValueTypes Id="Kontobelopp_AEAB"/>
       </Config>
     </Component>
 ```
