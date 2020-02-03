@@ -334,7 +334,8 @@ A longer list of existing attributes is listed below
           <LimitDimValuesOnExistingValueTypes>Manadslon</LimitDimValuesOnExistingValueTypes>
         </Dimensions>
         <Dimensions Name="Tjänst" DimensionId="Tjanst" Title="Namn" Description="Tjänst" MultiSelect="0" IsTarget="1" IgnoreCheckAccess="1"></Dimensions>
-
+<ValueTypes Id="Manadslon" />
+        <ValueTypes Id="FTE" />
       </Config>
     </Component>
 ``` 
@@ -348,8 +349,7 @@ A longer list of existing attributes is listed below
 <ValueTypes Id="Kontobelopp_AEAB"/>
           <LimitDimValuesOnExistingValueTypes>Manadslon</LimitDimValuesOnExistingValueTypes>
         </Dimensions>
-<ValueTypes Id="Manadslon" />
-        <ValueTypes Id="FTE" />
+
       </Config>
     </Component>
 ```
