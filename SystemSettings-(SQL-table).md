@@ -11,3 +11,4 @@ The following settings are available to configure the system behavior
 | DimTagCacheTimeoutMin | timeout in minutes to cache dim tags. Default is 1440 |
 | DimTaggingCacheTimeoutMin | timeout in minutes to cache dimtagging items. Default is 1440 |
 | WorkQueueExecutionDelayInSeconds | How long to wait until firing away user calculations when editing data in grid. If ther has been no activity after this many seconds to calculation will trigger. |
+| ApplyDialog| true/false. Sets wheather to show a dialogue asking if user wants to apply changes when leaving the app |
