@@ -172,6 +172,8 @@ _Id_, _Type_ and _Title_ (presented in the list of views, if app got more than o
 
 Regarding presentation of data a Dimension/ValueTypes/DataTypes should either be grouped (aggregated rows) using _Groupings_, presented as straight rows using _Intermediaries_ or pivoted using _Pivots_. Besides that, a required filter can be specified as well as if a row total should be presented at the bottom of the page. See example 5a for example of Component - Grid.
 
+It is also possible to use different aggregations than specified in dataset if desired. here are examples (component id = 1) where different aggreations are used in general for the component or for a certain dimension on the valuetype.
+
 _Example 5a_
 
 ``` xml
@@ -184,6 +186,19 @@ _Example 5a_
       <Pivots Value="DataType" />
       <RequiredFilters Name="Filter" Value="Verksamhet" Message="Välj Verksamhet" MaxSelections="1" />
       <Footer Visible="True" />
+    </Component>
+
+ <Component Id="1" Type="Grid" Title="Resultat per kontogrupp" DatasetId="1" EnableUserConfig="true" EnableRowTotals="false">
+      <Groupings Value="Enhet_16" />
+      <Intermediaries Value="Enhet" />
+      <Pivots Value="Period" />
+      <Footer Visible="True" />
+<ValueTypes ValueTypeId="sgrad">
+      <GridDimensions Value="Enhet" Aggregation="Sum" SpreadValue="1"/>
+      <GridDimensions Value="Period" Aggregation="Avg" SpreadValue="1"/>
+  </ValueTypes>
+  <ValueTypes ValueTypeId="manadslon" Aggregation="Sum" SpreadValue="1"/>
+
     </Component>
 ```
 
