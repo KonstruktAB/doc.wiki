@@ -1,6 +1,6 @@
 **Om värdetyp är parameter**
 * Appnamn.Param.VärdetypsId
-* Exempel: Arbetsgivaravgift , id: Arbavg, namn: Personal.Param.Arbetsgivaravgift
+* Exempel: Arbetsgivaravgift , id: Arbavg, namn: Personal.Param.Arbavg
 
 **Om värdetyp inte är paramenter**
 * Appnamn.VärdetypsId.c
