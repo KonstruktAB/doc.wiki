@@ -1,10 +1,12 @@
 **Om värdetyp är parameter**
 * Appnamn.Param.VärdetypsId
-* Exempel: Arbetsgivaravgift , id: Arbavg, namn: Personal.Param.Arbavg
+* Exempel: Arbetsgivaravgift i app personal, id: Arbavg, namn: Personal.Param.Arbavg
 
 **Om värdetyp inte är paramenter**
-* Appnamn.VärdetypsId.c
-* Appnamn.Param.VärdetypsId.Kommentar
+* Appnamn.VärdetypsId - innehåller ej beräknade värden
+* Appnamn.VärdetypsId.c - innehåller beräknade värden
+* Appnamn.VärdetypsId.Kommentar - en kommentarvärdetyp
 
 **Beräkningar**
 * -Namn beräkningskedja | ordning i beräkningskedjan | "beskrivande namn på beräkning" -> ID destinationsvärdetyp
+* Exempel: -Allocation from department | 2 | "Total allocated summarized per department" -> Allocated
