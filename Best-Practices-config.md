@@ -6,6 +6,7 @@
 * Appnamn.VärdetypsId - innehåller ej beräknade värden
 * Appnamn.VärdetypsId.c - innehåller beräknade värden
 * Appnamn.VärdetypsId.Kommentar - en kommentarvärdetyp
+* NoApp.VärdetypsId.Kommentar - VT finns inte i app
 
 **Beräkningar**
 * -Namn beräkningskedja | ordning i beräkningskedjan | "beskrivande namn på beräkning" -> ID destinationsvärdetyp
