@@ -15,4 +15,4 @@
 
 **Beräkning ej i beräkningskedja**
 * "beskrivande namn på beräkning" -> ID destinationsvärdetyp
-* Exempel: "Social fee" -> SocialaKostnader
+* Exempel: "Social fee Acount 7510" -> Kontobelopp
