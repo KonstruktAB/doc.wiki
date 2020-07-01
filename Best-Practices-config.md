@@ -13,3 +13,7 @@
 * -Namn beräkningskedja | ordning i beräkningskedjan | "beskrivande namn på beräkning" -> ID destinationsvärdetyp
 * Exempel: -Allocation from department | 2 | "Total allocated summarized per department" -> Allocated
 * precalc: -Namn beräkningskedja | ordning i beräkningskedjan | "beskrivande namn på beräkning" 
+
+**Beräkning ej i beräkningskedja**
+* "beskrivande namn på beräkning" -> ID destinationsvärdetyp
+* Exempel: "Social fee" -> SocialaKostnader
