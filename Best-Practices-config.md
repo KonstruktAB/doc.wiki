@@ -7,4 +7,4 @@
 * Appnamn.VärdetypsId.c
 
 **Beräkningar**
-* Namn beräkningskedja | ordning i beräkningskedjan | "beskrivande namn på beräkning" destinationsvärdetypid
+* Namn beräkningskedja | ordning i beräkningskedjan | "beskrivande namn på beräkning" -> ID destinationsvärdetyp
