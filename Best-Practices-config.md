@@ -4,7 +4,8 @@
 
 **Om värdetyp inte är paramenter**
 * Appnamn.VärdetypsId - innehåller ej beräknade värden
-* Appnamn.VärdetypsId.c - innehåller beräknade värden
+* Appnamn.c.VärdetypsId - innehåller beräknade värden
+* Appnamn.r.VärdetypsId - innehåller referensvärden
 * Appnamn.VärdetypsId.Kommentar - en kommentarvärdetyp
 * NoApp.VärdetypsId - VT finns inte i app
 
