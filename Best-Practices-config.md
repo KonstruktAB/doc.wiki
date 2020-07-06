@@ -8,6 +8,8 @@
 * Appnamn.r.VärdetypsId - innehåller referensvärden
 * Appnamn.VärdetypsId.Kommentar - en kommentarvärdetyp
 
+Om Appnamn är långt används förkortning på appnamnet, ex appnamn "Cost Allocation Within Country Internal" = CAWCI
+
 **Beräkning i beräkningskedja**
 * -Namn beräkningskedja | ordning i beräkningskedjan | "beskrivande namn på beräkning" -> ID destinationsvärdetyp
 * Exempel: -Allocation from department | 2 | "Total allocated summarized per department" -> Allocated
