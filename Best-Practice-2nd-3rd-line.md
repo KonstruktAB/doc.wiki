@@ -2,7 +2,7 @@
 
 Anvarar för processen och kommunikation till kund samt äger ärendet tills det lämnas över till 3rd-line
 
-• Teknisk beskrivning - Vilken app (namn + länk), vilken användare, beskrivning av hur man framställer problemet samt vilken
+• Teknisk beskrivning - Vilken plan, app (namn + länk), vilken användare, beskrivning av hur man framställer problemet samt vilken
 
 • Prio - Low=5-10 dagar, medium 1-5 dagar, high=1 dag) & när det önskas vara klart
 
