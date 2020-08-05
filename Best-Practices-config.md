@@ -9,6 +9,7 @@
 * Appnamn.VärdetypsId.Kommentar - en kommentarvärdetyp
 
 Om Appnamn är långt används förkortning på appnamnet, ex appnamn "Cost Allocation Within Country Internal" = CAWCI
+
 Om värdetyp ej finns i app skriv "NA" istället för Appnamn enligt ovan
 
 **Beräkning i beräkningskedja**
