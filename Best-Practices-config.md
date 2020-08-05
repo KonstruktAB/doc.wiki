@@ -19,5 +19,8 @@ Om Appnamn är långt används förkortning på appnamnet, ex appnamn "Cost Allo
 * "beskrivande namn på beräkning" -> ID destinationsvärdetyp
 * Exempel: "Social fee Acount 7510" -> Kontobelopp
 
+**Dimension Year**
+* Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020
+
 **Dokumentation appar**
 * Appar ska ha dokumentation i info-fliken
