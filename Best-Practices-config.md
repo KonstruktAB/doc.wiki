@@ -36,7 +36,7 @@ Om värdetyp ej finns i app skriv "NA" istället för Appnamn enligt ovan
 
 # APPAR
 * Appar ska ha dokumentation i info-fliken
-* Resultatappar ska använda taggning på period för låsta perioder för alla planer. Det ska vara möjligt att kopiera en Budget till nästa Prognos utan att behöva göra några ändringar i appar
+* Resultatappar ska använda taggning på period för att låsa perioder (för alla planer). Det ska vara möjligt att kopiera en Budget till nästa Prognos utan att behöva göra några ändringar i appar
 
 # ÖVRIGT
 
