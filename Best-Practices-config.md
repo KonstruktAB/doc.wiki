@@ -25,7 +25,9 @@ Om värdetyp ej finns i app skriv "NA" istället för Appnamn enligt ovan
 * "beskrivande namn på beräkning" -> ID destinationsvärdetyp
 * Exempel: "Social fee Acount 7510" -> Kontobelopp
 
-Ej hårdkoda data i beräkningar, detta ska finnas i värdetyper. Ex: Arb.avgift eller brytgränser för löner
+**Övrigt**
+* Ej hårdkoda data i beräkningar, detta ska finnas i värdetyper. Ex: Arb.avgift eller brytgränser för löner
+* Alla beräkningar ska vara anpassade till taggning på Period med utfallsperioder oavsett Budget/Prognos. Det ska vara möjligt att kopiera en Budget till nästa Prognos utan att behöva göra några ändringar i beräkningar
 
 # DIMENSIONER
 
