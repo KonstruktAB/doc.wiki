@@ -104,8 +104,13 @@ _Example 2e_
             <Dimensions DimensionId="ValueTypeId">
               <Values>Manadslon</Values>
             </Dimensions>
+            <Dimensions DimensionId="Konto" DimTagGroupId="38">
+               <Values>32</Values>
+           </Dimensions>
           </Set>
         </LockedValues>
+
+
 ```
 It is also possible to lock based on a dimtaggroup or ValueTypeId, see example 2f.
 
