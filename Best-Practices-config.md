@@ -1,10 +1,10 @@
 # VÄRDETYPER
 
-**Värdetyp som parameter**
-* Namn: Appnamn.P.VärdetypsId
+**Namn på värdetyp som parameter**
+* Appnamn.P.VärdetypsId
 * Exempel Arbetsgivaravgift i app Personal: Personal.P.Arbavg
 
-**Värdetyp ej som paramenter**
+**Namn på värdetyp ej som paramenter**
 * Appnamn.VärdetypsId - innehåller ej beräknade värden
 * Appnamn.c.VärdetypsId - innehåller beräknade värden
 * Appnamn.r.VärdetypsId - innehåller referensvärden
@@ -16,12 +16,12 @@ Om värdetyp ej finns i app skriv "NA" istället för Appnamn enligt ovan
 
 # BERÄKNINGAR
 
-**Beräkning i beräkningskedja**
+**Namn på beräkning i beräkningskedja**
 * -Namn beräkningskedja | ordning i beräkningskedjan | "beskrivande namn på beräkning" -> ID destinationsvärdetyp
 * Exempel: -Allocation from department | 2 | "Total allocated summarized per department" -> Allocated
 * precalc: -Namn beräkningskedja | ordning i beräkningskedjan | "beskrivande namn på beräkning" 
 
-**Beräkning ej i beräkningskedja**
+**Namn på beräkning ej i beräkningskedja**
 * "beskrivande namn på beräkning" -> ID destinationsvärdetyp
 * Exempel: "Social fee Acount 7510" -> Kontobelopp
 
