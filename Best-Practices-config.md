@@ -34,7 +34,11 @@ Om värdetyp ej finns i app skriv "NA" istället för Appnamn enligt ovan
 **Dimension Year**
 * Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020
 
+# APPAR
+* Appar ska ha dokumentation i info-fliken
+* Resultatappar ska använda taggning på period för låsta perioder för alla planer. Det ska vara möjligt att kopiera en Budget till nästa Prognos utan att behöva göra några ändringar i appar
+
 # ÖVRIGT
 
-* Appar ska ha dokumentation i info-fliken
+
 * Det ska finnas uppladdat dokument hur man skapar en ny planeringsprocess i plan description
