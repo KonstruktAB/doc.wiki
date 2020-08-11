@@ -1,3 +1,5 @@
+# VÄRDETYPER
+
 **Värdetyp som parameter**
 * Appnamn.P.VärdetypsId
 * Exempel: Arbetsgivaravgift i app personal, id: Arbavg, namn: Personal.P.Arbavg
@@ -12,6 +14,8 @@ Om Appnamn är långt används förkortning på appnamnet, ex appnamn "Cost Allo
 
 Om värdetyp ej finns i app skriv "NA" istället för Appnamn enligt ovan
 
+# BERÄKNINGAR
+
 **Beräkning i beräkningskedja**
 * -Namn beräkningskedja | ordning i beräkningskedjan | "beskrivande namn på beräkning" -> ID destinationsvärdetyp
 * Exempel: -Allocation from department | 2 | "Total allocated summarized per department" -> Allocated
@@ -20,6 +24,10 @@ Om värdetyp ej finns i app skriv "NA" istället för Appnamn enligt ovan
 **Beräkning ej i beräkningskedja**
 * "beskrivande namn på beräkning" -> ID destinationsvärdetyp
 * Exempel: "Social fee Acount 7510" -> Kontobelopp
+
+Ej hårdkoda data i beräkningar, detta ska finnas i värdetyper. Ex: Arb.avgift eller brytgränser för löner
+
+# DIMENSIONER
 
 **Dimension Year**
 * Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020
