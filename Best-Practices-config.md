@@ -32,5 +32,7 @@ Ej hårdkoda data i beräkningar, detta ska finnas i värdetyper. Ex: Arb.avgift
 **Dimension Year**
 * Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020
 
+# ÖVRIGT
+
 **Dokumentation appar**
 * Appar ska ha dokumentation i info-fliken
