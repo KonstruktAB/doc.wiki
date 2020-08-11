@@ -34,5 +34,5 @@ Ej hårdkoda data i beräkningar, detta ska finnas i värdetyper. Ex: Arb.avgift
 
 # ÖVRIGT
 
-**Dokumentation appar**
 * Appar ska ha dokumentation i info-fliken
+* Det ska finnas uppladdat dokument hur man skapar en ny planeringsprocess i plan description
