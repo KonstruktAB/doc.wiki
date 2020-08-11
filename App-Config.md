@@ -99,26 +99,16 @@ _Example 2d_
 
 _Example 2e_
 ```xml
-<LockedValues Enabled="True">
-           <Dimensions DimensionId="Verksamhet">
-               <Values>35</Values>
-               <Values>36</Values>
-           </Dimensions>
-</LockedValues>
+        <LockedValues Enabled="True">
+          <Set>
+            <Dimensions DimensionId="ValueTypeId">
+              <Values>Manadslon</Values>
+            </Dimensions>
+          </Set>
+        </LockedValues>
 ```
 It is also possible to lock based on a dimtaggroup or ValueTypeId, see example 2f.
 
-_Example 2f_
-```xml
-<LockedValues Enabled="True">
-           <Dimensions DimensionId="ValueTypeId"> 
-               <Values>TimprisBefKund</Values> 
-           </Dimensions>
-           <Dimensions DimensionId="Konto" DimTagGroupId="38">
-               <Values>32</Values>
-           </Dimensions>
-</LockedValues>
-```
 **Expressions** – In dataset it is possible to calculate values using either a dimension, valuetypes or datatypes (either plan data or reference data) to formulate expressions. E.g. if you would like to present values aggregated for Jan-Jun resp. Jul-Dec, it is possible by forumlating two expressions with the dimension Period. See example 2g for syntax.
 
 _Example 2g_
