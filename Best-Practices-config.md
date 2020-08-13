@@ -43,6 +43,7 @@ Dimensioner ska ha beskrivning om det inte är tydligt vad det återspeglar
 
 **Dimension Year**
 * Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020
+* Standardlista på dimensioner
 
 # APPAR
 * Appar ska ha dokumentation i info-fliken
