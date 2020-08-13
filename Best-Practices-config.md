@@ -13,11 +13,10 @@ Syfte: undvika hårdkodade värden i beräkningar/appconfigs
 * Appnamn.C.Beskrivande namn - innehåller beräknade värden
 * Appnamn.R.Beskrivande namn - innehåller referensvärden, referens inläst i plandata
 * Appnamn.CMNT.Beskrivande namn - en kommentarvärdetyp
-* Appnamn.Beskrivande namn (S) - en värdetyp som synkas
+* Appnamn. (S) - en värdetyp som synkas
+* NA.Beskrivande namn - Om värdetyp ej finns i app skriv "NA" istället för Appnamn
 
 Om Appnamn är långt används förkortning på appnamnet, ex appnamn "Cost Allocation Within Country Internal" = CAWCI
-
-Om värdetyp ej finns i app skriv "NA" istället för Appnamn enligt ovan
 
 # BERÄKNINGAR
 
