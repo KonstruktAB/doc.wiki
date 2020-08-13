@@ -21,9 +21,11 @@ Syfte: undvika hårdkodade värden i beräkningar/appconfigs
 # BERÄKNINGAR
 
 **Namn på beräkning i beräkningskedja**
-* -Namn beräkningskedja | ordning i beräkningskedjan | "beskrivande namn på beräkning" -> ID destinationsvärdetyp
-* Exempel: -Allocation from department | 2 | "Total allocated summarized per department" -> Allocated
+* -Namn beräkningskedja | ordning i beräkningskedjan | beskrivande namn på beräkning -> ID destinationsvärdetyp
+* Exempel: -Allocation from department | 2 | Total allocated summarized per department -> Allocated
 * precalc: -Namn beräkningskedja | ordning i beräkningskedjan | "beskrivande namn på beräkning" 
+
+Använd bindestreck (-) för att kunna söka fram beräkningar i en beräkningskedja utan att få med övriga beräkningar
 
 **Namn på beräkning ej i beräkningskedja**
 * "beskrivande namn på beräkning" -> ID destinationsvärdetyp
