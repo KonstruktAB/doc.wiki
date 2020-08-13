@@ -28,8 +28,8 @@ Syfte: undvika hårdkodade värden i beräkningar/appconfigs
 Använd bindestreck (-) för att kunna söka fram beräkningar i en beräkningskedja utan att få med övriga beräkningar
 
 **Namn på beräkning ej i beräkningskedja**
-* "beskrivande namn på beräkning" -> ID destinationsvärdetyp
-* Exempel: "Social fee Acount 7510" -> Kontobelopp
+* beskrivande namn på beräkning -> ID destinationsvärdetyp
+* Exempel: Social fee Acount 7510 -> Kontobelopp
 
 **Övrigt**
 * Ej hårdkoda data i beräkningar, detta ska finnas i värdetyper. Ex: Arb.avgift eller brytgränser för löner
