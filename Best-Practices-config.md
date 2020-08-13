@@ -1,5 +1,7 @@
 # VÄRDETYPER
 
+Värdetyper ska ha beskrivningar
+
 **Namn på värdetyp ej som parameter**
 * Appnamn.Beskrivande namn - innehåller ej beräknade värden
 * Appnamn.C.Beskrivande namn - innehåller beräknade värden
@@ -36,6 +38,8 @@ Använd bindestreck (-) för att kunna söka fram beräkningar i en beräkningsk
 * Alla beräkningar ska vara anpassade till taggning på Period med utfallsperioder oavsett Budget/Prognos. Det ska vara möjligt att kopiera en Budget till nästa Prognos utan att behöva göra några ändringar i beräkningar
 
 # DIMENSIONER
+
+Dimensioner ska ha beskrivning om det inte är tydligt vad det återspeglar
 
 **Dimension Year**
 * Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020
