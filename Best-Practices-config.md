@@ -5,6 +5,7 @@
 * Exempel Arbetsgivaravgift i app Personal: Personal.P.Arbavg
 
 Olika variabler/inställningar i Konstrukt: Ex sociala avgifter, pensioner, basbelopp och brytgränser
+
 Syfte: undvika hårdkodade värden i beräkningar/appconfigs
 
 **Namn på värdetyp ej som paramenter**
