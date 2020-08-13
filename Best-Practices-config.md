@@ -1,18 +1,19 @@
 # VÄRDETYPER
 
 **Namn på värdetyp som parameter**
-* Appnamn.P.VärdetypsId
+* Appnamn.P.Beskrivande namn
 * Exempel Arbetsgivaravgift i app Personal: Personal.P.Arbavg
 
 Olika variabler/inställningar i Konstrukt: Ex sociala avgifter, pensioner, basbelopp och brytgränser
 
 Syfte: undvika hårdkodade värden i beräkningar/appconfigs
 
-**Namn på värdetyp ej som paramenter**
-* Appnamn.VärdetypsId - innehåller ej beräknade värden
-* Appnamn.c.VärdetypsId - innehåller beräknade värden
-* Appnamn.r.VärdetypsId - innehåller referensvärden
-* Appnamn.VärdetypsId.Kommentar - en kommentarvärdetyp
+**Namn på värdetyp ej som parameter**
+* Appnamn.Beskrivande namn - innehåller ej beräknade värden
+* Appnamn.C.Beskrivande namn - innehåller beräknade värden
+* Appnamn.R.Beskrivande namn - innehåller referensvärden, referens inläst i plandata
+* Appnamn.CT.Beskrivande namn - en kommentarvärdetyp
+* Appnamn.Beskrivande namn (S) - en värdetyp som synkas
 
 Om Appnamn är långt används förkortning på appnamnet, ex appnamn "Cost Allocation Within Country Internal" = CAWCI
 
