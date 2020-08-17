@@ -39,11 +39,22 @@ Använd bindestreck (-) för att kunna söka fram beräkningar i en beräkningsk
 
 # DIMENSIONER
 
-Dimensioner ska ha beskrivning om det inte är tydligt vad det återspeglar
+Dimensioner ska ha beskrivning om det inte är tydligt vad det återspeglar, om de inte ingår i standarddimensioner
 
 **Dimension Year**
-* Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020
-* Standardlista på dimensioner
+* Standarddimensioner: 
+
+Account/Konto
+Period (Inom aktuellt år eller YearMonth)
+Employee/Anstalld
+Year/Ar (Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020, 0 är föregående år)
+CostCenter/Kst
+Project/Projekt
+
+# DIMTAG
+* Ska använda dimtag istället för dimension om: Inte varierar mycket över tid, tydlig tillhörighet, undvika redundans i data, minimera underhåll
+
+Kan bortse för att matcha kundens interna språk/domän
 
 # APPAR
 * Appar ska ha dokumentation i info-fliken
