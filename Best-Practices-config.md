@@ -45,16 +45,16 @@ Dimensioner ska ha beskrivning om det inte är tydligt vad det återspeglar, om 
 * Standarddimensioner: 
 
 Account/Konto
-Period (Inom aktuellt år eller YearMonth)
+Period (Inom aktuellt år eller YearMonth - används vid löpande planering ex rullande prognos som går över kalenderår, utred om Year/Period eller YearMonth är bäst)
 Employee/Anstalld
 Year/Ar (Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020, 0 är föregående år)
 CostCenter/Kst
 Project/Projekt
 
+Kan bortse för att matcha kundens interna språk/domän
+
 # DIMTAG
 * Ska använda dimtag istället för dimension om: Inte varierar mycket över tid, tydlig tillhörighet, undvika redundans i data, minimera underhåll
-
-Kan bortse för att matcha kundens interna språk/domän
 
 # APPAR
 * Appar ska ha dokumentation i info-fliken
