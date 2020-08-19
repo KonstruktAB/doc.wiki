@@ -53,7 +53,11 @@ Period (Inom aktuellt år eller YearMonth - används vid löpande planering ex r
 Kan bortse för att matcha kundens interna språk/domän
 
 # DIMTAG
-* Ska använda dimtag istället för dimension om: Inte varierar mycket över tid, tydlig tillhörighet, undvika redundans i data, minimera underhåll
+* Ska använda dimtag istället för dimension om: 
+1. Inte varierar mycket över tid
+2. tydlig tillhörighet
+3. undvika redundans i data
+4. Kan minimera underhåll
 
 # APPAR
 * Appar ska ha dokumentation i info-fliken
