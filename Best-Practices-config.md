@@ -43,8 +43,7 @@ Dimensioner ska ha beskrivning om det inte är tydligt vad det återspeglar, om 
 
 **Dimension Year**
 * Standarddimensioner: 
-
-Account/Konto
+* 1. Account/Konto
 Period (Inom aktuellt år eller YearMonth - används vid löpande planering ex rullande prognos som går över kalenderår, utred om Year/Period eller YearMonth är bäst)
 Employee/Anstalld
 Year/Ar (Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020, 0 är föregående år)
