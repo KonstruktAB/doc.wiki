@@ -52,6 +52,8 @@ Period (Inom aktuellt år eller YearMonth - används vid löpande planering ex r
 
 Kan bortse för att matcha kundens interna språk/domän
 
+Att utreda: Hur göra med dimensioner när det inte finns en tydlig access-struktur. Tex anställda och anställda och vilket bolag de jobbar på. Finns ingen annan tydlig kst-dimension så kanske inte tag lämpar sig pga att det blir svårt att styra access på anställd enbart. 
+
 # DIMTAG
 * När använda dimtag istället för dimension: 
 1. Inte varierar över tid (Ex konto byter inte kontogrupp senare del av året, eller konto behöver inte uppdatera kontogrupp flera ggr under processen)
