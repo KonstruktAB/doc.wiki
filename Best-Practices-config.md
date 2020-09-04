@@ -61,6 +61,8 @@ Att utreda: Hur göra med dimensioner när det inte finns en tydlig access-struk
 3. Undvika redundans i data (Relaterar till punkt 2)
 4. Minimerar underhåll
 
+Notera att redundans kan behövas för att underlätta access om det inte finns någon tydlig access-styrande entitet förutom "taggen".
+
 # APPAR
 * Appar ska ha dokumentation i info-fliken
 * Resultatappar ska använda taggning på period för att låsa perioder (för alla planer). Det ska vara möjligt att kopiera en Budget till nästa Prognos utan att behöva göra några ändringar i appar
