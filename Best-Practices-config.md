@@ -46,7 +46,7 @@ Dimensioner ska ha beskrivning om det inte är tydligt vad det återspeglar, om 
 1. Account/Konto
 Period (Inom aktuellt år eller YearMonth - används vid löpande planering ex rullande prognos som går över kalenderår, utred om Year/Period eller YearMonth är bäst)
 2. Employee/Anstalld
-3. Year/Ar (Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020, 0 är föregående år)
+3. Year/Ar (Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020, 0 är föregående år. Alla referenser läses in med Year=1 oavsett vilket år de avser)
 4. CostCenter/Kst
 5. Project/Projekt
 
