@@ -11,6 +11,7 @@ Anvarar för processen och kommunikation till kund samt äger ärendet tills det
 • Om nödvändigt. Skapa kopia på tenant med incidents/problemets nummer samt en kommentar
 
 • Assigner 3rd line (assignar gruppen) ärenden som vi vill ha hjälp med
+• Ger ticket taggen "3rd-line" och "watchlist"
 
 **3rdline**
 
