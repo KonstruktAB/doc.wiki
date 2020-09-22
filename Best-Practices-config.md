@@ -41,12 +41,11 @@ Använd bindestreck (-) för att kunna söka fram beräkningar i en beräkningsk
 
 Dimensioner ska ha beskrivning om det inte är tydligt vad det återspeglar, om de inte ingår i standarddimensioner
 
-**Dimension Year**
 * Standarddimensioner: 
 1. Account/Konto
 Period (Inom aktuellt år eller YearMonth - används vid löpande planering ex rullande prognos som går över kalenderår, utred om Year/Period eller YearMonth är bäst)
 2. Employee/Anstalld
-3. Year/Ar (Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020, 0 är föregående år. Alla referenser läses in med Year=1 oavsett vilket år de avser)
+3. Year/Ar (Ska använda ID 1,2,3,4 osv där 1 är innevarande år, ex. Budget 2020 -> Year=1=2020, 0 är föregående år. Alla referenser läses in med Year=1 oavsett vilket år de avser. Det måste gå att kopiera planer utan att behöva konfigurera om Year dimensionen i appar/beräkningar)
 4. CostCenter/Kst
 5. Project/Projekt
 
