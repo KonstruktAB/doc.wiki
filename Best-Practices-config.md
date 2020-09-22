@@ -36,6 +36,7 @@ Använd bindestreck (-) för att kunna söka fram beräkningar i en beräkningsk
 **Övrigt**
 * Ej hårdkoda data i beräkningar, detta ska finnas i värdetyper. Ex: Arb.avgift eller brytgränser för löner
 * Alla beräkningar ska vara anpassade till taggning på Period med utfallsperioder oavsett Budget/Prognos. Det ska vara möjligt att kopiera en Budget till nästa Prognos utan att behöva göra några ändringar i beräkningar
+* Beräkningar ska __INTE__ behöva konfigureras om mellan planer (Ex. på grund av Tidsdimensioner)
 
 # DIMENSIONER
 
