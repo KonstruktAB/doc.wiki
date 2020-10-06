@@ -44,7 +44,9 @@ _Example 2a_
         </Groupings>
         <Filters>
           <Filter>
-            <DimTags />
+            <DimTags DimensionId="Period" DimTagGroupId="3">
+              <DimTag Name="Yes" Value="1" />
+            </DimTags>
             <Dimensions>
               <Dimension Name="Aktivitet" Value="Aktivitet">
                 <DimensionValue Value="0001" />
