@@ -129,8 +129,10 @@ _Example 2g_
           </Dimensions>
           <Dimensions DimensionId="DataType">
             <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Diff fg år" DimValueNo="Diff1" Value="[DataType.Plan] - [DataType.Reference_3]" />
+            <Expression Precision="2" Format="2" Aggregation="Avg" DimValueName="Diff fg år %" DimValueNo="Diff1" Value="[DataType.Reference_14] == null ? 0 : ([DataType.Plan] == null ? 0 : ([DataType.Reference_14] == 0 ? 0 : ([DataType.Plan]/[DataType.Reference_14])))" />
           </Dimensions>
-        </Expressions>
+            
+</Expressions>
 ```
 
 
