@@ -137,7 +137,7 @@ Handle "weighted" expressions, ie total A / total B
 ```xml
 <Expressions>
 <Dimensions DimensionId="ValueTypeId">
-<Expression Precision="0" Format="1" Aggregation="Quot" DimValueName="Revenue - Index" DimValueNo="RevenueIFC" Value="" Numerator="[ValueTypeId.RevenueFC]*100" Denominator="[ValueTypeId.RevenueRef]"  />
+<Expression Precision="0" Format="2" Aggregation="Quot" DimValueName="Revenue - Index" DimValueNo="RevenueIFC" Value="" Numerator="[ValueTypeId.RevenueFC]" Denominator="[ValueTypeId.RevenueRef]"  />
 </Dimensions>
 </Expressions>  
 ```
