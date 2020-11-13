@@ -116,6 +116,8 @@ It is also possible to lock based on a dimtaggroup or ValueTypeId, see example 2
 
 **Expressions** – In dataset it is possible to calculate values using either a dimension, valuetypes or datatypes (either plan data or reference data) to formulate expressions. E.g. if you would like to present values aggregated for Jan-Jun resp. Jul-Dec, it is possible by forumlating two expressions with the dimension Period. See example 2g for syntax.
 
+**DO NOT** use Format=0 in an expression, does not work.
+
 _Example 2g_
 ```xml
 <Expressions>
