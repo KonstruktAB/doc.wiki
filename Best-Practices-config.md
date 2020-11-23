@@ -67,6 +67,15 @@ Notera att redundans kan behövas för att underlätta access om det inte finns 
 * Appar ska ha dokumentation i info-fliken
 * Resultatappar ska använda taggning på period för att låsa perioder (för alla planer). Det ska vara möjligt att kopiera en Budget till nästa Prognos utan att behöva göra några ändringar i appar
 
+# ANLÄGGNINGSAPPAR
+- Anskaffningsdatum som dimension
+- Gruppering på anl.id med dimtag AvskrKonto och Ek.livslängd
+- Summeringsflik för avskrivningar sist i appen (Befintligt register + Nya investeringar + Samman
+ställning avskrivningar)
+- Utgå från planmässig avskrivning med slutdatum
+        - Lösning med kontroll av restvärde blir ett tillägg
+
+
 # ÖVRIGT
 
 
