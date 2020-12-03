@@ -266,6 +266,17 @@ _Example 5b_
         </ValueTypes>
       </Config>
 </Component>
+
+<Component Id="ChangeDimTag" Type="Konstrukt_Std_Change_Dim_Tag" Description="Set category" Title="Bidrag">
+      <Config DimensionId="Bidrag">
+<Dimensions DimensionId="Ansvar" Name="Ansvar" MultiSelect="0"></Dimensions>
+        <Dimensions DimensionId="Bidrag" Name="Bidrag" MultiSelect="1" RefreshOnSubmit="1">
+          <DependentDimensions>Ansvar</DependentDimensions>
+          <ExcludeDimValuesOnExistingValueTypes>OvrigBidrag</ExcludeDimValuesOnExistingValueTypes>
+        </Dimensions>
+        <DimTags DimensionId="Bidrag" DimTagGroupName="Category"/>
+      </Config>
+</Component>
 ```
 If the dimvalue added belongs to a dimension which determines access, then it is possible to select a user who should have the access and to which app. When specifying app, the value should correspond to AppId in database. See example 5d to get more details of how to set access for an added dimvalue.
 LimitedDimTagGroups controls list based on items in tag group
