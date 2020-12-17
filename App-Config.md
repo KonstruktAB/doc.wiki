@@ -70,29 +70,52 @@ If the app already has data and you want to have initialvalues on existing combi
 
 _Example 2b_
 ```xml
-<InitialValues Enabled="True">
-   <Dimensions DimensionId="Konto">
-    <Values>3001</Values>
-    <Values>4001</Values>
-   </Dimensions>
-</InitialValues>
+        <InitialValues Enabled="True">
+          <Set>
+            <Dimensions DimensionId="Period">
+              <Values>1</Values>
+              <Values>2</Values>
+              <Values>3</Values>
+              <Values>4</Values>
+              <Values>5</Values>
+              <Values>6</Values>
+              <Values>7</Values>
+              <Values>8</Values>
+              <Values>9</Values>
+              <Values>10</Values>
+              <Values>11</Values>
+              <Values>12</Values>
+            </Dimensions>
+            <References>
+              <Ids>93</Ids>
+              <Ids>94</Ids>
+              <Ids>95</Ids>
+              <Ids>96</Ids>
+            </References>
+          </Set>
+        </InitialValues>
 ```
 To add initialvalues in based on reference data, see Example 2c. Id refers to the Id of the reference. The dataset will expand according to the reference data.
 
 _Example 2c_
 ```xml
-<InitialValues Enabled="True"> 
-   <References> 
-     <Ids>42</Ids> 
-   </References> 
-</InitialValues>
+        <InitialValues Enabled="True">
+          <Set>
+            <Dimensions DimensionId="ValueTypeId">
+              <Values>sgrad</Values>
+              <Values>Manadslon</Values>
+            </Dimensions>
+          </Set>
+        </InitialValues>
 ```
 If you have dimension Customer on rows and dimension Product pivoted, you may want to expand dataset on Product to make sure that it is possible to plan on all "your" products and customers listed. You can't specify dimvalues for Product because different users can have different products, and if you put initialvalues on Product without specifying dimvalues you will get all Products in the dimension. In order to just expand on the products that are in your dataset, you can use the attribute _TakeFromDataSet_ (example 2d).
 
 _Example 2d_
 ```xml
  <InitialValues Enabled="True">
+       <Set>
           <Dimensions DimensionId="Product" TakeFromDataSet="true"></Dimensions>
+       </Set>
  </InitialValues>
 ```
 **LockedValues** – It is possible to lock specific dimvalues, e.g. lock certain months during forecast (example 2e). 
