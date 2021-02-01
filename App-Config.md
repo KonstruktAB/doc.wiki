@@ -115,6 +115,9 @@ _Example 2d_
  <InitialValues Enabled="True">
        <Set>
           <Dimensions DimensionId="Product" TakeFromDataSet="true"></Dimensions>
+<Dimensions DimensionId="Konto" DimTagGroupId="38">
+               <Values>32</Values>
+           </Dimensions>
        </Set>
  </InitialValues>
 ```
