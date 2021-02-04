@@ -1,5 +1,7 @@
 **3-rd line support**
+
 Definition: Ärenden som ni behöver hjälp av utvecklingsteamet för att förstå, t ex avgöra om det är en bugg eller konfigfel (eller båda). Även riktigt jobbiga incidenter som ni inte kan hantera själva.
+
 Hantering: Som tidigare, tilldela ticket till 3rd line-gruppen (ingen person, vi sätter det när vi tar tag i den). När vi tittat på den återlämnar vi den till 2nd line-gruppen (ingen person).
 
 **Buggar, prestanda och säkerhet**
