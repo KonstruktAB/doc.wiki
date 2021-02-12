@@ -217,6 +217,7 @@ _Example 5a_
       <Pivots Value="Period" />
       <Pivots Value="DataType" />
       <RequiredFilters Name="Filter" Value="Verksamhet" Message="Välj Verksamhet" MaxSelections="1" />
+      <RequiredFilters Name="Period" Value="130" Message="Välj period" MaxSelections="3" />
       <Footer Visible="True" />
     </Component>
 
