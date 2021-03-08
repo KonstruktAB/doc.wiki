@@ -9,6 +9,7 @@ Värdetyper ska ha beskrivningar
 * Appnamn.CMNT.Beskrivande namn - en kommentarvärdetyp
 * Appnamn.Beskrivande namn (S) - en värdetyp som synkas
 * NA.Beskrivande namn - Om värdetyp ej finns i app skriv "NA" istället för Appnamn
+* Om en värdetyp används för Qlik ska detta tydligt benämnas i namnet på värdetypen Ex "Kontobelopp Qlik"
 
 Om Appnamn är långt används förkortning på appnamnet, ex appnamn "Cost Allocation Within Country Internal" = CAWCI
 
