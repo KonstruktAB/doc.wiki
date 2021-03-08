@@ -23,17 +23,11 @@ Syfte: undvika hårdkodade värden i beräkningar/appconfigs
 # BERÄKNINGAR
 
 **Namn på beräkning i beräkningskedja**
-* -Namn beräkningskedja | ordning i beräkningskedjan | beskrivande namn på beräkning -> ID destinationsvärdetyp
-* Exempel: -Allocation from department | 2 | Total allocated summarized per department -> Allocated
-* precalc: -Namn beräkningskedja | ordning i beräkningskedjan | beskrivande namn på beräkning
-
-Använd bindestreck (-) för att kunna söka fram beräkningar i en beräkningskedja utan att få med övriga beräkningar
-
-**Namn på beräkning ej i beräkningskedja**
-* beskrivande namn på beräkning -> ID destinationsvärdetyp
-* Exempel: Social fee Acount 7510 -> Kontobelopp
+* Beräkningar ska vara taggade med vilken app data hämtas respektive skriver till
+* Detta ska benämnas med taggar "src:" och "dest:". Ex: "src: Personal" och "dest: Budget output"
 
 **Övrigt**
+* Beräkningar ska vara utförligt beskrivande
 * Ej hårdkoda data i beräkningar, detta ska finnas i värdetyper. Ex: Arb.avgift eller brytgränser för löner
 * Alla beräkningar ska vara anpassade till taggning på Period med utfallsperioder oavsett Budget/Prognos. Det ska vara möjligt att kopiera en Budget till nästa Prognos utan att behöva göra några ändringar i beräkningar
 * Beräkningar ska __INTE__ behöva konfigureras om mellan planer (Ex. på grund av Tidsdimensioner)
