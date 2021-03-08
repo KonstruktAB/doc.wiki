@@ -27,7 +27,8 @@ Syfte: undvika hårdkodade värden i beräkningar/appconfigs
 * Detta ska benämnas med taggar "src:" och "dest:". Ex: "src: Personal" och "dest: Budget output"
 
 **Övrigt**
-* Beräkningar ska vara utförligt beskrivande
+* Beräkningar ska vara utförligt beskrivande ur ett verksamhetstekniskt perspektiv, om nödvändigt även ingående förhållanden
+* Om en beräkning skriver till konto ska detta konto anges i namnet på beräkningen
 * Ej hårdkoda data i beräkningar, detta ska finnas i värdetyper. Ex: Arb.avgift eller brytgränser för löner
 * Alla beräkningar ska vara anpassade till taggning på Period med utfallsperioder oavsett Budget/Prognos. Det ska vara möjligt att kopiera en Budget till nästa Prognos utan att behöva göra några ändringar i beräkningar
 * Beräkningar ska __INTE__ behöva konfigureras om mellan planer (Ex. på grund av Tidsdimensioner)
