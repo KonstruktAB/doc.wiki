@@ -1,15 +1,3 @@
-## Important!
-The API Key feature was never fully completed (other features prioritized), but I highly recommend reafctoring to include the following as per the [older issue](https://github.com/KonstruktAB/Konstrukt/issues/2328):
-
-**Split if needed**  
-* Api key can be toggled off or on (keys remain)
-* All keys can be deleted (if admin)
-* The service only stores hashed and salted keys
-* The api only sends the API key on post, Subsequent gets only returns the API key id
-* Due to the above the table schema will be updated to have unique strings as id (instead of numeric)
-* As a result all calls will use key id instead of value for delete and get
-
-
 ### Usage
 1. To use an API key **insert a key (GUID) for in the tenant** ApiKey table (example below)
 2. Make a GET request using the key in the **X-Konstrukt-ApiKey header**. Don't forget to set the X-Origin header.
