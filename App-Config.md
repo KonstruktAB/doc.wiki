@@ -273,10 +273,11 @@ _Example 5b_
           <Values>11</Values>
           <Values>12</Values>
         </FixedDimensions>
- <DimTags DimensionId="Kategori" DimTagGroupName="CostCentre">
+        <DimTags DimensionId="Kategori" DimTagGroupName="CostCentre">
           <GetFromDimension>CostCentre</GetFromDimension>
         </DimTags>
-<DimTags DimensionId="Employee" DimTagGroupName="Staff category"></DimTags> <!-- Select tag value to use from tag group Staff category-->
+        <!-- Select tag value to use from tag group Staff category-->
+        <DimTags DimensionId="Employee" DimTagGroupName="Staff category"></DimTags> 
         <DimTags DimensionId="Employee" DimTagGroupName="New employee">
             <Values>1</Values> <!-- Set value 1 for tag group New Employee-->
         </DimTags>
