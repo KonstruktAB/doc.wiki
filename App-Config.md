@@ -161,7 +161,11 @@ _Example 2g_
           </Dimensions>          
 </Expressions>
 ```
-Handle "weighted" expressions, ie total A / total B
+Handle "weighted" expressions, ie total A / total B. 
+
+Normally expressions are evaluated separately for each row in the dataset and then the values for each row are totalled using the 'Aggregation' property. But if you're calculating a ratio you sometimes need to aggregate the rows first and then evaluate an expression using the totals. If you use Aggregation=Sum and a Value like '[DataType.Plan]/[DataType.Reference_14])' then the expression is calculated separately per row and the resulting ratio is summed; you'll get a bigger number the more rows in the dataset. In this case you should instead set 'Aggregation' to 'Quot' and instead of putting the expression in the 'Value' property you use 'Numerator' and 'Denominator' properties. The expression in each of 'Numerator' and 'Denominator' properties is evaluated per row, the Numerator values for each row in a group are summed together, the Denominator values for each row in a group are summed together, and then the expression is evaluated using 'Numerator Total / Denominator Total'.
+
+
 ```xml
 <Expressions>
 <Dimensions DimensionId="ValueTypeId">
