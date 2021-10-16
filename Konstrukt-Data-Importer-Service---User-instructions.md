@@ -14,7 +14,11 @@ Click the (i) icon in the Import files app for more information on import parame
 Storage blob container path: https://konstruktdataimporter.blob.core.windows.net/konstruktdataimporter/
 Authenticate using Access key. This can be retrieved using above credentials.
 
-# Example
+# Example using Qlik Sense Cloud
+
+## Set up connection
+Create new connection and choose Azure Storage under File locations.
+
 
 
 
