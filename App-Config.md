@@ -188,11 +188,11 @@ _Example 2h_
 
 
 
-**Expressions** – In dataset it is possible to calculate values using either a dimension, valuetypes or datatypes (either plan data or reference data) to formulate expressions. E.g. if you would like to present values aggregated for Jan-Jun resp. Jul-Dec, it is possible by forumlating two expressions with the dimension Period. See example 2g for syntax.
+**Expressions** – In dataset it is possible to calculate values using either a dimension, valuetypes or datatypes (either plan data or reference data) to formulate expressions. E.g. if you would like to present values aggregated for Jan-Jun resp. Jul-Dec, it is possible by forumlating two expressions with the dimension Period. See example 2i for syntax.
 
 **DO NOT** use Format=0 in an expression, does not work.
 
-_Example 2g_
+_Example 2i_
 ```xml
 <Expressions>
           <Dimensions DimensionId="Period">
@@ -213,7 +213,7 @@ Handle "weighted" expressions, ie total A / total B.
 
 Normally expressions are evaluated separately for each row in the dataset and then the values for each row are totalled using the 'Aggregation' property. But if you're calculating a ratio you sometimes need to aggregate the rows first and then evaluate an expression using the totals. If you use Aggregation=Sum and a Value like '[DataType.Plan]/[DataType.Reference_14])' then the expression is calculated separately per row and the resulting ratio is summed; you'll get a bigger number the more rows in the dataset. In this case you should instead set 'Aggregation' to 'Quot' and instead of putting the expression in the 'Value' property you use 'Numerator' and 'Denominator' properties. The expression in each of 'Numerator' and 'Denominator' properties is evaluated per row, the Numerator values for each row in a group are summed together, the Denominator values for each row in a group are summed together, and then the expression is evaluated using 'Numerator Total / Denominator Total'.
 
-
+_Example 2j_
 ```xml
 <Expressions>
 <Dimensions DimensionId="ValueTypeId">
@@ -222,6 +222,73 @@ Normally expressions are evaluated separately for each row in the dataset and th
 </Expressions>  
 ```
 
+Expression example, in this case, Dimension Period has a dimtaggroup (135) that indicates if it is a zero or a 1 in the value. In a forecast maybe Jan and Feb has passed and is locked ([Period_135] == 1) so the expression then get the [ValueTypeId.KostnaderRef] if the ([Period_135] == 1) and  [ValueTypeId.Kostnader] if the ([Period_135] == 0), see (Example 2k). Then for each period and the total period it will calculate on the right values.
+
+_Example 2k_
+```xml
+<Expressions>
+          <Dimensions DimensionId="ValueTypeId">
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Prognos 1" DimValueNo="Prognos" Value="[Period_135] == 1 ? [ValueTypeId.KostnaderRef] : [ValueTypeId.Kostnader]" />
+          </Dimensions>
+        </Expressions>
+
+```
+
+Expression example, in this case, Dimension Konto has a dimtaggroup (Id=128 & Id=129). First there is an expression for a dimension “full year” see (Example 2l). Then we setup multiple expression on dimension and dimtaggroup (Konto_128). For expression, DimValueName="Summa rörelseintäkter" we summerize all the “Konto” with the dimtaggroup (Id=129) as long it’s the DimTagNo = 3 then we sum all the accounts [Konto.*] and if not then just a zero 0 (Example 2l). Expression example (Example 2m), DimValueName=" Bruttoresultat" we summarize the “Konto” that has the dimtaggroup (Id=128), but in this case only the accounts “Konto” that has either (DimTagNo =5 or DimTagNo = 8). There are more examples as well.
+
+_Example 2l_
+```xml
+<Expressions>
+          <Dimensions DimensionId="Period">
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Helåret" DimValueNo="total" Value="[Period.*]" />
+          </Dimensions>
+          <Dimensions DimensionId="Konto_128">
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Summa rörelseintäkter" DimValueNo="5" Value="[Konto_129] == 3 ? [Konto.*] : 0" />
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Summa direkta kostnader" DimValueNo="8" Value="[Konto_129] == 4 ? [Konto.*] : 0" />
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Bruttoresultat" DimValueNo="10" Value="[Konto_128.5] + [Konto_128.8]" />
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Summa övriga kostnader" DimValueNo="25" Value="[Konto_129] == 6 ? [Konto.*] : 0" />
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Rörelseresultat" DimValueNo="26" Value="[Konto_128.5] + [Konto_128.8]+ [Konto_128.25]" />
+          </Dimensions>
+        </Expressions>
+
+
+```
+
+Expression example, in this case, Dimension Avtal has a dimtaggroup (Id=25). This expression simply summarizes all the Avtal_25 that has the DimTagNo = ballong, see (Example 2m).
+
+_Example 2m_
+```xml
+<Expressions>
+          <Dimensions DimensionId="Avtal_25">
+            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Ballong 1" DimValueNo="b1" Value="[Avtal_25.ballong]" />
+          </Dimensions>
+        </Expressions>
+
+```
+
+Expression example, in this case, Dimension Kontogrupp. This expression simply calculates all the Kontogrupp that has the Number/Id = 13,2,3,4,5,6,7, see (Example 2n).
+
+_Example 2n_
+```xml
+<Expressions>
+<Dimensions DimensionId="Kontogrupp">
+<Expression Precision="0" Format="2" Aggregation="Sum" DimValueName="Hyror" DimValueNo="Hyror" Value="-[Kontogrupp.13]  /([Kontogrupp.2] + [Kontogrupp.3] + [Kontogrupp.4] + [Kontogrupp.5] + [Kontogrupp.6] + [Kontogrupp.7])" />
+</Dimensions>
+ </Expressions>
+
+```
+
+Expression example, in this case, we have a mapping solution in an expression, Dimension “SettingsPeriod” has either (0 or 1 as dimension). If the SettingsPeriod = 0 then show the valuetype SettingsPeriodTB, see (Example 2o).
+
+_Example 2n_
+```xml
+<Expressions>
+<Dimensions DimensionId="ValueTypeId">
+<Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Provis" DimValueNo="Provis" Value="[SettingsPeriod] == 0 ?  [ValueTypeId.SettingsPeriodTB]  : 0" />
+</Dimensions>
+ </Expressions>
+
+```
 
 ## 3. Filter
 It is possible for a user to filter data by Dimensions and DimTagGroups. To specify the Dimensions and DimTagGroups that should be included in the filter, Id for each one of them are required (see example 3a). It is also possible to present DimValueName before DimValueNo in filter by ShowNameFirst="true", default is DimValueNo before DimValueName.
