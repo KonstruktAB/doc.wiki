@@ -121,24 +121,72 @@ _Example 2d_
        </Set>
  </InitialValues>
 ```
-**LockedValues** – It is possible to lock specific dimvalues, e.g. lock certain months during forecast (example 2e). 
+**LockedValues** – It is possible to lock specific dimvalues, Either you can e.g. lock certain months during forecast (Example 2e). In this case if DimTagGroup (135 = Locked month is indicated with a 1 then the value will be locked in that Period). This can also be combined with a valuetype and be grouped as a set(This is a grouped tag that can be used to group different combinations).  E.g., If a period is locked (Like the example 2e) then if there are more valutypes in the grid then all valuetypes that has the DimensionId=Period will be locked as well. 
 
 _Example 2e_
 ```xml
-        <LockedValues Enabled="True">
-          <Set>
-            <Dimensions DimensionId="ValueTypeId">
-              <Values>Manadslon</Values>
-            </Dimensions>
-            <Dimensions DimensionId="Konto" DimTagGroupId="38">
-               <Values>32</Values>
+       <LockedValues Enabled="True">
+         <Set>
+           <Dimensions DimensionId="Period" DimTagGroupId="135">
+             <Values>1</Values>
            </Dimensions>
-          </Set>
-        </LockedValues>
-
+         </Set>
+       </LockedValues>
 
 ```
-It is also possible to lock based on a dimtaggroup or ValueTypeId, see example 2f.
+
+One solution to just lock one valuetype in a grid can be seen in (Example 2f). We have 4 valuetypes in the grid. Kostnader, KostnaderRef, KostnaderBudgetRef and Kommentarer. KostnaderRef and KostnaderBudgetRef should be locked throughout the entire period, see set in (Example 2f). Kostnader should be locked only when the DimTagGroup (135 = Locked month is indicated with a 1 then the value will be locked in that Period) is locked, see set in (Example 2f).
+
+_Example 2f_
+```xml
+<LockedValues Enabled="True">
+ <Set>
+   <Dimensions DimensionId="Period" DimTagGroupId="135">
+     <Values>1</Values>
+   </Dimensions>
+   <Dimensions DimensionId="ValueTypeId">
+     <Values>Kostnader</Values>
+   </Dimensions>
+ </Set>
+ <Set>
+   <Dimensions DimensionId="ValueTypeId">
+     <Values>KostnaderRef</Values>
+     <Values>KostnaderBudgetRef</Values>
+   </Dimensions>
+ </Set>
+</LockedValues>
+
+```
+
+Another example would be to lock a specific dimension with hardcoded values one or more, not the best solution but can be handy in some cases. E.g. If a Dimension is locked on 2 values only then it will look like this(Example 2g or Example 2h). 
+
+_Example 2g_
+```xml
+<LockedValues Enabled="True">
+ <Set>
+   <Dimensions DimensionId="Ar" >
+    <Values>19</Values>
+    <Values>20</Values>
+   </Dimensions>
+ </Set>
+</LockedValues>
+
+```
+
+_Example 2h_
+```xml
+<LockedValues Enabled="True">
+ <Set>
+  <Dimensions DimensionId="Period" >
+   <Values>jan</Values>
+   <Values>feb</Values>
+  </Dimensions>
+ </Set>
+</LockedValues>
+
+```
+
+
 
 **Expressions** – In dataset it is possible to calculate values using either a dimension, valuetypes or datatypes (either plan data or reference data) to formulate expressions. E.g. if you would like to present values aggregated for Jan-Jun resp. Jul-Dec, it is possible by forumlating two expressions with the dimension Period. See example 2g for syntax.
 
