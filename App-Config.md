@@ -280,7 +280,7 @@ _Example 2n_
 
 Expression example, in this case, we have a mapping solution in an expression, Dimension “SettingsPeriod” has either (0 or 1 as dimension). If the SettingsPeriod = 0 then show the valuetype SettingsPeriodTB, see (Example 2o).
 
-_Example 2n_
+_Example 2o_
 ```xml
 <Expressions>
 <Dimensions DimensionId="ValueTypeId">
