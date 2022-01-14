@@ -538,6 +538,10 @@ A longer list of existing attributes is listed below
 
 ## TODO - document better:
 
+* Expressions (Rory has something in progress)
 * <GetFromDimension> tag - where can this be used and what does it do?
-* Expressions (Rory in progress)
-
+* LimitedDimTagGroups - be a bit more specific
+* DefaultAction - what is this & when is it needed? 
+* GridDimensions - ? 
+* AddDimValue component > DimTags - specify in more detail. e.g. Currently says "Dimtags - It is possible to tag a dimension value.". I guess if you specify one/many values then maybe it's not shown in the UI, but if you list a DimTag with no value inside then the user gets to choose between all the DimTag Values? 
+* ... 
