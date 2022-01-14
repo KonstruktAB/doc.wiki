@@ -535,3 +535,9 @@ A longer list of existing attributes is listed below
       </Config>
     </Component>
 ```
+
+## Areas where more info would be helpful
+
+* <GetFromDimension> tag - where can this be used and what does it do?
+* Expressions (Rory in progress)
+
