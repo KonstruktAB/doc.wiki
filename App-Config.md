@@ -547,3 +547,4 @@ A longer list of existing attributes is listed below
 * Extensions
 * RequiredFilters tag
 * ... 
+* Add ExcludeDimTagGroups  (Now only LimitedDimTagGroups)
