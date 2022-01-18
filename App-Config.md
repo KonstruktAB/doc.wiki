@@ -546,5 +546,7 @@ A longer list of existing attributes is listed below
 * AddDimValue component / DimTags - specify in more detail. e.g. Currently says "Dimtags - It is possible to tag a dimension value.". I guess if you specify one/many values then maybe it's not shown in the UI, but if you list a DimTag with no value inside then the user gets to choose between all the DimTag Values? 
 * Extensions
 * RequiredFilters tag
-* ... 
 * Add ExcludeDimTagGroups  (Now only LimitedDimTagGroups)
+* ChangeDimValue Component
+* ... 
+ 
