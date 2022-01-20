@@ -425,7 +425,7 @@ _Example 5b_
       </Config>
 </Component>
 ```
-LimitedDimTagGroups controls list based on items in tag group. Example illustrating (Example 5b), when it comes to the LimitedDimTagGroups. The dimension with the DimensionId=”CostCentre” will be limited and only show a list of dimensions that has the DimTagGroupName="Active_Costcenters" and the value DimTag=”Active”. This listed dimension can consist of values like DimTag=”Active” and DimTag=”NotActive”. But for the end-user in this illustrating example will only be shown those dimensions with DimTag=”Active”. 
+LimitedDimTagGroups controls list based on items in tag group. Example illustrating (Example 5b), when it comes to the LimitedDimTagGroups. The dimension with the _DimensionId=”CostCentre”_ will be limited and only show a list of dimensions that has the _DimTagGroupName="Active_Costcenters"_ and the value _DimTag=”Active”_. This listed dimension can consist of values like _DimTag=”Active”_ and _DimTag=”NotActive”_. But for the end-user in this illustrating example will only be shown those dimensions with _DimTag=”Active”_. 
 
 If the dimvalue added belongs to a dimension which determines access, then it is possible to select a user who should have the access and to which app. When specifying app, the value should correspond to AppId in database. See example 5d to get more details of how to set access for an added dimvalue.
 
