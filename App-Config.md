@@ -323,6 +323,8 @@ _Id_, _Type_ and _Title_ (presented in the list of views, if app got more than o
 
 Regarding presentation of data a Dimension/ValueTypes/DataTypes should either be grouped (aggregated rows) using _Groupings_, presented as straight rows using _Intermediaries_ or pivoted using _Pivots_. Besides that, a required filter can be specified as well as if a row total should be presented at the bottom of the page. See example 5a for example of Component - Grid.
 
+In the illustrating example a component configured (component id = 1) has the _ReguiredFilters_ This xml defines if one or more filters are required for the end-user to select to be able to view the information in the grid, the end-user is forced to a selection. The example shows _RequiredFilters_ on the Values, that value represent the _DimensionId_, Value=“Verksamhet”( DimensionId=“Verksamhet”) and Value=“130” ( DimensionId=“130”). In the xml you can configure with a message to the end-user but also the MaxSelection, this is represented by a number.
+
 It is also possible to use different aggregations than specified in dataset if desired. here are examples (component id = 1) where different aggreations are used in general for the component or for a certain dimension on the valuetype.
 
 _Example 5a_
