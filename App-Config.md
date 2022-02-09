@@ -504,7 +504,9 @@ A longer list of existing attributes is listed below
 **Dimtags** 
 	- It is possible to tag a dimension value.
 
-**Extensions** (*): Defines an optional part of the config. Examples include adding consultant valuetypes to an employee.
+**Extensions** 
+```
+(*): Defines an optional part of the config. Examples include adding consultant valuetypes to an employee.
 	- Id {string}: The unique identifier of this extension.
 	- Name {string}: Used as a label in e.g the Checkbox extension.
 	- Description {string}: End user description that will be shown on hovering.
@@ -513,7 +515,7 @@ A longer list of existing attributes is listed below
 	- Options (*):
 		- Action {string}: Name of the action that will be selected.
 		- Description {string}: End user description that will be shown on hovering.
-
+```
 
 ### 5.2.2 Move DimValue
 ``` xml
