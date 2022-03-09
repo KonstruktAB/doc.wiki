@@ -358,6 +358,38 @@ _Example 5a_
     </Component>
 ```
 
+#### External Links
+
+From v1.38.?? you can include ExternalLinks tags in a grid component in order to show links in the right-click menu when you click on a cell. 
+
+ExternalLinks tags look like this: 
+
+```
+<ExternalLinks Title="Open in Qlik" Pattern="https://konstrukt.se?Report={d_Report}" />
+```
+
+NB: in this example I'm using konstrukt.se but in reality it'd be a URL to a Qlik site or PowerBI or whatever external system they want to link to. 
+
+That Pattern attribute will have placeholders replaced based on the cell you right-click on, e.g. in the video it's report "ADL749_202101" so the URL becomes `https://konstrukt.se/?Report=ADL749_202101`.
+
+You can have multiple ExternalLinks tags in a single grid.
+
+The url is set using the "Pattern" attribute, which is a URL with placeholders in the format `{d_DimensionId}` e.g. `{d_Report}` or `{d_DimensionId_DimTagGroupNo}` e.g. `{d_Department_102}`. Because we edit these in XML, if you want an `&` character in the URL you need to escape it like `&amp;`.
+
+When a user right-clicks on the grid, if Konstrukt has all the placeholder values then it will show the External Link in the right-click menu. If it doesn't have all the placeholder values then it won't show the option. This means you could have different links that show on different parts of the grid. 
+
+You can have multi-valued placeholders by using an extra attribute "Delimiter", which says what to put between the different values. e.g. with a comma-delimiter
+```
+<ExternalLinks Title="Open in Qlik" Pattern="https://konstrukt.se?Report={d_Report}" Delimiter="," />
+```
+the link might resolve to `https://konstrukt.se/?Report=ADL749_202101,ADL749_202201,ADL749_202203`. Some systems instead want the querystring parameter name repeated for each value, so you'd configure it like this
+```
+<ExternalLinks Title="Open in Qlik" Pattern="https://konstrukt.se?Report={d_Report}" Delimiter="&amp;Report=" />
+```
+which might resolve to `https://konstrukt.se/?Report=ADL749_202101&Report=ADL749_202201&Report=ADL749_202203`
+
+If a user right-clicks on a cell could have multiple values for a placeholder (i.e. it's a grouping row) and you haven't set a Delimiter then Konstrukt thinks it's not appropriate to show the right-click menu option. 
+
 
 ### 5.2 Component - DimValue
 As previous mentioned, the section in apps where it is possible to add/move/remove dimvalues consist of components. The components need an _Id_ and a _Type_, where type either should be set to "Konstrukt_Std_Add_Dim_Value" (if add), "Konstrukt_Std_Move_Dim_Value" (if move) or "Konstrukt_Std_Remove_Dim_Value" (if remove).  Furthermore should _Title_ and _Description_ be specified, where the description is presented to the user when adding/moving/removing a dimvalue. In all these three types of components a _DimensionId_ should be set as well, determining what will be presented as headline (next to "Reference" in toolbar).
