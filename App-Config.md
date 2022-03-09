@@ -362,6 +362,9 @@ _Example 5a_
 
 From v1.38.?? you can include ExternalLinks tags in a grid component in order to show links in the right-click menu when you click on a cell. 
 
+![image](https://user-images.githubusercontent.com/29672/157448761-6f277487-097d-4ce2-b025-7696e59d2647.png)
+
+
 ExternalLinks tags look like this: 
 
 ```
