@@ -368,7 +368,12 @@ From v1.38.?? you can include ExternalLinks tags in a grid component in order to
 ExternalLinks tags look like this: 
 
 ```
-<ExternalLinks Title="Open in Qlik" Pattern="https://konstrukt.se?Report={d_Report}" />
+    <Component ... >
+        ...
+        <ExternalLinks Title="Open in Qlik" Pattern="https://konstrukt.se?Report={d_Report}" />
+        ... 
+    </Component>
+
 ```
 
 NB: in this example I'm using konstrukt.se but in reality it'd be a URL to a Qlik site or PowerBI or whatever external system they want to link to. 
