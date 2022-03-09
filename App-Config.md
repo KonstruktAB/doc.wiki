@@ -360,7 +360,7 @@ _Example 5a_
 
 #### External Links
 
-From v1.38.?? you can include ExternalLinks tags in a grid component in order to show links in the right-click menu when you click on a cell. 
+From v1.38.?? you can include ExternalLinks tags in a grid component in order to show links in the right-click menu when you click on a cell, like this "Open in Qlik" link. 
 
 ![image](https://user-images.githubusercontent.com/29672/157448761-6f277487-097d-4ce2-b025-7696e59d2647.png)
 
