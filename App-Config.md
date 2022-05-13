@@ -325,6 +325,7 @@ Regarding presentation of data a Dimension/ValueTypes/DataTypes should either be
 
 In the illustrating example a component configured (component id = 1) has the _ReguiredFilters_ This xml defines if one or more filters are required for the end-user to select to be able to view the information in the grid, the end-user is forced to a selection. The example shows _RequiredFilters_ on the Values, that value represent the _DimensionId_, Value=“Verksamhet”( DimensionId=“Verksamhet”) and Value=“Ansvar” ( DimensionId=“ Ansvar”). For the first line of _RequiredFilters_, the MaxSelection is set that you are allowed to select one and no more than one value. 
 But for the second line is also an example of _RequiredFilters_ where you are allowed to select one to three values from the Ansvarfilter.  In the xml you can also configure a message to the end-user. 
+It is also possible to set a required filter based on a property/tag. In the below example a requried filter selection on customer category is made. It is identified as DimTAgGroupId = 3, hence the Value="3"
 
 It is also possible to use different aggregations than specified in dataset if desired. here are examples (component id = 1) where different aggreations are used in general for the component or for a certain dimension on the valuetype.
 
@@ -341,6 +342,7 @@ _Example 5a_
       <Pivots Value="DataType" />
       <RequiredFilters Name="Filter" Value="Verksamhet" Message="Välj en Verksamhet" MaxSelections="1" />
       <RequiredFilters Name="Ansvarfilter" Value="Ansvar" Message="Välj en till tre Ansvar att arbeta med" MaxSelections="3" />
+      <RequiredFilters Name="CUSTOMER CATEGORY" Value="3" Message="Select one of more CUSTOMER CATEGORY to work with" MaxSelections="3" />
       <Footer Visible="True" />
     </Component>
 
