@@ -572,6 +572,15 @@ A longer list of existing attributes is listed below
       </Config>
     </Component>
 ``` 
+
+* This configuration will show a form in the side panel allowing user to select an Anstalld from a dropdown. The rows in that dropdown are all the Anstalld used in the VT Manadslon.
+* The form also contains a Tjänst dropdown, showing all values from that dimension.
+* The user choose an Anstalld and a Tjänst and submits the form.
+* The back-end will update the Tjänst dimension for existing VT lines in Manadslon and FTE which have the selected Anstalld.
+* The VTs could have other dimensions too, which will be unchanged.
+
+
+
 ### 5.2.3 Remove DimValue
 
 ``` xml
