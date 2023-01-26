@@ -195,18 +195,29 @@ _Example 2h_
 _Example 2i_
 ```xml
 <Expressions>
-          <Dimensions DimensionId="Period">
-            <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jan-Jun" DimValueNo="0JanJun" Value="([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6])" />
-            <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jul-Dec" DimValueNo="0JulDec" Value="([Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
-          </Dimensions>
-          <Dimensions DimensionId="ValueTypeId">
-            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Summa basvärde" DimValueNo="SummaBasvarde" Value="[ValueTypeId.BasvardeMark]+[ValueTypeId.BasvardeByggnad]" />
-            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="7012" DimValueNo="7012" Value="[Tjanst.5] == null ? [ValueTypeId.Summa] : 0 " />
-          </Dimensions>
-          <Dimensions DimensionId="DataType">
-            <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Diff fg år" DimValueNo="Diff1" Value="[DataType.Plan] - [DataType.Reference_3]" />
-            <Expression Precision="2" Format="2" Aggregation="Avg" DimValueName="Diff fg år %" DimValueNo="Diff1" Value="[DataType.Reference_14] == null ? 0 : ([DataType.Plan] == null ? 0 : ([DataType.Reference_14] == 0 ? 0 : ([DataType.Plan]/[DataType.Reference_14])))" />
-          </Dimensions>          
+
+  <Dimensions DimensionId="Period">
+    <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jan-Jun" DimValueNo="0JanJun" 
+                Value="([Period.1] + [Period.2] + [Period.3] + [Period.4] + [Period.5] + [Period.6])" />
+    <Expression Precision="1" Format="2" Aggregation="Sum" DimValueName="Jul-Dec" DimValueNo="0JulDec" 
+                Value="([Period.7] + [Period.8] + [Period.9] + [Period.10] + [Period.11] + [Period.12])" />
+  </Dimensions>
+
+  <Dimensions DimensionId="ValueTypeId">
+    <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Summa basvärde" DimValueNo="SummaBasvarde" 
+                Value="[ValueTypeId.BasvardeMark]+[ValueTypeId.BasvardeByggnad]" />
+
+    <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="7012" DimValueNo="7012" 
+                Value="[Tjanst.5] == null ? [ValueTypeId.Summa] : 0 " />
+  </Dimensions>
+
+  <Dimensions DimensionId="DataType">
+    <Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Diff fg år" DimValueNo="Diff1" 
+                Value="[DataType.Plan] - [DataType.Reference_3]" />
+    <Expression Precision="2" Format="2" Aggregation="Avg" DimValueName="Diff fg år %" DimValueNo="Diff2" 
+                Value="[DataType.Reference_14] == null ? 0 : ([DataType.Plan] == null ? 0 : ([DataType.Reference_14] == 0 ? 0 : ([DataType.Plan]/[DataType.Reference_14])))" />
+  </Dimensions>          
+
 </Expressions>
 ```
 Handle "weighted" expressions, ie total A / total B. 
