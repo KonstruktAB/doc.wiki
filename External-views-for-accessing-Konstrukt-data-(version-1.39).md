@@ -31,7 +31,7 @@ ReferencedId    PlanId    Name            Description
 ```
 
 ### `externalViews.vt_{ValueTypeId}`
-A separate view will be generated for each value type. The default behavior is for the views to contain data from all plans and a union of the dimensions used across all plans.
+A separate view will be generated for each value type. The default behavior is for the views to contain data from all active plans and a union of the dimensions used across the plans.
 
 ```
 PlanId    ValueTypeId      Year    Month    DecimalValue
@@ -59,7 +59,7 @@ ReferenceId    PlanId    ValueTypeId    Year    Month    DecimalValue
 ```
 
 ### `externalViews.d_{DimensionId}`
-A separate view will be generated for each dimension. Similar to value types the default behavior is for the views to contain data from all plans and a union of the dimension properties used across all plans.
+A separate view will be generated for each dimension. Similar to value types the default behavior is for the views to contain data from all active plans and a union of the dimension properties.
 
 ```
 PlanId   DimensionId   Code   Name       Status_Code   Status_Name   Country_Code   Country_Name
