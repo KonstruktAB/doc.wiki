@@ -49,13 +49,13 @@ If needed the system can be configured to generate different value type views fo
 Similar to value type views but for reference data.
 
 ```
-ReferenceId    PlanId    ValueTypeId    Year    Month    DecimalValue
+PlanId    ReferenceId    ValueTypeId    Year    Month    DecimalValue
 =====================================================================
-21             1         Sales          2020    11       30990500.00
-21             1         Sales          2020    12       31990500.00
-22             2         Sales          2021    11       42100250.00
-22             2         Sales          2021    12       43100250.00
-23             3         Sales          2022    1        44103050.00
+1         21             Sales          2020    11       30990500.00
+1         21             Sales          2020    12       31990500.00
+2         22             Sales          2021    11       42100250.00
+2         22             Sales          2021    12       43100250.00
+3         23             Sales          2022    1        44103050.00
 ```
 
 ### `externalViews.d_{DimensionId}`
