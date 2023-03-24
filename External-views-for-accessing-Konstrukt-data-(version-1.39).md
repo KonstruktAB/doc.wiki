@@ -42,6 +42,11 @@ PlanId    ValueTypeId      Year    Month    DecimalValue
 4         PersonnelCost    2023    1        100250.00
 4         PersonnelCost    2023    2        103050.00
 ```
+**Other columns**
+- These views also include a `CalculationLineId` column that will be used if a calculation has written to the value type.
+- For text value types the view will have a `StringValue` column instead of `DecimalValue`.
+- For date/time-based types the view will have a `DateValue` column (in UTC).
+- The view will also include an `EditTime` column with the last time the value was changed.
 
 If needed the system can be configured to generate different value type views for different plans.
 
@@ -70,6 +75,8 @@ PlanId   DimensionId   Code   Name       Status_Code   Status_Name   Country_Cod
 4        Project       111    Proj 111   0             Not started   SE             Sweden
 4        Project       222    Proj 222   0             Not started   US             United States
 ```
+**Other columns**
+- The view will also include an `EditTime` column with the last time the value was changed.
 
 If needed the system can be configured to generate different dimension views for different plans.
 
