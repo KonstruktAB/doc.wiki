@@ -84,6 +84,8 @@ If needed the system can be configured to generate different dimension views for
 ### Other views
 Additional views can be created if needed for certain scenarios, for instance views for listing apps, app statuses or access groups. These views are however not guaranteed to be as stable as the views listed above.
 
+There is also an `externalViews.Metadata` view that can be queried to list all available views.
+
 ### Filtering
 The value type and dimension views can be filtered to only include data from specific plans, for instance a certain range, only the default plan or to include archived plans.
 
