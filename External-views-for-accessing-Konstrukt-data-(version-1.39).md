@@ -11,12 +11,12 @@ In the new version there will be:
 ### `externalViews.Plan`
 Includes all plans and whether they're active (non-archived).
 ```
-PlanId    Name           IsActive
-=================================
-1         Budget 2020    0
-2         Budget 2021    0
-3         Budget 2022    1
-4         Budget 2023    1
+PlanId    Name           IsActive    IsDefault
+==============================================
+1         Budget 2020    0           0
+2         Budget 2021    0           0
+3         Budget 2022    1           0
+4         Budget 2023    1           1
 ```
 
 ### `externalViews.Reference`
