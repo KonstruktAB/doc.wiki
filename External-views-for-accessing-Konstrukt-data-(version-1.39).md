@@ -43,7 +43,7 @@ PlanId    ValueTypeId      Year    Month    DecimalValue
 4         PersonnelCost    2023    2        103050.00
 ```
 **Other columns**
-- These views also include a `CalculationLineId` column that will be used if a calculation has written to the value type.
+- These views also include a `CalculationId` column that will be used if a calculation has written to the value type.
 - For text value types the view will have a `StringValue` column instead of `DecimalValue`.
 - For date/time-based types the view will have a `DateValue` column (in UTC).
 - The view will also include an `EditTime` column with the last time the value was changed.
