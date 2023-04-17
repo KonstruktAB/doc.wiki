@@ -301,6 +301,13 @@ _Example 2o_
 
 ```
 
+As of version 1.40 it is also possible to configure a WritebackExpression for an expression. Until now expressions have been read only and when you configure a WritebackExpression users will be able to edit the expression cell. `[[Input]]` is the placeholder for the value you edit in the cell.
+
+_Example 2p_
+```xml
+<Expression Precision="0" Format="1" Aggregation="Sum" DimValueName="Intakt" DimValueNo="Intakt" Value="[ValueTypeId.Timmar]*[ValueTypeId.Timpris]" WritebackExpression="[[Input]]/[ValueTypeId.Timmar]" WritebackDimValueNo="Timpris" WritebackSpread="0" EditPrecision="5" />
+```
+
 ## 3. Filter
 It is possible for a user to filter data by Dimensions and DimTagGroups. To specify the Dimensions and DimTagGroups that should be included in the filter, Id for each one of them are required (see example 3a). It is also possible to present DimValueName before DimValueNo in filter by ShowNameFirst="true", default is DimValueNo before DimValueName.
 
