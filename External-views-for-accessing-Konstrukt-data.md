@@ -80,8 +80,8 @@ There is also an `externalViews.Metadata` view that can be queried to list all a
 ### Filtering
 The value type and dimension views can be filtered to only include data from specific plans, for instance a certain range, only the default plan or to include archived plans.
 
-### Compatibility with pre-1.39 external views
-The external views are normally in the `externalViews` schema. Some databases had support for external views before 1.39 however and these databases use the `dbo` schema instead with names prefixed by `vw_external_`.
+### Compatibility with pre-existing external views
+The external views are normally in the `externalViews` schema. Some databases had support for an earlier version of the views however and these databases use the `dbo` schema instead with names prefixed by `vw_external_`.
 
 These external views will mostly remain the same, except:
 - `PlanLineId` has been removed from value type views.
