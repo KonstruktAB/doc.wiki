@@ -1,12 +1,3 @@
-A new version of Konstrukt is currently being rolled out and it includes a major overhaul of the database.
-
-The most noticeable change is that data should only be accessed through "external views". In previous versions it was possible to load plan data directly through tables like `PlanLine`, `ReferenceLine` and `DimValue`. These tables will be removed in favor of more curated views.
-
-In the new version there will be:
-- Separate views for metadata (e.g. plans and references)
-- One view per value type (including separate views for reference data)
-- One view per dimension
-
 ## Supported external views
 ### `externalViews.Plan`
 Includes all plans and whether they're active (non-archived).
