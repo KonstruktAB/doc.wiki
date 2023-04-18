@@ -1,1 +1,1 @@
-Welcome to the doc wiki!
+Welcome to the Konstrukt product documentation.
