@@ -418,6 +418,13 @@ which might resolve to `https://konstrukt.se/?Report=ADL749_202101&Report=ADL749
 
 If a user right-clicks on a cell could have multiple values for a placeholder (i.e. it's a grouping row) and you haven't set a Delimiter then Konstrukt thinks it's not appropriate to show the right-click menu option. 
 
+#### Internal links
+An intermediary dimvalue can be made into a link to filter and switch to another component, by adding the following xml.
+```
+<Intermediaries Value="Konsult">
+  <Link FilterToSelectedValue="True" NavigateToComponentId="05" OpenInNewTab="False" />
+</Intermediaries>
+```
 
 ### 5.2 Component - DimValue
 As previous mentioned, the section in apps where it is possible to add/move/remove dimvalues consist of components. The components need an _Id_ and a _Type_, where type either should be set to "Konstrukt_Std_Add_Dim_Value" (if add), "Konstrukt_Std_Move_Dim_Value" (if move) or "Konstrukt_Std_Remove_Dim_Value" (if remove).  Furthermore should _Title_ and _Description_ be specified, where the description is presented to the user when adding/moving/removing a dimvalue. In all these three types of components a _DimensionId_ should be set as well, determining what will be presented as headline (next to "Reference" in toolbar).
