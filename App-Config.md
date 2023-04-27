@@ -407,11 +407,11 @@ The url is set using the "Pattern" attribute, which is a URL with placeholders i
 When a user right-clicks on the grid, if Konstrukt has all the placeholder values then it will show the External Link in the right-click menu. If it doesn't have all the placeholder values then it won't show the option. This means you could have different links that show on different parts of the grid. 
 
 You can have multi-valued placeholders by using an extra attribute "Delimiter", which says what to put between the different values. e.g. with a comma-delimiter
-```
+``` xml
 <ExternalLinks Title="Open in Qlik" Pattern="https://konstrukt.se?Report={d_Report}" Delimiter="," />
 ```
 the link might resolve to `https://konstrukt.se/?Report=ADL749_202101,ADL749_202201,ADL749_202203`. Some systems instead want the querystring parameter name repeated for each value, so you'd configure it like this
-```
+``` xml
 <ExternalLinks Title="Open in Qlik" Pattern="https://konstrukt.se?Report={d_Report}" Delimiter="&amp;Report=" />
 ```
 which might resolve to `https://konstrukt.se/?Report=ADL749_202101&Report=ADL749_202201&Report=ADL749_202203`
@@ -420,11 +420,24 @@ If a user right-clicks on a cell could have multiple values for a placeholder (i
 
 #### Internal links
 An intermediary dimvalue can be made into a link to filter and switch to another component, by adding the following xml.
-```
+``` xml
 <Intermediaries Value="Konsult">
   <Link FilterToSelectedValue="True" NavigateToComponentId="05" OpenInNewTab="False" />
 </Intermediaries>
 ```
+
+#### Edit dimension value name
+The end user can be allowed to edit a dimension value name in an intermediary, by adding the following xml.
+``` xml
+<Intermediaries Value="Produktkod" EnableEditDimensionValueName="true" />
+```
+
+#### Edit a dimension value's property 
+The end user can be allowed to change a property for a dimension value, given that both the property and dimension are intermediaries. 
+``` xml
+<Intermediaries Value="Produktkod_9011" EnableChangePropertyValue="true" />
+```
+
 
 ### 5.2 Component - DimValue
 As previous mentioned, the section in apps where it is possible to add/move/remove dimvalues consist of components. The components need an _Id_ and a _Type_, where type either should be set to "Konstrukt_Std_Add_Dim_Value" (if add), "Konstrukt_Std_Move_Dim_Value" (if move) or "Konstrukt_Std_Remove_Dim_Value" (if remove).  Furthermore should _Title_ and _Description_ be specified, where the description is presented to the user when adding/moving/removing a dimvalue. In all these three types of components a _DimensionId_ should be set as well, determining what will be presented as headline (next to "Reference" in toolbar).
