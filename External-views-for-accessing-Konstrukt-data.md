@@ -53,6 +53,8 @@ PlanId    ReferenceId    ValueTypeId    Year    Month    DecimalValue
 2         22             Sales          2021    12       43100250.00
 3         23             Sales          2022    1        44103050.00
 ```
+**Note**  
+Data from point-in-time references is not listed in these views but can be retrieved by querying the value type views directly (see *Querying historical (point-in-time) data*).
 
 ### `externalViews.d_{DimensionId}`
 A separate view will be generated for each dimension. Similar to value types the default behavior is for the views to contain data from all active plans and a union of the dimension properties.
@@ -70,6 +72,15 @@ PlanId   DimensionId   Code   Name       Status_Code   Status_Name   Country_Cod
 - The view will also include an `EditTime` column with the last time the value was changed.
 
 If needed the system can be configured to generate different dimension views for different plans.
+
+## Querying historical (point-in-time) data
+Konstrukt stores historical data for all views so it's possible to query a snapshot of the data as it looked at a specific point in time.
+
+**T-SQL**
+```
+-- The PersonnelCost value type data as it stood at June 1st (UTC)
+select * from externalViews.vt_PersonnelCost for system_time as of '2023-06-01 00:00:00'
+```
 
 ## Notes
 ### Other views
