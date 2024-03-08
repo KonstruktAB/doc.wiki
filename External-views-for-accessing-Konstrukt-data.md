@@ -38,6 +38,10 @@ PlanId    ValueTypeId      Year    Month    DecimalValue
 - For text value types the view will have a `StringValue` column instead of `DecimalValue`.
 - For date/time-based types the view will have a `DateValue` column (in UTC).
 - The view will also include an `EditTime` column with the last time the value was changed.
+- Views may also include an `EditState` column. This describes the type of change last made to the row value, where
+  - `0`: The value is "suggested", i.e. was recently created in the admin user interface or imported through an integration.
+  - `10`: The value has been set through an end user app.
+  - `30`: The value was set by a calculation.
 
 If needed the system can be configured to generate different value type views for different plans.
 
