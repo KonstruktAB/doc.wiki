@@ -1,4 +1,5 @@
 # Documentation
+**Note:** In future versions of Konstrukt this configuration is done inside your tenant and SAS tokens will be the only supported way to authenticate (i.e. there will not be any need to set up a separate Azure AD account). See the [Uploading files to the Konstrukt Data Importer service](https://github.com/KonstruktAB/doc/wiki/Uploading-files-to-the-Konstrukt-Data-Importer-service) documentation page for more details.
 
 ## Introduction
 The Konstrukt Data Importer Service (KDIS) allows for easy import of data to Konstrukt, by simply storing a blob (ie file) to an Azure Storage Account. This can for example be done from Qlik Sense Cloud, which is shown in example below.
