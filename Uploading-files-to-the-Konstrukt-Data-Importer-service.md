@@ -5,7 +5,7 @@ The URL is on the form:
 
 where
 - `config_key` is the key of the import configuration for the specific valuetype or dimension
-- `extension` is the file extension (`.csv`, `.tsv` or `.xlsx`)
+- `extension` is the file extension (`.csv`, `.txt`, `.tsv` or `.xlsx`)
 - `access_token` is the SAS token created in the Konstrukt integration admin page
 - Note also that both the account name and container name is `konstruktdataimporter`
 
@@ -15,7 +15,7 @@ In addition to this Microsoft provides various SDKs (JavaScript, Python, C# and 
 
 ## File formats
 ### Valuetypes
-Valuetype files should contain one column per dimension (as identified by the dimension ID or name) and one column for the value. CSV files use `;` to separate values and TSV files use tab characters.
+Valuetype files should contain one column per dimension (as identified by the dimension ID or name) and one column for the value. CSV files use `;` to separate values and TXT/TSV files use tab characters.
 
 Example:  
 ```
