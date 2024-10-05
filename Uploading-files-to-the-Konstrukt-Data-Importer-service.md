@@ -1,5 +1,3 @@
-# Uploading files to the Konstrukt Data Importer service
-
 It's possible to import data to Konstrukt by uploading files to a specific Azure blob storage container.  
 
 The URL is on the form:  
