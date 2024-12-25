@@ -14,31 +14,7 @@ Some tools and applications have built-in support for uploading to storage conta
 In addition to this Microsoft provides various SDKs (JavaScript, Python, C# and more) that can be used to upload file.
 
 ## File formats
-### Valuetypes
-Valuetype files should contain one column per dimension (as identified by the dimension ID or name) and one column for the value. CSV files use `;` to separate values and TXT/TSV files use tab characters.
-
-Example:  
-```
-Period;Sales
-202401;10.0
-202402;12.2
-202403;12.9
-```
-
-### Dimensions
-Dimension files should contain one column for Code and optionally columns for Name and dimension properties (as identified by ID, code or name).
-A property will not be updated if it's omitted from the file (but will be cleared if a cell is left empty).
-
-Example:  
-```
-Code;Name;Is active?
-202401;Jan 2024;0
-202402;Feb 2024;0
-202403;Mar 2024;1
-```
-
-### Dimension properties
-Dimension property files are similar to dimension files but are expected to only contain columns for Code and Name.
+See [wiki page](https://github.com/KonstruktAB/doc/wiki/Konstrukt-data-import-file-formats) for supported file formats.
 
 ## Examples
 If your access token is `sv=2022-11-02&ss=bfqt&srt=sco&sp=rwdlacupiytfx&se=2024-10-06T11:29:18Z&st=2024-10-05T03:29:18Z&spr=https&sig=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx%3D` and the import config key is `bc54026cf90f94194240337294d221ff`, then the full URL will be:  
