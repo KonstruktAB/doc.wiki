@@ -2,9 +2,7 @@
 Create a new Application registration (Applications - Create Application)  
 Add redirect URL(s)  
 
-**The redirect URI should be:**  
-For AT testing:  
-`https://oauth.at-konstrukt.net/api/signin/{tenant domain}`  
+**The redirect URI should be:** 
 For PROD:  
 `https://oauth.konstrukt.net/api/signin/{tenant domain}`  
 
@@ -31,4 +29,4 @@ Contact your Konstrukt consultant so we can enable SSO and register the connecti
 * ClientId  
 * ClientSecret  
 
-This information can be found in 0Auth under Applications - MyRegisteredApp- Settings
+This information can be found in Auth0 under Applications - MyRegisteredApp- Settings
