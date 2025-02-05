@@ -2,8 +2,7 @@
 Create a new Application registration (Applications - Create Application)  
 Add redirect URL(s)  
 
-**The redirect URI should be:** 
-For PROD:  
+**The redirect URI should be:**  
 `https://oauth.konstrukt.net/api/signin/{tenant domain}`  
 
 Application Type should be **Regular Web Application**
