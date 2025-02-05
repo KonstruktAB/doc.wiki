@@ -22,11 +22,11 @@ Select New Registration, set a name, select access, and set redirect URI for Web
 ![Step 2 OpenIdConnect App registration](https://user-images.githubusercontent.com/1671084/72523292-c10b1900-385f-11ea-8342-e117d6ca96f0.png)
 
 The redirect URI should be:
-`https://oauth.konstrukt.net/api/signin/{tenant domain}  `
+`https://oauth.konstrukt.net/api/signin/{tenant domain}`
 
 **Example:**  
 Tenant is https://FoodTrucks.kontrukt.net  
-`https://oauth.konstrukt.net/api/signin/foodtrucks  `
+`https://oauth.konstrukt.net/api/signin/foodtrucks`
 
 Add registration
 
