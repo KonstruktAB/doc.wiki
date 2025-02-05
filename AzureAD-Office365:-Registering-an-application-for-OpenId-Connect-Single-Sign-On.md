@@ -21,10 +21,7 @@ App registrations can also be accessed from AzureAD blade in the Manage section 
 Select New Registration, set a name, select access, and set redirect URI for Web. You can add additional allowed redirects later in the process.
 ![Step 2 OpenIdConnect App registration](https://user-images.githubusercontent.com/1671084/72523292-c10b1900-385f-11ea-8342-e117d6ca96f0.png)
 
-The redirect URI should be:  
-For AT testing:  
-`https://oauth.at-konstrukt.net/api/signin/{tenant domain}  `  
-For PROD:  
+The redirect URI should be:
 `https://oauth.konstrukt.net/api/signin/{tenant domain}  `
 
 **Example:**  
