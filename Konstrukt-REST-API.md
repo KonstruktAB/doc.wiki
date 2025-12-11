@@ -2,22 +2,17 @@ Full endpoint documentation is available via the Swagger UI within your specific
 
 **Documentation URL:** `https://YOUR_TENANT.konstrukt.net/api/documentation/index.html`
 
-## Authentication
-
+# Authentication
 The API uses **OAuth 2.0 (Client Credentials Grant)**. Follow these steps to authenticate.
 
-### Step 1: Obtain Credentials
+### Step 1: Create an API Key in your tenant
+A new API key can be created in the system settings for your tenant. Store the **API Key** and **Key ID** safely, as the secret key cannot be retrieved later.
 
-Generate an **API Key** and **Key ID** within your Konstrukt tenant. Save these immediately, as the secret key cannot be retrieved later.
-
-### Step 2: Request an Access Token
-
+### Step 2: Request an access token
 Exchange your credentials for a bearer token by making a POST request.
 
 * **Endpoint:** `/api/v1/token`
-
 * **Method:** `POST`
-
 * **Content-Type:** `application/x-www-form-urlencoded`
 
 **Request Body Parameters:**
@@ -37,17 +32,17 @@ curl -X POST https://YOUR_TENANT.konstrukt.net/api/v1/token \
      -d "client_secret=YOUR_API_KEY"
 ```
 
-### Step 3: Authenticate Requests
-The token endpoint will return a JSON object containing an access_token. Include this token in the header of all subsequent API calls.
+### Step 3: Authenticate requests
+The token endpoint will return a JSON object containing an `access_token`. Include this token in the header of all subsequent API calls.
 
 **Header Format:**
 ```
 Authorization: Bearer YOUR_ACCESS_TOKEN
 ```
 
-## Python Implementation Example
-
+# Python example
 The following script demonstrates how to authenticate and perform a basic API call.
+
 ```
 import requests
 
@@ -57,7 +52,7 @@ BASE_URL = f"https://{TENANT}.konstrukt.net"
 CLIENT_ID = "YOUR_KEY_ID"
 CLIENT_SECRET = "YOUR_API_KEY"
 
-# 1. Get the Token
+# 1. Get the token
 token_url = f"{BASE_URL}/api/v1/token"
 payload = {
     'grant_type': 'client_credentials',
