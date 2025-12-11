@@ -1,4 +1,3 @@
-# Konstrukt REST API Guide
 Full endpoint documentation is available via the Swagger UI within your specific tenant.
 
 **Documentation URL:** `https://YOUR_TENANT.konstrukt.net/api/documentation/index.html`
